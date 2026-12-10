@@ -1,23 +1,40 @@
 import type { Profile } from './types';
 
 const star: Profile['layout'] = {
-  bg: '#0c0c0c',
-  tile: '#1a0a14',
+  bg: '#14040f',
+  tile: '#1a0614',
   accent: '#ff4fa3',
-  text: '#f6f6f6',
+  text: '#fff',
   link: '#ffe14a',
   credit: 'layout by dani!! PC4PC',
   glitter: true,
+  style: 'html',
+  theme: 'stars',
+  contact: 'bat-heart',
+};
+
+const stock: Profile['layout'] = {
+  bg: '#ffffff',
+  tile: '#e5e5e5',
+  accent: '#6698cb',
+  text: '#003399',
+  link: '#003399',
+  style: 'basic',
 };
 
 export const PROFILES: Profile[] = [
   {
     id: 'danirawrrr',
     display: 'x.dani.x ☆ rawr means i ♥ u in dinosaur',
+    shortName: 'x.dani.x',
     headline: '♪ leave the porchlight on ♪',
     mood: 'hopeful',
+    sex: 'Female',
     age: '16',
     location: 'Wren Lake, Ohio',
+    hometown: 'Wren Lake',
+    friendCount: 186,
+    school: 'Wren Lake High',
     music: 'THE LAMPLIGHT EFFECT!!! porchlight = my whole life rawr',
     songAvailable: false,
     wavampId: 'porchlight',
@@ -70,6 +87,7 @@ export const PROFILES: Profile[] = [
     ],
     photos: [
       { id: 'p1', art: 'll/dani-myspace-angle', caption: 'do NOT tag this', camera: 'digicam', stamp: '10 02 06', quirks: ['tilt'] },
+      { id: 'p1b', art: 'll/dani-high-angle', caption: 'the camera goes above my head or it does not count', camera: 'digicam', stamp: '10 08 06', quirks: ['tilt'] },
       { id: 'p2', art: 'll/dani-mirror-belt', caption: 'belt was mari\'s. she wants it back. no.', camera: 'digicam', stamp: '09 14 06', quirks: ['thumb'] },
       { id: 'p3', art: 'll/dani-owen-photobooth', caption: 'ME + MY #1 ★ LIL REX', camera: 'photobooth', quirks: ['no-stamp'] },
       { id: 'p4', art: 'll/dani-floor-flyer', caption: 'before the xerox', camera: 'digicam', stamp: '10 12 06', quirks: ['tilt', 'missed-focus'] },
@@ -123,8 +141,8 @@ export const PROFILES: Profile[] = [
     who: 'somebody who texts back',
     interests: 'dani, sadie hawkins riot, glitter gel pens, not getting in trouble',
     heroes: 'dani. she is braver than she thinks and she thinks she is not smart which is hilarious because she writes like a knife.',
-    layout: { bg: '#ffd6ea', tile: '#ff8ec8', accent: '#ff2d78', text: '#4a1030', link: '#7a1fa2', credit: 'layout by dani. i paid her in a cone.', glitter: true },
-    top8: ['danirawrrr', 'brynnsoscene', 'kelsfrostybarn', 'sadiehawkinsriot', 'codyfilmsstuff'],
+    layout: { bg: '#f6e6c8', tile: '#c4a574', accent: '#6b3a1f', text: '#2a1408', link: '#7a1fa2', credit: 'layout by dani. i paid her in a cone.', glitter: true, style: 'html', theme: 'leopard' },
+    top8: ['tom', 'danirawrrr', 'brynnsoscene', 'kelsfrostybarn', 'sadiehawkinsriot', 'codyfilmsstuff'],
     comments: [
       { id: 'm1', authorId: 'danirawrrr', when: 'Oct 13, 2006 5:12 PM', text: 'thx for the add which u already had. see u at the rink. stay where i can see u.' },
       { id: 'm2', authorId: 'brynnsoscene', when: 'Oct 9, 2006', text: 'thx for the add. ur bangs are getting there. almost.' },
@@ -135,6 +153,7 @@ export const PROFILES: Profile[] = [
     ],
     photos: [
       { id: 'mp1', art: 'll/mari-sleepover', caption: 'sleepover. dani did my liner and i look 25 and i hate it and i love it', camera: 'digicam', stamp: '09 28 06' },
+      { id: 'mp3', art: 'll/mari-high-angle', caption: 'she said hold it higher. i held it higher.', camera: 'digicam', stamp: '09 30 06' },
       { id: 'mp2', art: 'll/mari-backstage', caption: 'warped. i did not ask to be in this one.', camera: 'digicam', stamp: '07 22 06', quirks: ['missed-focus'] },
     ],
     critical: true,
@@ -153,7 +172,7 @@ export const PROFILES: Profile[] = [
     interests: 'drums, the van, bad coffee, not getting arrested',
     heroes: 'nate. my sister ingrid, who actually has her life together.',
     layout: { bg: '#1b1b1b', tile: '#2a2420', accent: '#c84b3a', text: '#f3efe8', link: '#e7c27a', credit: 'default layout. dani offered. i got scared of the menus.' },
-    top8: ['thelamplighteffect', 'danirawrrr', 'codyfilmsstuff'],
+    top8: ['tom', 'thelamplighteffect', 'danirawrrr', 'codyfilmsstuff'],
     comments: [
       { id: 'j1', authorId: 'danirawrrr', when: 'Sep 27, 2006', text: 'thx for the add. u count in too fast and it is still the best part.' },
       { id: 'j2', authorId: 'codyfilmsstuff', when: 'Oct 6, 2006', text: 'thx for the add. stop moving the hi-hat into my shot' },
@@ -182,7 +201,7 @@ export const PROFILES: Profile[] = [
     interests: 'tapes, lemonwire filenames that are lies, the parking lot behind the rink',
     heroes: 'dani. she sees the shot before i do.',
     layout: { bg: '#111', tile: '#202020', accent: '#f5d90a', text: '#f7f7f7', link: '#9ad1ff', credit: 'black and yellow like a caution sign. dani said that was the point.' },
-    top8: ['danirawrrr', 'jaredhitsthings', 'thelamplighteffect', 'marisolxsparkles'],
+    top8: ['tom', 'danirawrrr', 'jaredhitsthings', 'thelamplighteffect', 'marisolxsparkles'],
     comments: [
       { id: 'cd1', authorId: 'danirawrrr', when: 'Oct 13, 2006 2:02 PM', text: 'thx for the add. film the flyer on the wall so my bad xerox lives forever' },
       { id: 'cd2', authorId: 'jaredhitsthings', when: 'Oct 7, 2006', text: 'thx for the add. the last tape made me look like i have elbows for knees. accurate, rude.' },
@@ -208,8 +227,8 @@ export const PROFILES: Profile[] = [
     who: 'people who were scene before the mall started selling the belts',
     interests: 'hair, comments, being right',
     heroes: 'me, mostly. tasha is fine.',
-    layout: { bg: '#070707', tile: '#14080d', accent: '#e10600', text: '#f2f2f2', link: '#ff4d6d', credit: 'do NOT steal. i will post ur name.', glitter: true },
-    top8: ['tesslayouts', 'sadiehawkinsriot', 'cassettefuneral', 'marisolxsparkles', 'danirawrrr'],
+    layout: { bg: '#1a0610', tile: '#2a0a16', accent: '#ff4fa3', text: '#fff', link: '#7af0ff', credit: 'do NOT steal. i will post ur name.', glitter: true, style: 'html', theme: 'nib', contact: 'icons' },
+    top8: ['tom', 'tesslayouts', 'sadiehawkinsriot', 'cassettefuneral', 'marisolxsparkles', 'danirawrrr'],
     comments: [
       { id: 'br1', authorId: 'danirawrrr', when: 'Sep 3, 2006', text: 'thx for the add. we dont have to like each other for the comment to be even.' },
       { id: 'br2', authorId: 'marisolxsparkles', when: 'Oct 4, 2006', text: 'thx for the add brynn. please be normal on friday.' },
@@ -225,6 +244,7 @@ export const PROFILES: Profile[] = [
     ],
     photos: [
       { id: 'bp', art: 'll/brynn-glamour', caption: 'high angle or it doesnt count', camera: 'digicam', stamp: '09 01 06' },
+      { id: 'bp3', art: 'll/brynn-coontails', caption: 'the stripes are the point', camera: 'digicam', stamp: '09 12 06' },
       { id: 'bp2', art: 'll/brynn-group', caption: 'cropped it. ur welcome.', camera: 'digicam', stamp: '08 19 06', quirks: ['tilt'] },
     ],
     critical: true,
@@ -243,7 +263,7 @@ export const PROFILES: Profile[] = [
     interests: 'closing shift, the good sprinkles, not talking about school',
     heroes: 'dani, who remembers which regulars are mean',
     layout: { bg: '#f4fff6', tile: '#d8f3dc', accent: '#2d6a4f', text: '#1b3a2f', link: '#bc6c25', credit: 'dani made it on her break. there is a chocolate thumbprint in the real css. not joking.' },
-    top8: ['danirawrrr', 'marisolxsparkles'],
+    top8: ['tom', 'danirawrrr', 'marisolxsparkles'],
     comments: [
       { id: 'k1', authorId: 'danirawrrr', when: 'Oct 11, 2006', text: 'thx for the add. saturday is yours if u want it. i might need the night. dont ask me why in front of the window.' },
       { id: 'k2', authorId: 'marisolxsparkles', when: 'Sep 2, 2006', text: 'thx for the add!! save me the cake cone' },
@@ -303,7 +323,7 @@ export const PROFILES: Profile[] = [
     wavampId: 'summer',
     about: 'girl-fronted pop-punk. tasha sings. we play all-ages bills and we mean all ages. dani from wren lake draws our flyers and we are going to pay her someday, which is a sentence bands say, except we actually mean it.',
     who: 'the kids in the front who know the words',
-    layout: { bg: '#1a1030', tile: '#2a1848', accent: '#ff7ad9', text: '#fff5fb', link: '#ffe14a', credit: 'flyer art: d.m.' },
+    layout: { bg: '#062a2e', tile: '#0c3d42', accent: '#2ee6d6', text: '#e8fffb', link: '#ffe14a', credit: 'flyer art: d.m.', style: 'html', theme: 'teal', glitter: true },
     top8: ['thelamplighteffect', 'danirawrrr', 'cassettefuneral'],
     comments: [
       { id: 's1', authorId: 'danirawrrr', when: 'Oct 9, 2006', text: 'thx for the add. summer was a liar is taped inside my locker and my locker is embarrassed.' },
@@ -380,7 +400,7 @@ export const PROFILES: Profile[] = [
     music: 'a midi file. yes a midi file. it is a statement.',
     songAvailable: false,
     about: 'i make layouts. dani makes layouts. we are not the same. hers have stars. mine have standards. if u want a trade, comment PC4PC and a picture and i will consider ur whole life.',
-    layout: { bg: '#fff', tile: '#ffe6f2', accent: '#00b4d8', text: '#111', link: '#d0006f', credit: 'do not hotlink my background. i will notice. i have a hit counter and a grudge.', glitter: true },
+    layout: { bg: '#111', tile: '#ff4fa3', accent: '#ffe14a', text: '#fff', link: '#7af0ff', credit: 'do not hotlink my background. i will notice. i have a hit counter and a grudge.', glitter: true, style: 'html', theme: 'checker' },
     top8: ['brynnsoscene', 'danirawrrr'],
     comments: [
       { id: 't1', authorId: 'danirawrrr', when: 'Sep 18, 2006', text: 'thx for the add. the stars were mine first and u know it. also ur midi is a crime.' },
@@ -411,6 +431,49 @@ export const PROFILES: Profile[] = [
     photos: [],
     critical: false,
     deletesAtMinute: 55,
+  },
+  {
+    id: 'tom',
+    display: 'Tom',
+    shortName: 'Tom',
+    headline: ':-)',
+    mood: 'cheerful',
+    sex: 'Male',
+    age: '32',
+    location: 'OurSpace HQ',
+    hometown: 'The server room',
+    friendCount: 98211403,
+    music: 'a polite midi of nothing in particular',
+    songAvailable: false,
+    about:
+      'I am Tom. I built OurSpace so you would have a place for friends. If your profile is private, that is your business, and also a little lonely. I am already your friend. You do not have to rank me. A lot of you do it anyway.',
+    who: 'everybody. that is the job.',
+    interests: 'friends, the default layout, explaining Top 8 to people who already understand Top 8',
+    heroes: 'the person who leaves the default blue alone',
+    layout: stock,
+    top8: ['danirawrrr', 'marisolxsparkles', 'brynnsoscene', 'kelsfrostybarn'],
+    comments: [
+      { id: 'tm1', authorId: 'danirawrrr', when: 'Mar 4, 2006', text: 'thx for the add tom. everyone has u. it would be weirder if u were missing. rawr.' },
+      { id: 'tm2', authorId: 'brynnsoscene', when: 'Mar 4, 2006', text: 'thx for the add. ur headline is a smiley and i am choosing peace today.' },
+    ],
+    blogs: [
+      {
+        id: 'tmb1',
+        when: 'Aug 2, 2006',
+        title: 'about private profiles',
+        body: 'A private profile is still a profile. Your friends can see it. Strangers get a polite door. If the door is locked and you are surprised that strangers cannot read your diary, that is the door working. :-)',
+      },
+      {
+        id: 'tmb2',
+        when: 'Sep 14, 2006',
+        title: 'Top 8, 16, 20, 24 friends',
+        body: 'You can rank 8 friends, or 16, or 20, or 24. The argument about which number is correct has already outlasted several of the friendships. Pick a number. Tell your friends. I will be here either way, smiling at a whiteboard.',
+      },
+    ],
+    photos: [
+      { id: 'tom1', art: 'll/tom-shoulder', caption: ':-)', camera: 'digicam', stamp: '01 01 06', quirks: ['no-stamp'] },
+    ],
+    critical: true,
   },
   {
     id: 'rick',

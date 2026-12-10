@@ -86,7 +86,11 @@ Then:
 npm run art
 ```
 
-That runs Joist's `sync-art.js` with prefix `ll` and rewrites `game/art.generated.ts`. Until a file exists, the picture is a placeholder with its art key. Each photo's `camera` and `quirks` are applied in `src/photo/PhotoLook.tsx`. Keep the Gemini photos clean. The desktop falls back to a drawn Bliss-style wallpaper until `ll/dani-desktop-wallpaper` exists.
+That runs Joist's `sync-art.js` with prefix `ll` and rewrites `game/art.generated.ts`. Until a file exists, the picture is a placeholder with its art key. Each photo's `camera` and `quirks` are applied in `src/photo/PhotoLook.tsx`. The full list is `art/ASSET_MANIFEST.md`.
+
+The desktop uses `art/gemini-in/wallpaper-hills.jpg` (`ll/wallpaper-hills`) when that file has been synced. Until then it draws the hill fallback. `?wallpaper=dani` prefers `ll/dani-desktop-wallpaper` once that file exists.
+
+OurSpace profiles share one 2006 table. `layout.style: 'html'` is a custom theme. Omitted style is the white and blue stock page. Tom (`/tom`) is the founder on the stock layout.
 
 ## Duo fold
 

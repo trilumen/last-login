@@ -146,7 +146,7 @@ function Desktop() {
       <View style={StyleSheet.absoluteFill}><DesktopWallpaper /></View>
       {windowId ? (
         <View style={styles.window}>
-          <LunaBar title={titleFor(windowId)} onMin={closeWindow} onMax={() => undefined} onClose={closeWindow} />
+          <LunaBar title={titleFor(windowId)} icon={windowId === 'voyager' ? 'ourspace' : undefined} onMin={closeWindow} onMax={() => undefined} onClose={closeWindow} />
           <View style={{ flex: 1, backgroundColor: '#ece9d8' }}>
             {windowId === 'voyager' ? <Voyager /> : null}
             {windowId === 'wavamp' ? <Wavamp /> : null}

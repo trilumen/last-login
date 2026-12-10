@@ -25,6 +25,10 @@ export interface Post {
   body: string;
 }
 
+/** basic = the white/blue stock profile. html = a custom theme on the same table. */
+export type ProfileStyle = 'basic' | 'html';
+export type HtmlTheme = 'stars' | 'checker' | 'leopard' | 'nib' | 'teal';
+
 export interface Layout {
   bg: string;
   tile: string;
@@ -33,6 +37,11 @@ export interface Layout {
   link: string;
   credit?: string;
   glitter?: boolean;
+  /** Omitted means the stock blue-and-white profile. */
+  style?: ProfileStyle;
+  theme?: HtmlTheme;
+  /** html profiles can swap the 8 contact links for a drawn image map. */
+  contact?: 'icons' | 'bat-heart';
 }
 
 export interface BandInfo {
@@ -46,9 +55,15 @@ export interface Profile {
   id: string;
   display: string;
   headline: string;
+  /** Short name for "X is in your extended network". */
+  shortName?: string;
   mood?: string;
+  sex?: string;
   age?: string;
   location: string;
+  friendCount?: number;
+  school?: string;
+  hometown?: string;
   music?: string;
   songAvailable?: boolean;
   wavampId?: string;

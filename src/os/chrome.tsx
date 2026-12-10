@@ -4,6 +4,7 @@ import Svg, { Defs, Ellipse, LinearGradient, Path, Rect, Stop } from 'react-nati
 import { hasArt, Picture } from '@joist/media/Picture';
 import { formatTime, useStoryTime } from '@joist/harbor/clock';
 import { comic, ui, uiBold } from '../ui/type';
+import { OurSpaceMark } from './OurSpaceMark';
 
 const HILLS_KEY = 'll/wallpaper-hills';
 const HERS_KEY = 'll/dani-desktop-wallpaper';
@@ -49,7 +50,7 @@ export function DesktopWallpaper() {
   );
 }
 
-export function LunaBar({ title, onMin, onMax, onClose }: { title: string; onMin: () => void; onMax: () => void; onClose: () => void }) {
+export function LunaBar({ title, icon, onMin, onMax, onClose }: { title: string; icon?: string; onMin: () => void; onMax: () => void; onClose: () => void }) {
   return (
     <View style={styles.luna}>
       <Svg style={StyleSheet.absoluteFill} viewBox="0 0 400 30" preserveAspectRatio="none">
@@ -64,6 +65,7 @@ export function LunaBar({ title, onMin, onMax, onClose }: { title: string; onMin
         <Rect width="400" height="30" fill="url(#luna)" />
         <Rect x="0" y="0" width="400" height="1" fill="#9ecbff" opacity="0.7" />
       </Svg>
+      {icon === 'ourspace' ? <OurSpaceMark size={16} color="#fff" /> : null}
       <Text style={styles.lunaTitle} numberOfLines={1}>{title}</Text>
       <CaptionButton kind="min" onPress={onMin} />
       <CaptionButton kind="max" onPress={onMax} />

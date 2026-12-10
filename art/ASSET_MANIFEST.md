@@ -72,7 +72,7 @@ The crooked flyer photo stays `ll/dani-floor-flyer`. Readable band names on logo
 
 | id | where | source | status |
 |---|---|---|---|
-| ll/wallpaper-hills | Panes desktop, every posture that shows the desktop, cover fit | `art/gemini-in/wallpaper-hills.jpg` | needs the file |
+| ll/wallpaper-hills | Panes desktop, cover fit, every posture that shows the desktop | `art/gemini-in/wallpaper-hills.jpg` | done |
 | ll/dani-desktop-wallpaper | Optional later beat. Load with `?wallpaper=dani` once the file exists | Gemini photo grid `grid-room-1` | prompted |
 | desk-bliss-fallback | Desktop until a photo file exists | code-drawn SVG in `src/os/chrome.tsx` | code-drawn |
 

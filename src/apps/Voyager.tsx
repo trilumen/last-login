@@ -9,6 +9,7 @@ import { OurSpace } from './OurSpace';
 import { MailView } from './Local';
 import { Field } from '../input/keys';
 import { ui, uiBold, xp } from '../ui/type';
+import { OurSpaceMark } from '../os/OurSpaceMark';
 
 function parse(raw: string): { host: string; path: string } {
   const s = raw.trim().replace(/^https?:\/\//, '').replace(/^www\./, '');
@@ -62,12 +63,13 @@ export function Voyager() {
         <ToolIcon label="Home" glyph="⌂" onPress={() => visit('http://www.ourspace.com/')} />
         <View style={[styles.address, { minWidth: 0 }]}>
           <Text style={styles.addressTag}>Address</Text>
+          {host.includes('ourspace') ? <OurSpaceMark size={16} color="#003399" /> : null}
           <Field grow value={draft} onChange={setDraft} onSubmit={() => visit(draft.includes('://') ? draft : `http://${draft}`)} />
         </View>
         <ToolIcon label="Go" glyph="→" onPress={() => visit(draft.includes('://') ? draft : `http://${draft}`)} />
       </View>
       <View style={styles.favs}>
-        <Fav title="OurSpace" onPress={() => visit('http://www.ourspace.com/')} />
+        <Fav title="OurSpace" mark onPress={() => visit('http://www.ourspace.com/')} />
         <Fav title="History" onPress={() => { discover('saw-history'); visit('http://voyager.home/history'); }} />
         <Fav title="Searchly" onPress={() => visit('http://www.searchly.com/')} />
         <Fav title="Coldmail" onPress={() => visit('http://www.coldmail.com/')} />
@@ -146,9 +148,10 @@ function Tiny({ label, onPress }: { label: string; onPress: () => void }) {
   );
 }
 
-function Fav({ title, onPress }: { title: string; onPress: () => void }) {
+function Fav({ title, onPress, mark }: { title: string; onPress: () => void; mark?: boolean }) {
   return (
-    <Pressable onPress={onPress} style={styles.fav}>
+    <Pressable onPress={onPress} style={[styles.fav, { flexDirection: 'row', alignItems: 'center', gap: 4 }]}>
+      {mark ? <OurSpaceMark size={14} color="#003399" /> : null}
       <Text style={{ fontFamily: ui, fontSize: 12, color: xp.text }}>{title}</Text>
     </Pressable>
   );
