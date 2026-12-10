@@ -10,6 +10,7 @@ import { Field } from '../input/keys';
 import { Bim, FilesApp, MailView, Mines, PaintDino, PhoneApp, Wavamp } from '../apps/Local';
 import { Voyager } from '../apps/Voyager';
 import { comic, mono, ui, uiBold, xp } from '../ui/type';
+import { DeskIcon, DesktopWallpaper, LunaBar, PixelIcon, StartMenu, Sticky, Taskbar, useTrayClock } from './chrome';
 
 export function Stage() {
   const phase = useRun((s) => s.phase);
@@ -72,7 +73,7 @@ function Room() {
         <Text style={styles.corkTitle}>corkboard</Text>
         <Pressable onPress={() => { spend('look'); discover('saw-strip'); setLook(true); }}>
           <PhotoLook
-            shot={{ id: 'strip', art: 'll/photobooth-strip', camera: 'photobooth', caption: 'ME + MY #1 ★ LIL REX', quirks: ['no-stamp'] }}
+            shot={{ id: 'strip', art: 'll/dani-owen-photobooth', camera: 'photobooth', caption: 'ME + MY #1 ★ LIL REX', quirks: ['no-stamp'] }}
             width={180}
           />
         </Pressable>
@@ -119,16 +120,33 @@ function Desktop() {
     discover('saw-sticky');
   }, [discover]);
   const notes = NOTES.filter((n) => discoveries.includes(n.discovery));
+  const [startOpen, setStartOpen] = useState(false);
+  const [selected, setSelected] = useState<string | null>(null);
+  const clock = useTrayClock();
+  const openFromMenu = (id: string) => {
+    if (id === 'docs') setFiles('docs', null);
+    else if (id === 'pics') setFiles('pictures', null);
+    else if (id === 'recycle') setFiles('recycle', null);
+    else openWindow(id as 'voyager');
+  };
+  const icons = [
+    ['voyager', 'Internet Voyager'],
+    ['docs', 'My Documents'],
+    ['pics', 'My Pictures'],
+    ['wavamp', 'Wavamp'],
+    ['bim', 'BIM'],
+    ['mail', 'Coldmail'],
+    ['paint', 'Paint'],
+    ['mines', 'Mines'],
+    ['recycle', 'Recycle Bin'],
+  ] as const;
   return (
     <View style={styles.desk}>
-      <Bliss />
+      <View style={StyleSheet.absoluteFill}><DesktopWallpaper /></View>
       {windowId ? (
         <View style={styles.window}>
-          <View style={styles.titlebar}>
-            <Text style={styles.title}>{titleFor(windowId)}</Text>
-            <Pressable onPress={closeWindow} style={styles.x}><Text style={styles.xText}>X</Text></Pressable>
-          </View>
-          <View style={{ flex: 1 }}>
+          <LunaBar title={titleFor(windowId)} onMin={closeWindow} onMax={() => undefined} onClose={closeWindow} />
+          <View style={{ flex: 1, backgroundColor: '#ece9d8' }}>
             {windowId === 'voyager' ? <Voyager /> : null}
             {windowId === 'wavamp' ? <Wavamp /> : null}
             {windowId === 'bim' ? <Bim /> : null}
@@ -141,27 +159,26 @@ function Desktop() {
         </View>
       ) : (
         <View style={styles.icons}>
-          <Icon label="Internet Voyager" onPress={() => openWindow('voyager')} color="#6cf" />
-          <Icon label="Wavamp" onPress={() => openWindow('wavamp')} color="#b6ff4a" />
-          <Icon label="BIM" onPress={() => openWindow('bim')} color="#fc6" />
-          <Icon label="My Documents" onPress={() => setFiles('docs', null)} color="#fcb" />
-          <Icon label="My Pictures" onPress={() => setFiles('pictures', null)} color="#9cf" />
-          <Icon label="Recycle Bin" onPress={() => setFiles('recycle', null)} color="#ddd" />
-          <Icon label="Coldmail" onPress={() => openWindow('mail')} color="#f96" />
-          <Icon label="Paint" onPress={() => openWindow('paint')} color="#f9c" />
-          <Icon label="Mines" onPress={() => openWindow('mines')} color="#ccc" />
+          {icons.map(([id, label]) => (
+            <DeskIcon
+              key={id}
+              name={id}
+              label={label}
+              selected={selected === id}
+              onPress={() => {
+                setSelected(id);
+                openFromMenu(id);
+              }}
+            />
+          ))}
         </View>
       )}
       {!windowId ? (
         <View style={styles.notes}>
-          <View style={styles.sticky}>
-            <Text style={styles.stickyText}>DONT FORGET: charger. cash from the tin. leave the nano 4 R. delete hist??</Text>
-          </View>
-          <View style={[styles.sticky, styles.sticky2]}>
-            <Text style={styles.stickyText}>os pw = fave song (1 word) + his bday</Text>
-          </View>
+          <Sticky tone="yellow" rotate="2deg" text="DONT FORGET: charger. cash from the tin. leave the nano 4 R. delete hist??" />
+          <Sticky tone="pink" rotate="-3deg" text="os pw = fave song (1 word) + his bday" />
           {notes.slice(-2).map((n) => (
-            <View key={n.id} style={styles.owenNote}><Text style={styles.owenText}>{n.text}</Text></View>
+            <Sticky key={n.id} tone="cream" rotate="1deg" text={n.text} />
           ))}
         </View>
       ) : null}
@@ -171,17 +188,33 @@ function Desktop() {
         </Pressable>
       ) : null}
       {paywall ? <Paywall /> : null}
-      <View style={styles.task}>
-        <Pressable onPress={closeWindow} style={styles.start}><Text style={styles.startText}>start</Text></Pressable>
-        <TaskButton label="Voyager" onPress={() => openWindow('voyager')} on={windowId === 'voyager'} />
-        <TaskButton label="Wavamp" onPress={() => openWindow('wavamp')} on={windowId === 'wavamp'} />
-        <TaskButton label="BIM" onPress={() => openWindow('bim')} on={windowId === 'bim'} />
-        <TaskButton label="Files" onPress={() => setFiles('docs', null)} on={windowId === 'files'} />
-        <TaskButton label="Phone" onPress={() => openWindow('phone')} on={windowId === 'phone'} />
-        <View style={{ flex: 1 }} />
-        <Text style={styles.tray} numberOfLines={2}>{shutdownLine(elapsed, frozen)}</Text>
-      </View>
+      {startOpen ? <StartMenu onClose={() => setStartOpen(false)} onPick={openFromMenu} /> : null}
+      <Taskbar
+        clock={clock}
+        trayNote={shutdownLine(elapsed, frozen).replace('OurSpace will be shutting down in ', 'OS ')}
+        startOpen={startOpen}
+        onStart={() => setStartOpen((v) => !v)}
+      >
+        <TaskChip label="Voyager" icon="voyager" on={windowId === 'voyager'} onPress={() => openWindow('voyager')} />
+        <TaskChip label="Wavamp" icon="wavamp" on={windowId === 'wavamp'} onPress={() => openWindow('wavamp')} />
+        <TaskChip label="BIM" icon="bim" on={windowId === 'bim'} onPress={() => openWindow('bim')} />
+        <TaskChip label="Files" icon="docs" on={windowId === 'files'} onPress={() => setFiles('docs', null)} />
+        <TaskChip label="Phone" icon="phone" on={windowId === 'phone'} onPress={() => openWindow('phone')} />
+      </Taskbar>
     </View>
+  );
+}
+
+function TaskChip({ label, icon, on, onPress }: { label: string; icon: string; on: boolean; onPress: () => void }) {
+  return (
+    <Pressable onPress={onPress} style={[styles.taskBtn, on && styles.taskOn]}>
+      <View style={{ width: 18, height: 18, overflow: 'hidden' }}>
+        <View style={{ transform: [{ scale: 0.55 }], marginLeft: -7, marginTop: -7 }}>
+          <PixelIcon name={icon} />
+        </View>
+      </View>
+      <Text style={styles.taskText}>{label}</Text>
+    </Pressable>
   );
 }
 
@@ -263,7 +296,7 @@ const styles = StyleSheet.create({
   go: { backgroundColor: '#0d3f8f', paddingHorizontal: 12, paddingVertical: 6 },
   goText: { color: '#fff', fontFamily: uiBold },
   desk: { flex: 1 },
-  icons: { position: 'absolute', left: 8, top: 8, width: 110, gap: 8 },
+  icons: { position: 'absolute', left: 10, top: 12, width: 200, flexDirection: 'row', flexWrap: 'wrap' },
   icon: { alignItems: 'center', gap: 2 },
   glyph: { width: 36, height: 36, borderRadius: 4, borderWidth: 1, borderColor: 'rgba(0,0,0,0.3)' },
   iconLabel: { color: '#fff', fontFamily: ui, fontSize: 11, textAlign: 'center', textShadowColor: '#000', textShadowRadius: 3 },
@@ -281,8 +314,8 @@ const styles = StyleSheet.create({
   task: { position: 'absolute', left: 0, right: 0, bottom: 0, height: 40, zIndex: 5, backgroundColor: xp.task, flexDirection: 'row', alignItems: 'center', paddingHorizontal: 4, gap: 4 },
   start: { backgroundColor: xp.green, paddingHorizontal: 10, paddingVertical: 6, borderRadius: 4 },
   startText: { color: '#fff', fontFamily: uiBold },
-  taskBtn: { backgroundColor: '#3a6fd6', paddingHorizontal: 8, paddingVertical: 6 },
-  taskOn: { backgroundColor: '#163e8a' },
+  taskBtn: { flexDirection: 'row', alignItems: 'center', gap: 4, backgroundColor: 'rgba(255,255,255,0.12)', paddingHorizontal: 8, paddingVertical: 4, borderRadius: 3, marginRight: 4, borderWidth: 1, borderColor: 'rgba(255,255,255,0.2)' },
+  taskOn: { backgroundColor: 'rgba(8,40,120,0.55)' },
   taskText: { color: '#fff', fontFamily: ui, fontSize: 12 },
   tray: { color: '#fff', fontFamily: ui, fontSize: 10, maxWidth: 220, textAlign: 'right', paddingRight: 4 },
   toast: { position: 'absolute', right: 8, bottom: 48, maxWidth: 280, backgroundColor: '#fff8d6', borderWidth: 2, borderColor: '#c9a227', padding: 8 },

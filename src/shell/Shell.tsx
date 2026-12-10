@@ -6,7 +6,7 @@ import { START_ISO } from '@game/content/costs';
 import { freshlyDeleted } from '@game/content/schedule';
 import { CLOCK_TEXTS } from '@game/content/world';
 import { useRun } from '@game/state';
-import { readHinge } from '../../modules/hinge/src';
+import { FoldProvider, TableHalves, useFold } from '../fold/Fold';
 import { XpKeyboard } from '../input/keys';
 import { PhoneApp } from '../apps/Local';
 import { Stage } from '../os/Stage';
@@ -26,6 +26,15 @@ function initialPosture(): Posture {
 }
 
 export function Shell() {
+  return (
+    <FoldProvider>
+      <ShellBody />
+    </FoldProvider>
+  );
+}
+
+function ShellBody() {
+  const fold = useFold();
   const insets = useSafeAreaInsets();
   const [posture, setPosture] = useState<Posture>(initialPosture);
   const [override, setOverride] = useState(query('posture') != null);
@@ -71,16 +80,10 @@ export function Shell() {
   }, [elapsed, noticed, fired, noticeDeletes, fireEvents]);
 
   useEffect(() => {
-    const t = setInterval(() => {
-      if (override) return;
-      const snap = readHinge();
-      if (!snap.available) return;
-      if (snap.posture === 'laptop') setPosture('laptop');
-      else if (snap.posture === 'flat') setPosture('open');
-      else if (snap.posture === 'closed') setPosture('outer');
-    }, 1000);
-    return () => clearInterval(t);
-  }, [override]);
+    if (override) return;
+    if (fold.posture === 'table') setPosture('laptop');
+    else setPosture('open');
+  }, [fold.posture, override]);
 
   const choose = (p: Posture) => {
     setOverride(true);
@@ -113,13 +116,17 @@ export function Shell() {
         </View>
       ) : null}
       {posture === 'laptop' ? (
-        <View style={{ flex: 1 }}>
-          <View style={{ flex: 1 }}>{monitor}</View>
-          <View style={styles.hinge} />
+        fold.posture === 'table' ? (
+          <TableHalves top={monitor} bottom={<XpKeyboard />} flat={monitor} />
+        ) : (
           <View style={{ flex: 1 }}>
-            <XpKeyboard />
+            <View style={{ flex: 1 }}>{monitor}</View>
+            <View style={styles.hinge} />
+            <View style={{ flex: 1 }}>
+              <XpKeyboard />
+            </View>
           </View>
-        </View>
+        )
       ) : null}
       {posture === 'open' || posture === 'phone' ? monitor : null}
     </View>

@@ -8,6 +8,7 @@ import { useRun } from '@game/state';
 import { PhotoLook } from '../photo/PhotoLook';
 import { Field } from '../input/keys';
 import { comic, impact, monoBold, serif, ui, uiBold } from '../ui/type';
+import { Marquee } from '../os/chrome';
 
 const GLITTER = ['#ff3ea5', '#7af0ff', '#ffe14a', '#b6ff4a', '#ff7a18', '#ffffff'];
 
@@ -40,8 +41,8 @@ function Home({ onNav, elapsed, frozen }: { onNav: (path: string) => void; elaps
   return (
     <ScrollView style={{ backgroundColor: '#c5d5ef' }} contentContainerStyle={styles.page}>
       <Banner />
-      <Text style={styles.logo}>OurSpace</Text>
-      <Text style={styles.tag}>a place for friends</Text>
+<View style={styles.siteHead}><Text style={styles.logo}>OurSpace</Text><Text style={styles.tag}>a place for friends</Text></View>
+        <Marquee text="★ welcome to ourspace ★ dani is online ★ rawr means i love you in dinosaur ★ thx for the add ★ pc4pc ★ layouts for trade ★ " />
       <View style={styles.loginCard}>
         <Text style={styles.cardTitle}>Member login</Text>
         <Text style={styles.small}>Email remembered on this computer: dani_rawrxo@coldmail.com</Text>
@@ -107,6 +108,8 @@ function ProfilePage({ profileId, full, onNav }: { profileId: string; full: bool
   return (
     <ScrollView style={{ backgroundColor: L.tile }} contentContainerStyle={{ padding: 10 }}>
       <Banner />
+      <View style={styles.siteHead}><Text style={styles.logoSmall}>OurSpace</Text></View>
+      <Marquee text={`★ ${profile.display} ★ ${profile.headline} ★ thx for the add ★ pc4pc ★ `} />
       <View style={[styles.profile, { backgroundColor: L.bg, borderColor: L.accent }]}>
         <Text style={[styles.display, { color: L.accent, fontFamily: impact }]}>{profile.display}</Text>
         {L.glitter ? <Glitter text={profile.headline} /> : <Text style={[styles.headline, { color: L.text, fontFamily: comic }]}>{profile.headline}</Text>}
@@ -277,7 +280,8 @@ function Login({ onNav }: { onNav: (path: string) => void }) {
   return (
     <ScrollView style={{ backgroundColor: '#c5d5ef' }} contentContainerStyle={styles.page}>
       <Banner />
-      <Text style={styles.logo}>OurSpace</Text>
+      <View style={styles.siteHead}><Text style={styles.logo}>OurSpace</Text></View>
+      <Marquee text="★ log in ★ the servers are coming down ★ a flagged account stays flagged ★ " />
       <View style={styles.loginCard}>
         <Text style={styles.cardTitle}>Log in</Text>
         <Text style={styles.small}>Email: dani_rawrxo@coldmail.com</Text>
@@ -337,7 +341,9 @@ const styles = StyleSheet.create({
   page: { padding: 12, gap: 8, width: 800, alignSelf: 'center' },
   banner: { backgroundColor: '#fff3b0', borderWidth: 1, borderColor: '#c9a227', padding: 6 },
   bannerText: { fontFamily: uiBold, fontSize: 12, color: '#5c4300' },
-  logo: { fontFamily: impact, fontSize: 42, color: '#1d4e89', letterSpacing: -1 },
+  siteHead: { backgroundColor: '#003399', paddingHorizontal: 8, paddingVertical: 4, borderBottomWidth: 3, borderBottomColor: '#ff9900' },
+  logo: { fontFamily: impact, fontSize: 36, color: '#fff', letterSpacing: -1 },
+  logoSmall: { fontFamily: impact, fontSize: 22, color: '#fff' },
   tag: { fontFamily: comic, fontSize: 16, color: '#e85d04', marginTop: -6 },
   loginCard: { backgroundColor: '#fff', borderWidth: 2, borderColor: '#1d4e89', padding: 10, gap: 6 },
   cardTitle: { fontFamily: uiBold, fontSize: 16, color: '#1d4e89' },

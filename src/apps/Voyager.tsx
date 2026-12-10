@@ -49,16 +49,22 @@ export function Voyager() {
         ))}
       </View>
       <View style={styles.nav}>
-        <Tiny label="Back" onPress={() => {
+        <ToolIcon label="Back" glyph="◀" onPress={() => {
           const prev = back[back.length - 1];
           if (!prev) return;
           setBack((b) => b.slice(0, -1));
           setDraft(prev);
           go(prev);
         }} />
-        <Tiny label="Home" onPress={() => visit('http://www.ourspace.com/')} />
-        <Field value={draft} onChange={setDraft} onSubmit={() => visit(draft.includes('://') ? draft : `http://${draft}`)} />
-        <Tiny label="Go" onPress={() => visit(draft.includes('://') ? draft : `http://${draft}`)} />
+        <ToolIcon label="Forward" glyph="▶" onPress={() => undefined} />
+        <ToolIcon label="Stop" glyph="✕" onPress={() => undefined} />
+        <ToolIcon label="Refresh" glyph="↻" onPress={() => go(url)} />
+        <ToolIcon label="Home" glyph="⌂" onPress={() => visit('http://www.ourspace.com/')} />
+        <View style={styles.address}>
+          <Text style={styles.addressTag}>Address</Text>
+          <Field value={draft} onChange={setDraft} onSubmit={() => visit(draft.includes('://') ? draft : `http://${draft}`)} />
+        </View>
+        <ToolIcon label="Go" glyph="→" onPress={() => visit(draft.includes('://') ? draft : `http://${draft}`)} />
       </View>
       <View style={styles.favs}>
         <Fav title="OurSpace" onPress={() => visit('http://www.ourspace.com/')} />
@@ -123,6 +129,15 @@ function History() {
   );
 }
 
+function ToolIcon({ label, glyph, onPress }: { label: string; glyph: string; onPress: () => void }) {
+  return (
+    <Pressable onPress={onPress} style={styles.tool}>
+      <Text style={styles.toolGlyph}>{glyph}</Text>
+      <Text style={styles.toolLabel}>{label}</Text>
+    </Pressable>
+  );
+}
+
 function Tiny({ label, onPress }: { label: string; onPress: () => void }) {
   return (
     <Pressable onPress={onPress} style={styles.tiny}>
@@ -142,7 +157,12 @@ function Fav({ title, onPress }: { title: string; onPress: () => void }) {
 const styles = StyleSheet.create({
   menu: { flexDirection: 'row', gap: 10, paddingHorizontal: 8, paddingVertical: 2, backgroundColor: xp.window },
   menuItem: { fontFamily: ui, fontSize: 12 },
-  nav: { flexDirection: 'row', gap: 4, alignItems: 'center', padding: 4, backgroundColor: xp.window },
+  nav: { flexDirection: 'row', gap: 2, alignItems: 'center', padding: 4, backgroundColor: '#ece9d8', borderBottomWidth: 1, borderBottomColor: '#fff', borderTopWidth: 1, borderTopColor: '#aca899' },
+  tool: { width: 46, alignItems: 'center', paddingVertical: 2 },
+  toolGlyph: { fontSize: 14, color: '#1a4f9c' },
+  toolLabel: { fontFamily: ui, fontSize: 9, color: '#222' },
+  address: { flex: 1, flexDirection: 'row', alignItems: 'center', gap: 4 },
+  addressTag: { fontFamily: ui, fontSize: 11, color: '#333' },
   favs: { flexDirection: 'row', gap: 6, alignItems: 'center', paddingHorizontal: 6, paddingVertical: 3, backgroundColor: '#efece2', flexWrap: 'wrap' },
   fav: { backgroundColor: '#fff', borderWidth: 1, borderColor: '#bbb', paddingHorizontal: 6, paddingVertical: 2 },
   tiny: { backgroundColor: '#e4e1d6', borderWidth: 1, borderColor: '#888', paddingHorizontal: 6, paddingVertical: 4 },

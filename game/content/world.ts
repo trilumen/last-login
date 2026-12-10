@@ -93,7 +93,7 @@ Ms. Kellner says I am not supposed to say "this is personal" in paragraph one. I
     name: 'MALL BOOTH 2006.jpg',
     where: 'pictures',
     kind: 'photo',
-    art: 'll/photobooth-strip',
+    art: 'll/dani-owen-photobooth',
     body: 'ME + MY #1 ★ LIL REX',
   },
   {
@@ -101,14 +101,14 @@ Ms. Kellner says I am not supposed to say "this is personal" in paragraph one. I
     name: 'mirror.jpg',
     where: 'pictures',
     kind: 'photo',
-    art: 'll/dani-mirror',
+    art: 'll/dani-mirror-belt',
   },
   {
     id: 'cake',
     name: 'rex bday.jpg',
     where: 'pictures',
     kind: 'photo',
-    art: 'll/dino-cake',
+    art: 'll/owen-9th-birthday',
   },
   {
     id: 'bo',

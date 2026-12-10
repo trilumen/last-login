@@ -38,10 +38,9 @@ The trackpad does nothing. Touch the screen. The keyboard types into whichever f
 
 You can also open the preview with a query, which is what the screenshots use:
 
-- `?posture=laptop`
-- `?posture=open`
-- `?posture=outer`
-- `?posture=phone`
+- `?fold=table` stands the preview up like a laptop (Sully's fold preview)
+- `?fold=book` puts a vertical crease down the middle
+- `?posture=laptop` `open` `outer` `phone` forces a screenshot layout
 - `?shot=boot` `login` `desktop` `ourspace` `bim` `phone` `paywall` `deleted`
 - `?hud=0` hides the toggle
 
@@ -64,26 +63,34 @@ Reset in the corner wipes the save on this browser.
 
 ## Art
 
-Prompts and the slice index, in Joist's 2×2 grid format:
+Grid prompts live next to Joist's helper format:
 
-- `art/prompts/last_login_grid_prompts.txt`
-- `art/prompts/last_login_grid_index.json`
+- `scripts/grid_prompts.txt`
+- `scripts/grid_index.json`
 
-Generate a square image per grid, save it as `<grid_id>.png`, then from this folder:
+The first three grids (`grid-dani-1`, `grid-dani-2`, `grid-dani-3`) match panels Tom already has. The rest cover the story bible's shot list. Output paths are `/Users/trose/Developer/last-login/art/gemini-in/<name>.jpg` at 1024×1024. Art keys in the game are `ll/<name>`.
+
+`scripts/grid_prompts.txt` is grouped into batches of 6 (the last batch is shorter). Paste one whole batch into Gemini. The block at the top of the batch tells it to make every grid in that batch in one reply, in the listed order, without waiting to be asked for the next one. It also tells Gemini to write each grid's id in bold in the chat right above that image (for example **grid-mari-1**) and never to put any text inside the images.
+
+Save each image as `<grid_id>.png`, then from this folder:
 
 ```bash
 python3 ../joist/scripts/gemini_grid_helper.py \
-  --index art/prompts/last_login_grid_index.json \
-  --slice ~/Downloads/last-login-grids
+  --index scripts/grid_index.json \
+  --slice ~/Downloads/gemini-grids-last-login
 ```
 
-Slices land in `art/gemini-in/`. Finished art can also live in `art/final`. Then:
+Then:
 
 ```bash
 npm run art
 ```
 
-That runs Joist's `sync-art.js` with prefix `ll` and rewrites `game/art.generated.ts`. Until a file exists, the picture is a placeholder with its art key. Each photo's `camera` and `quirks` in the profile data are applied in `src/photo/PhotoLook.tsx`. Do not bake date stamps or flash into the Gemini image.
+That runs Joist's `sync-art.js` with prefix `ll` and rewrites `game/art.generated.ts`. Until a file exists, the picture is a placeholder with its art key. Each photo's `camera` and `quirks` are applied in `src/photo/PhotoLook.tsx`. Keep the Gemini photos clean. The desktop falls back to a drawn Bliss-style wallpaper until `ll/dani-desktop-wallpaper` exists.
+
+## Duo fold
+
+The hinge is the same module Sully uses in `trilumen/permitlogic-ai`: `modules/fold/ios/FoldModule.swift` and `components/Fold.tsx`. It reads the iOS 27.1 division reserved region and reports a crease. Postures are `flat`, `table` (laptop), and `book`. In the web preview, `?fold=table` or `?fold=book` tries a layout. `?posture=laptop|open|outer|phone` still forces a screenshot layout.
 
 ## Audio
 

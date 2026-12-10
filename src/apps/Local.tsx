@@ -311,9 +311,9 @@ export function PhoneApp() {
 }
 
 const styles = StyleSheet.create({
-  amp: { flex: 1, backgroundColor: '#1b1f18', padding: 8, gap: 4 },
-  ampTitle: { color: '#b6ff4a', fontFamily: uiBold, letterSpacing: 3 },
-  ampNow: { color: '#e8ffc8', fontFamily: mono, fontSize: 14 },
+  amp: { flex: 1, backgroundColor: '#2a2e28', padding: 8, gap: 4, borderWidth: 3, borderColor: '#6a7058', borderRadius: 6 },
+  ampTitle: { color: '#d6ff6a', fontFamily: uiBold, letterSpacing: 3, backgroundColor: '#10140c', padding: 6, borderWidth: 2, borderColor: '#3a4030' },
+  ampNow: { color: '#b6ff4a', fontFamily: mono, fontSize: 14, backgroundColor: '#0c1208', padding: 8, borderWidth: 2, borderColor: '#1a3a12' },
   ampArtist: { color: '#9c9', fontFamily: ui, fontSize: 12 },
   ampNote: { color: '#d7e8c4', fontFamily: ui, fontSize: 12, lineHeight: 16 },
   phoneText: { color: '#f2f2f2', fontFamily: ui, fontSize: 13, lineHeight: 18 },
