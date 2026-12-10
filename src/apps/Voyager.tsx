@@ -60,9 +60,9 @@ export function Voyager() {
         <ToolIcon label="Stop" glyph="✕" onPress={() => undefined} />
         <ToolIcon label="Refresh" glyph="↻" onPress={() => go(url)} />
         <ToolIcon label="Home" glyph="⌂" onPress={() => visit('http://www.ourspace.com/')} />
-        <View style={styles.address}>
+        <View style={[styles.address, { minWidth: 0 }]}>
           <Text style={styles.addressTag}>Address</Text>
-          <Field value={draft} onChange={setDraft} onSubmit={() => visit(draft.includes('://') ? draft : `http://${draft}`)} />
+          <Field grow value={draft} onChange={setDraft} onSubmit={() => visit(draft.includes('://') ? draft : `http://${draft}`)} />
         </View>
         <ToolIcon label="Go" glyph="→" onPress={() => visit(draft.includes('://') ? draft : `http://${draft}`)} />
       </View>

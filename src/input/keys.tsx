@@ -39,6 +39,7 @@ export function Field({
   placeholder,
   secure,
   light,
+  grow,
 }: {
   value: string;
   onChange: (v: string) => void;
@@ -46,6 +47,7 @@ export function Field({
   placeholder?: string;
   secure?: boolean;
   light?: boolean;
+  grow?: boolean;
 }) {
   const { setApi } = useContext(Ctx);
   const ref = useRef(value);
@@ -67,7 +69,7 @@ export function Field({
           submit: () => onSubmit?.(),
         })
       }
-      style={[styles.field, light && styles.fieldLight]}
+      style={[styles.field, light && styles.fieldLight, grow && { flexGrow: 1, flexShrink: 1, minWidth: 0, width: '100%' }]}
     />
   );
 }

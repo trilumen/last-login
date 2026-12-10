@@ -1,6 +1,9 @@
 import { useEffect, useState, type ReactNode } from 'react';
 import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
+import Svg, { Defs, Path, Pattern, Rect } from 'react-native-svg';
+import { Picture } from '@joist/media/Picture';
 import { profileById, PROFILES } from '@game/content/profiles';
+import type { Profile } from '@game/content/types';
 import { isDeleted } from '@game/content/schedule';
 import { shutdownLine } from '@game/content/costs';
 import { checkSpace } from '@game/content/puzzles';
@@ -91,7 +94,6 @@ function ProfilePage({ profileId, full, onNav }: { profileId: string; full: bool
   const discover = useRun((s) => s.discover);
   const playSong = useRun((s) => s.playSong);
   const spaceIn = useRun((s) => s.spaceIn);
-  const sawRex = useRun((s) => s.discoveries.includes('saw-lil-rex'));
   useEffect(() => {
     if (profile.id !== 'danirawrrr' || !full) return;
     discover('saw-layout');
@@ -103,6 +105,10 @@ function ProfilePage({ profileId, full, onNav }: { profileId: string; full: bool
     if (profile.id === 'lilrexrawr') discover('saw-lil-rex');
     if (profile.id === 'danirawrrr' && !full) discover('saw-music');
   }, [profile.id, full, discover]);
+
+  if (profile.id === 'danirawrrr') {
+    return <DaniPage profile={profile} full={full} onNav={onNav} discover={discover} playSong={playSong} />;
+  }
 
   const L = profile.layout;
   return (
@@ -119,7 +125,6 @@ function ProfilePage({ profileId, full, onNav }: { profileId: string; full: bool
             style={styles.lastLogin}
           >
             <Text style={[styles.lastLoginText, { fontFamily: monoBold }]}>Last Login: 11/2/2011</Text>
-            <Text style={styles.smallLight}>{sawRex ? 'Tap it. He already opened #1.' : 'It has been sitting in the header the whole time.'}</Text>
           </Pressable>
         ) : null}
         <View style={styles.columns}>
@@ -245,6 +250,227 @@ function ProfilePage({ profileId, full, onNav }: { profileId: string; full: bool
   );
 }
 
+function DaniPage({
+  profile,
+  full,
+  onNav,
+  discover,
+  playSong,
+}: {
+  profile: Profile;
+  full: boolean;
+  onNav: (path: string) => void;
+  discover: (id: string) => void;
+  playSong: (id: string) => void;
+}) {
+  const L = profile.layout;
+  const pic = profile.photos[0];
+  return (
+    <ScrollView style={{ backgroundColor: '#1a0614' }} contentContainerStyle={{ padding: 8 }}>
+      <Banner />
+      <View style={styles.siteHead}><Text style={styles.logoSmall}>OurSpace</Text></View>
+      <Marquee text="★ x.dani.x ★ rawr means i love you in dinosaur ★ pc4pc ★ thx for the add ★ leave the porchlight on ★ " />
+      <CheckerBar />
+      <View style={styles.daniShell}>
+        <StarTile />
+        <View style={{ padding: 8, gap: 8 }}>
+          <View style={styles.daniTop}>
+            <Text style={[styles.display, { color: '#ffe14a', fontFamily: impact, fontSize: 26 }]}>{profile.display}</Text>
+            <View style={{ flexDirection: 'row', gap: 8, alignItems: 'center', flexWrap: 'wrap' }}>
+              <Glitter text={profile.headline} />
+              <Blinky text="★ RAW R ★" color="#ff3ea5" />
+              <Blinky text="BEST FRIENDS" color="#7af0ff" />
+              <Stamp text="PC4PC" color="#ffe14a" rotate="-8deg" />
+              <Stamp text="xoxo" color="#ff7ad9" rotate="6deg" />
+            </View>
+          </View>
+          <View style={styles.playerWide}>
+            <Text style={styles.playerNow}>▶ autoplay</Text>
+            <Text style={[styles.playerTitle, { fontFamily: comic }]}>{profile.music}</Text>
+            <Text style={styles.playerText}>{profile.songAvailable ? '▶ playing' : 'This song is no longer available'}</Text>
+            {profile.wavampId ? (
+              <Pressable onPress={() => playSong(profile.wavampId!)}>
+                <Text style={styles.playerLink}>Open the mp3 in Wavamp</Text>
+              </Pressable>
+            ) : null}
+          </View>
+          {full ? (
+            <Pressable onPress={() => discover('saw-last-login')} style={styles.lastLogin}>
+              <Text style={[styles.lastLoginText, { fontFamily: monoBold }]}>Last Login: 11/2/2011</Text>
+            </Pressable>
+          ) : null}
+          <View style={styles.columns}>
+            <View style={[styles.side, { width: 250 }]}>
+              <View style={styles.picBox}>
+                {pic ? (
+                  <View style={{ width: 112, height: 112, overflow: 'hidden', borderWidth: 3, borderColor: '#fff' }}>
+                    <Picture art={pic.art} fill />
+                  </View>
+                ) : null}
+                <View style={styles.onlineRow}>
+                  <View style={styles.onlineDot} />
+                  <Text style={styles.onlineText}>Online Now!</Text>
+                </View>
+              </View>
+              <Glass label="Extended Network" accent={L.accent}>
+                <Text style={[styles.body, { color: '#fff', fontFamily: impact, fontSize: 15 }]}>x.dani.x is in your extended network</Text>
+                <Text style={styles.contactLink}>Add to Friends</Text>
+                <Text style={styles.contactLink}>Send Message</Text>
+              </Glass>
+              <Glass label="Contact" accent="#7af0ff">
+                <Line k="Mood" v={profile.mood} color="#fff" />
+                <Line k="Age" v={profile.age} color="#fff" />
+                <Line k="Location" v={profile.location} color="#fff" />
+                <Line k="Last login" v={full ? '11/2/2011' : '—'} color="#ffe14a" />
+              </Glass>
+              {full && profile.top8 ? (
+                <Glass label="Dani's Top 8" accent="#ff4fa3">
+                  <View style={styles.topGrid}>
+                    {profile.top8.map((id, i) => {
+                      const friend = profileById(id);
+                      return (
+                        <Pressable key={id} style={styles.topCell} onPress={() => onNav(`/${id}`)}>
+                          <Thumb art={friend?.photos[0]?.art} size={64} />
+                          <Text style={styles.topRank}>#{i + 1}</Text>
+                          <Text style={styles.topName} numberOfLines={2}>{friend?.display ?? id}</Text>
+                        </Pressable>
+                      );
+                    })}
+                  </View>
+                </Glass>
+              ) : null}
+            </View>
+            <View style={{ flex: 1, gap: 8 }}>
+              <Glass label="About me" accent="#ffe14a">
+                <Text style={[styles.body, { color: '#fff', fontFamily: comic, fontSize: 15 }]}>{profile.about}</Text>
+              </Glass>
+              {profile.who ? (
+                <Glass label="Who I'd like to meet" accent="#7af0ff">
+                  <Text style={[styles.body, { color: '#fff', fontFamily: impact, fontSize: 16 }]}>{profile.who}</Text>
+                </Glass>
+              ) : null}
+              {profile.interests ? (
+                <Glass label="Interests" accent="#b6ff4a">
+                  <Text style={[styles.body, { color: '#fff', fontFamily: serif, fontSize: 14 }]}>{profile.interests}</Text>
+                </Glass>
+              ) : null}
+              {profile.heroes ? (
+                <Glass label="Heroes" accent="#ff7a18">
+                  <Text style={[styles.body, { color: '#fff', fontFamily: comic }]}>{profile.heroes}</Text>
+                </Glass>
+              ) : null}
+              {!full ? (
+                <Pressable onPress={() => onNav('/login')} style={styles.btn}>
+                  <Text style={styles.btnText}>Log in to see comments, bulletins, and her Top 8</Text>
+                </Pressable>
+              ) : null}
+              {full && profile.blogs?.map((b) => (
+                <Glass key={b.id} label={`Blog · ${b.when}`} accent="#ff4fa3">
+                  <Text style={{ color: '#ffe14a', fontFamily: impact, fontSize: 18 }}>{b.title}</Text>
+                  <Text style={[styles.body, { color: '#fff', fontFamily: serif }]}>{b.body}</Text>
+                </Glass>
+              ))}
+              {full && profile.bulletins?.map((b) => (
+                <Glass key={b.id} label={`Bulletin · ${b.when}`} accent="#7af0ff">
+                  <Text style={{ color: '#7af0ff', fontFamily: uiBold }}>{b.title}</Text>
+                  <Text style={[styles.body, { color: '#fff', fontFamily: comic }]}>{b.body}</Text>
+                </Glass>
+              ))}
+              {full ? (
+                <Glass label="Comments" accent="#ffe14a">
+                  {profile.comments.map((c) => {
+                    const author = profileById(c.authorId);
+                    return (
+                      <Pressable key={c.id} onPress={() => onNav(`/${c.authorId}`)} style={styles.commentRow}>
+                        <Thumb art={author?.photos[0]?.art} size={48} />
+                        <View style={{ flex: 1 }}>
+                          <Text style={{ color: '#ffe14a', fontFamily: uiBold }}>{author?.display ?? c.authorId}</Text>
+                          <Text style={{ color: '#fff', fontFamily: comic, fontSize: 13 }}>{c.text}</Text>
+                          <Text style={styles.smallLight}>{c.when}</Text>
+                        </View>
+                      </Pressable>
+                    );
+                  })}
+                </Glass>
+              ) : null}
+              {profile.photos.length ? (
+                <Glass label="Pics" accent="#ff4fa3">
+                  <ScrollView horizontal contentContainerStyle={{ gap: 10 }}>
+                    {profile.photos.map((p) => (
+                      <PhotoLook key={p.id} shot={p} />
+                    ))}
+                  </ScrollView>
+                </Glass>
+              ) : null}
+              {L.credit ? <Text style={{ color: '#ffe14a', fontFamily: comic }}>{L.credit}</Text> : null}
+            </View>
+          </View>
+        </View>
+      </View>
+    </ScrollView>
+  );
+}
+
+function StarTile() {
+  return (
+    <Svg style={StyleSheet.absoluteFill} pointerEvents="none">
+      <Defs>
+        <Pattern id="danistars" width="42" height="42" patternUnits="userSpaceOnUse">
+          <Rect width="42" height="42" fill="#14040f" />
+          <Path d="M21 6 L23.2 16 L33 16 L25 22 L28 32 L21 26 L14 32 L17 22 L9 16 L18.8 16 Z" fill="#ff4fa3" />
+          <Path d="M6 4 L6.6 6.2 L8.8 6.2 L7 7.6 L7.6 9.8 L6 8.6 L4.4 9.8 L5 7.6 L3.2 6.2 L5.4 6.2 Z" fill="#ffe14a" />
+        </Pattern>
+      </Defs>
+      <Rect width="100%" height="100%" fill="url(#danistars)" />
+    </Svg>
+  );
+}
+
+function CheckerBar() {
+  return (
+    <Svg width="100%" height={12} viewBox="0 0 240 12" preserveAspectRatio="none">
+      {Array.from({ length: 24 }, (_, i) => (
+        <Rect key={i} x={i * 10} y="0" width="10" height="12" fill={i % 2 === 0 ? '#111' : '#ffe14a'} />
+      ))}
+    </Svg>
+  );
+}
+
+function Thumb({ art, size }: { art?: string; size: number }) {
+  if (!art) return <View style={{ width: size, height: size, backgroundColor: '#ff4fa3', borderWidth: 2, borderColor: '#fff' }} />;
+  return (
+    <View style={{ width: size, height: size, overflow: 'hidden', borderWidth: 2, borderColor: '#fff', backgroundColor: '#222' }}>
+      <Picture art={art} fill />
+    </View>
+  );
+}
+
+function Blinky({ text, color }: { text: string; color: string }) {
+  const [on, setOn] = useState(true);
+  useEffect(() => {
+    const t = setInterval(() => setOn((v) => !v), 480);
+    return () => clearInterval(t);
+  }, []);
+  return <Text style={{ opacity: on ? 1 : 0.15, color, fontFamily: impact, fontSize: 16 }}>{text}</Text>;
+}
+
+function Stamp({ text, color, rotate }: { text: string; color: string; rotate: string }) {
+  return (
+    <View style={[styles.stamp, { borderColor: color, transform: [{ rotate }] }]}>
+      <Text style={{ color, fontFamily: impact, fontSize: 13 }}>{text}</Text>
+    </View>
+  );
+}
+
+function Glass({ label, accent, children }: { label: string; accent: string; children: ReactNode }) {
+  return (
+    <View style={[styles.glass, { borderColor: accent }]}>
+      <Text style={[styles.boxLabel, { backgroundColor: accent, fontFamily: comic }]}>{label}</Text>
+      <View style={{ padding: 8, gap: 4 }}>{children}</View>
+    </View>
+  );
+}
+
 function Glitter({ text }: { text: string }) {
   const [n, setN] = useState(0);
   useEffect(() => {
@@ -358,6 +584,24 @@ const styles = StyleSheet.create({
   personName: { fontFamily: comic, fontSize: 13, color: '#111' },
   struck: { textDecorationLine: 'line-through', color: '#888' },
   profile: { borderWidth: 4, padding: 8 },
+  daniShell: { borderWidth: 4, borderColor: '#ff4fa3', overflow: 'hidden', position: 'relative' },
+  daniTop: { gap: 4 },
+  picBox: { alignItems: 'center', gap: 4, backgroundColor: 'rgba(0,0,0,0.35)', padding: 6, borderWidth: 2, borderColor: '#ffe14a' },
+  onlineRow: { flexDirection: 'row', alignItems: 'center', gap: 6 },
+  onlineDot: { width: 12, height: 12, borderRadius: 6, backgroundColor: '#3caf45', borderWidth: 2, borderColor: '#fff' },
+  onlineText: { color: '#b6ff4a', fontFamily: uiBold, fontSize: 13 },
+  glass: { borderWidth: 2, backgroundColor: 'rgba(12,0,10,0.62)' },
+  playerWide: { backgroundColor: 'rgba(0,0,0,0.72)', borderWidth: 2, borderColor: '#ffe14a', padding: 8, gap: 2 },
+  playerNow: { color: '#b6ff4a', fontFamily: uiBold, fontSize: 11, letterSpacing: 1 },
+  playerTitle: { color: '#fff', fontSize: 14 },
+  playerLink: { color: '#7af0ff', fontFamily: uiBold, textDecorationLine: 'underline', marginTop: 4 },
+  contactLink: { color: '#7af0ff', fontFamily: uiBold, fontSize: 13, textDecorationLine: 'underline' },
+  topGrid: { flexDirection: 'row', flexWrap: 'wrap', gap: 6 },
+  topCell: { width: 108, alignItems: 'center', gap: 2 },
+  topRank: { color: '#ffe14a', fontFamily: uiBold, fontSize: 11 },
+  topName: { color: '#fff', fontFamily: comic, fontSize: 10, textAlign: 'center' },
+  commentRow: { flexDirection: 'row', gap: 8, borderTopWidth: 1, borderTopColor: 'rgba(255,255,255,0.2)', paddingVertical: 6 },
+  stamp: { borderWidth: 2, paddingHorizontal: 6, paddingVertical: 2, backgroundColor: 'rgba(0,0,0,0.35)' },
   display: { fontSize: 22 },
   headline: { fontSize: 16, marginVertical: 4 },
   lastLogin: { backgroundColor: '#2a0a18', borderWidth: 1, borderColor: '#ff4fa3', padding: 8, marginVertical: 6 },

@@ -119,7 +119,8 @@ function Desktop() {
   useEffect(() => {
     discover('saw-sticky');
   }, [discover]);
-  const notes = NOTES.filter((n) => discoveries.includes(n.discovery));
+  const setPhase = useRun((s) => s.setPhase);
+  const notes = NOTES.filter((n) => discoveries.includes(n.discovery) && n.id !== 'plan');
   const [startOpen, setStartOpen] = useState(false);
   const [selected, setSelected] = useState<string | null>(null);
   const clock = useTrayClock();
@@ -177,7 +178,7 @@ function Desktop() {
         <View style={styles.notes}>
           <Sticky tone="yellow" rotate="2deg" text="DONT FORGET: charger. cash from the tin. leave the nano 4 R. delete hist??" />
           <Sticky tone="pink" rotate="-3deg" text="os pw = fave song (1 word) + his bday" />
-          {notes.slice(-2).map((n) => (
+          {notes.slice(-1).map((n) => (
             <Sticky key={n.id} tone="cream" rotate="1deg" text={n.text} />
           ))}
         </View>
@@ -188,7 +189,14 @@ function Desktop() {
         </Pressable>
       ) : null}
       {paywall ? <Paywall /> : null}
-      {startOpen ? <StartMenu onClose={() => setStartOpen(false)} onPick={openFromMenu} /> : null}
+      {startOpen ? (
+        <StartMenu
+          onClose={() => setStartOpen(false)}
+          onPick={openFromMenu}
+          onLogOff={() => { setStartOpen(false); setPhase('login'); }}
+          onTurnOff={() => { setStartOpen(false); setPhase('boot'); }}
+        />
+      ) : null}
       <Taskbar
         clock={clock}
         trayNote={shutdownLine(elapsed, frozen).replace('OurSpace will be shutting down in ', 'OS ')}
@@ -296,7 +304,7 @@ const styles = StyleSheet.create({
   go: { backgroundColor: '#0d3f8f', paddingHorizontal: 12, paddingVertical: 6 },
   goText: { color: '#fff', fontFamily: uiBold },
   desk: { flex: 1 },
-  icons: { position: 'absolute', left: 10, top: 12, width: 200, flexDirection: 'row', flexWrap: 'wrap' },
+  icons: { position: 'absolute', left: 4, top: 4, width: 192, flexDirection: 'row', flexWrap: 'wrap', alignContent: 'flex-start' },
   icon: { alignItems: 'center', gap: 2 },
   glyph: { width: 36, height: 36, borderRadius: 4, borderWidth: 1, borderColor: 'rgba(0,0,0,0.3)' },
   iconLabel: { color: '#fff', fontFamily: ui, fontSize: 11, textAlign: 'center', textShadowColor: '#000', textShadowRadius: 3 },
