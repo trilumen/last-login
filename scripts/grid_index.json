@@ -1,143 +1,5 @@
 [
   {
-    "grid_id": "grid-dani-1",
-    "aspect": "1:1",
-    "slots": {
-      "top-left": {
-        "repo": "last-login",
-        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/dani-myspace-angle.jpg",
-        "filename": "dani-myspace-angle.jpg",
-        "aspect": "1:1",
-        "width": 1024,
-        "height": 1024,
-        "tag": "GEMINI_PRO_ONLY",
-        "prompt": "Danielle, a 16-year-old girl with straight dark hair, side-swept bangs, heavy black eyeliner, a black hoodie, and sharpie stars drawn on black canvas sneakers. She holds a small silver digicam high for a bedroom selfie, christmas lights behind her, Hawthorne Heights and Sadie Hawkins Riot flyers on the wall. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene."
-      },
-      "top-right": {
-        "repo": "last-login",
-        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/dani-mirror-belt.jpg",
-        "filename": "dani-mirror-belt.jpg",
-        "aspect": "1:1",
-        "width": 1024,
-        "height": 1024,
-        "tag": "GEMINI_PRO_ONLY",
-        "prompt": "Danielle, a 16-year-old girl with straight dark hair, side-swept bangs, heavy black eyeliner, a black hoodie, and sharpie stars drawn on black canvas sneakers. A mirror selfie in a bedroom, the silver digicam visible in the reflection, a studded belt, a mirror frame. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene."
-      },
-      "bottom-left": {
-        "repo": "last-login",
-        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/dani-frosty-barn.jpg",
-        "filename": "dani-frosty-barn.jpg",
-        "aspect": "1:1",
-        "width": 1024,
-        "height": 1024,
-        "tag": "GEMINI_PRO_ONLY",
-        "prompt": "Danielle, a 16-year-old girl with straight dark hair, side-swept bangs, heavy black eyeliner, a black hoodie, and sharpie stars drawn on black canvas sneakers. Behind the counter of a small-town ice cream stand at dusk, a visor, a dipped cone in hand. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene."
-      },
-      "bottom-right": {
-        "repo": "last-login",
-        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/dani-bedroom-bed.jpg",
-        "filename": "dani-bedroom-bed.jpg",
-        "aspect": "1:1",
-        "width": 1024,
-        "height": 1024,
-        "tag": "GEMINI_PRO_ONLY",
-        "prompt": "Danielle, a 16-year-old girl with straight dark hair, side-swept bangs, heavy black eyeliner, a black hoodie, and sharpie stars drawn on black canvas sneakers. Sitting on a twin bed in a cluttered bedroom, a bass guitar resting beside her, Senses Fail and The Lamplight Effect posters on the wall. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene."
-      }
-    }
-  },
-  {
-    "grid_id": "grid-dani-2",
-    "aspect": "1:1",
-    "slots": {
-      "top-left": {
-        "repo": "last-login",
-        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/dani-converse-stars.jpg",
-        "filename": "dani-converse-stars.jpg",
-        "aspect": "1:1",
-        "width": 1024,
-        "height": 1024,
-        "tag": "GEMINI_PRO_ONLY",
-        "prompt": "Danielle, a 16-year-old girl with straight dark hair, side-swept bangs, heavy black eyeliner, a black hoodie, and sharpie stars drawn on black canvas sneakers. Sitting on bedroom carpet drawing sharpie stars onto black canvas sneakers, the pen in her hand. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene."
-      },
-      "top-right": {
-        "repo": "last-login",
-        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/dani-skateland-front-row.jpg",
-        "filename": "dani-skateland-front-row.jpg",
-        "aspect": "1:1",
-        "width": 1024,
-        "height": 1024,
-        "tag": "GEMINI_PRO_ONLY",
-        "prompt": "Danielle, a 16-year-old girl with straight dark hair, side-swept bangs, heavy black eyeliner, a black hoodie, and sharpie stars drawn on black canvas sneakers. Standing in the front row of an all-ages show inside a roller rink, overhead lights, the whole figure in frame. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene."
-      },
-      "bottom-left": {
-        "repo": "last-login",
-        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/dani-floor-flyer.jpg",
-        "filename": "dani-floor-flyer.jpg",
-        "aspect": "1:1",
-        "width": 1024,
-        "height": 1024,
-        "tag": "GEMINI_PRO_ONLY",
-        "prompt": "A crooked sheet of paper covered in marker stars lying on bedroom carpet, sharpie stars, a silver digicam beside it, Danielle's starred sneakers at the edge of the frame. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene."
-      },
-      "bottom-right": {
-        "repo": "last-login",
-        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/dani-desk-crt.jpg",
-        "filename": "dani-desk-crt.jpg",
-        "aspect": "1:1",
-        "width": 1024,
-        "height": 1024,
-        "tag": "GEMINI_PRO_ONLY",
-        "prompt": "Danielle, a 16-year-old girl with straight dark hair, side-swept bangs, heavy black eyeliner, a black hoodie, and sharpie stars drawn on black canvas sneakers. At a cluttered desk facing a beige CRT, the screen a wash of pink and black color, sharpie caps scattered on the desk. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene."
-      }
-    }
-  },
-  {
-    "grid_id": "grid-dani-3",
-    "aspect": "1:1",
-    "slots": {
-      "top-left": {
-        "repo": "last-login",
-        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/dani-owen-photobooth.jpg",
-        "filename": "dani-owen-photobooth.jpg",
-        "aspect": "1:1",
-        "width": 1024,
-        "height": 1024,
-        "tag": "GEMINI_PRO_ONLY",
-        "prompt": "A mall photo-booth strip of four frames lying on a corkboard. In the frames Danielle, a 16-year-old girl with straight dark hair, side-swept bangs, heavy black eyeliner, a black hoodie, and sharpie stars drawn on black canvas sneakers. and Owen, a 9-year-old boy with a round face, short brown hair, and a green dinosaur hoodie. lean together. The strip is the subject, cork around it. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene."
-      },
-      "top-right": {
-        "repo": "last-login",
-        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/owen-9th-birthday.jpg",
-        "filename": "owen-9th-birthday.jpg",
-        "aspect": "1:1",
-        "width": 1024,
-        "height": 1024,
-        "tag": "GEMINI_PRO_ONLY",
-        "prompt": "Danielle, a 16-year-old girl with straight dark hair, side-swept bangs, heavy black eyeliner, a black hoodie, and sharpie stars drawn on black canvas sneakers. and Owen, a 9-year-old boy with a round face, short brown hair, and a green dinosaur hoodie. at a kitchen table with a dinosaur-shaped cake and nine candles, direct flash, both squinting and laughing. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene."
-      },
-      "bottom-left": {
-        "repo": "last-login",
-        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/dani-owen-dino-costumes.jpg",
-        "filename": "dani-owen-dino-costumes.jpg",
-        "aspect": "1:1",
-        "width": 1024,
-        "height": 1024,
-        "tag": "GEMINI_PRO_ONLY",
-        "prompt": "Danielle, a 16-year-old girl with straight dark hair, side-swept bangs, heavy black eyeliner, a black hoodie, and sharpie stars drawn on black canvas sneakers. in a homemade triceratops costume sewn from blankets beside Owen, a 9-year-old boy with a round face, short brown hair, and a green dinosaur hoodie. in a t-rex hoodie, living-room carpet, halloween. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene."
-      },
-      "bottom-right": {
-        "repo": "last-login",
-        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/dani-asleep-couch.jpg",
-        "filename": "dani-asleep-couch.jpg",
-        "aspect": "1:1",
-        "width": 1024,
-        "height": 1024,
-        "tag": "GEMINI_PRO_ONLY",
-        "prompt": "Danielle, a 16-year-old girl with straight dark hair, side-swept bangs, heavy black eyeliner, a black hoodie, and sharpie stars drawn on black canvas sneakers. asleep on a couch with a paperback a paperback, Owen, a 9-year-old boy with a round face, short brown hair, and a green dinosaur hoodie. curled at the other end. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene."
-      }
-    }
-  },
-  {
     "grid_id": "grid-owen-kid",
     "aspect": "1:1",
     "slots": {
@@ -149,7 +11,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "Owen, a 9-year-old boy with a round face, short brown hair, and a green dinosaur hoodie. facing the camera in a school-portrait setup, the green dinosaur hoodie filling the frame. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene."
+        "prompt": "Owen, a skinny 9-year-old boy with messy light-brown hair faces the camera in a school-portrait setup, the green dinosaur hoodie filling the frame. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
       },
       "top-right": {
         "repo": "last-login",
@@ -159,7 +21,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "Owen, a 9-year-old boy with a round face, short brown hair, and a green dinosaur hoodie. walking a leafy creek path after school, backpack, late afternoon light. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene."
+        "prompt": "Owen, a skinny 9-year-old boy with messy light-brown hair walks a leafy creek path after school, backpack, late afternoon light. He wears a green dinosaur hoodie. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
       },
       "bottom-left": {
         "repo": "last-login",
@@ -169,7 +31,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "Owen, a 9-year-old boy with a round face, short brown hair, and a green dinosaur hoodie. at a kitchen table drawing dinosaur teeth on notebook paper, crayon in hand, the paper a field of shapes. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene."
+        "prompt": "Owen, a skinny 9-year-old boy with messy light-brown hair is at a kitchen table drawing dinosaur teeth on notebook paper, crayon in hand, the paper a field of shapes. He wears a green dinosaur hoodie. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
       },
       "bottom-right": {
         "repo": "last-login",
@@ -179,7 +41,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "Owen, a 9-year-old boy with a round face, short brown hair, and a green dinosaur hoodie. showing the tail of a homemade t-rex hoodie, standing in a living room. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene."
+        "prompt": "Owen, a skinny 9-year-old boy with messy light-brown hair shows the tail of a homemade t-rex hoodie, standing in a living room. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
       }
     }
   },
@@ -195,7 +57,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "A classroom shelf in a science room, plastic dinosaurs, and a picture book whose cover is a field of sharpie stars. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene."
+        "prompt": "A classroom shelf in a science room, plastic dinosaurs, and a picture book whose cover is a field of sharpie stars. An ordinary realistic phone photo from 2026."
       },
       "top-right": {
         "repo": "last-login",
@@ -205,7 +67,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "A small Ohio house at night, one porch light glowing, a quiet street, a front door. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene."
+        "prompt": "A small Ohio house at night, one porch light glowing, a quiet street, a front door. An ordinary realistic phone photo from 2026."
       },
       "bottom-left": {
         "repo": "last-login",
@@ -215,7 +77,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "An open childhood closet, a metal dinosaur lunchbox on the floor among sneakers, a dark flip phone beside it. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene."
+        "prompt": "An open childhood closet, a metal dinosaur lunchbox on the floor among sneakers, a dark flip phone beside it. An ordinary realistic phone photo from 2026."
       },
       "bottom-right": {
         "repo": "last-login",
@@ -225,7 +87,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "Owen at 29, a quiet man with short brown hair in a button shirt, a middle-school science teacher. standing at a lab table covered in paper dinosaurs, fluorescent classroom light. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene."
+        "prompt": "Owen at 29, a quiet man with messy light-brown hair, a middle-school science teacher stands at a lab table covered in paper dinosaurs, fluorescent classroom light. An ordinary realistic phone photo from 2026."
       }
     }
   },
@@ -241,7 +103,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "Mari, a 15-year-old girl with long dark hair, warm brown skin, and a bright top. and Danielle, a 16-year-old girl with straight dark hair, side-swept bangs, heavy black eyeliner, a black hoodie, and sharpie stars drawn on black canvas sneakers. on a bedroom floor at a sleepover, both making peace signs, christmas lights, flash. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene."
+        "prompt": "Mari, a 15-year-old girl with long dark hair and warm brown skin and Danielle, a 16-year-old girl with pale skin, jet-black side-swept bangs covering one eye, a single hot-pink streak, and heavy black eyeliner on a bedroom floor at a sleepover, both making peace signs, christmas lights, flash. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
       },
       "top-right": {
         "repo": "last-login",
@@ -251,7 +113,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "Mari, a 15-year-old girl with long dark hair, warm brown skin, and a bright top. in a backstage hallway, smile tight, a taller man's arm entering the frame, harsh flash. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene."
+        "prompt": "Mari, a 15-year-old girl with long dark hair and warm brown skin is in a backstage hallway, smile tight, a taller man's arm entering the frame, harsh flash. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
       },
       "bottom-left": {
         "repo": "last-login",
@@ -261,7 +123,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "Mari, a 15-year-old girl with long dark hair, warm brown skin, and a bright top. alone making a peace sign in a bedroom, flash, blankets on the floor. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene."
+        "prompt": "Mari, a 15-year-old girl with long dark hair and warm brown skin is alone making a peace sign in a bedroom, flash, blankets on the floor. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
       },
       "bottom-right": {
         "repo": "last-login",
@@ -271,7 +133,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "Mari, a 15-year-old girl with long dark hair, warm brown skin, and a bright top. in a mall corridor holding a Panic! at the Disco ticket stub, bright overhead lights. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene."
+        "prompt": "Mari, a 15-year-old girl with long dark hair and warm brown skin is in a mall corridor holding a Panic! at the Disco ticket stub, bright overhead lights. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
       }
     }
   },
@@ -287,7 +149,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "Jared, a 19-year-old with sandy hair in an Underoath t-shirt, a college drummer. behind a drum kit on a roller-rink stage, sticks raised, an all-ages crowd soft behind him. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene."
+        "prompt": "Jared, a 19-year-old with sandy hair, a college drummer is behind a drum kit on a roller-rink stage, sticks raised, an all-ages crowd soft behind him. He wears an Underoath t-shirt. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
       },
       "top-right": {
         "repo": "last-login",
@@ -297,7 +159,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "A silver early-2000s sedan in a driveway at night, a star drawn in window marker on the rear glass. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene."
+        "prompt": "A silver early-2000s sedan in a driveway at night, a star drawn in window marker on the rear glass. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
       },
       "bottom-left": {
         "repo": "last-login",
@@ -307,7 +169,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "Jared, a 19-year-old with sandy hair in an Underoath t-shirt, a college drummer. sitting on a curb with a paper cup, a venue door behind him, night. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene."
+        "prompt": "Jared, a 19-year-old with sandy hair, a college drummer sits on a curb with a paper cup, a venue door behind him, night. He wears an Underoath t-shirt. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
       },
       "bottom-right": {
         "repo": "last-login",
@@ -317,7 +179,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "Jared, a 19-year-old with sandy hair in an Underoath t-shirt, a college drummer. loading a drum into the back of a van covered in The Lamplight Effect and Underoath stickers outside a roller rink. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene."
+        "prompt": "Jared, a 19-year-old with sandy hair, a college drummer loads a drum into the back of a van covered in The Lamplight Effect and Underoath stickers outside a roller rink. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
       }
     }
   },
@@ -333,7 +195,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "Cody, a 17-year-old with black hair, a camcorder, and a yellow and black jacket patched with Chiodos and Scary Kids Scaring Kids stickers. holding a camcorder pointed at the viewer, a slight grin, a basement behind him. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene."
+        "prompt": "Cody, a 17-year-old with black hair and a camcorder holds a camcorder pointed at the viewer, a slight grin, a basement behind him. He wears a yellow and black jacket with Chiodos and Scary Kids Scaring Kids stickers. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
       },
       "top-right": {
         "repo": "last-login",
@@ -343,7 +205,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "Cody, a 17-year-old with black hair, a camcorder, and a yellow and black jacket patched with Chiodos and Scary Kids Scaring Kids stickers. filming a band from the floor of a roller rink, seen from the side, the camcorder flip screen a glow. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene."
+        "prompt": "Cody, a 17-year-old with black hair and a camcorder films a band from the floor of a roller rink, seen from the side, the camcorder flip screen a glow. He wears a yellow and black jacket with Chiodos and Scary Kids Scaring Kids stickers. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
       },
       "bottom-left": {
         "repo": "last-login",
@@ -353,7 +215,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "Cody, a 17-year-old with black hair, a camcorder, and a yellow and black jacket patched with Chiodos and Scary Kids Scaring Kids stickers. in a school hallway with a camera bag, fluorescent lights, a row of plain lockers. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene."
+        "prompt": "Cody, a 17-year-old with black hair and a camcorder is in a school hallway with a camera bag, fluorescent lights, a row of plain lockers. He wears a yellow and black jacket with Chiodos and Scary Kids Scaring Kids stickers. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
       },
       "bottom-right": {
         "repo": "last-login",
@@ -363,7 +225,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "Cody, a 17-year-old with black hair, a camcorder, and a yellow and black jacket patched with Chiodos and Scary Kids Scaring Kids stickers. labeling a miniDV tape with a sharpie, a show date, a desk lamp. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene."
+        "prompt": "Cody, a 17-year-old with black hair and a camcorder labels a miniDV tape with a sharpie, a show date, a desk lamp. He wears a yellow and black jacket with Chiodos and Scary Kids Scaring Kids stickers. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
       }
     }
   },
@@ -379,7 +241,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "Brynn, a 16-year-old with teased black hair, heavy liner, and a red and black outfit. in a high-angle glamour shot, teased hair, heavy liner, a bedroom mirror behind her. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene."
+        "prompt": "Brynn, a 16-year-old with teased black hair and heavy liner is in a high-angle glamour shot, teased hair, heavy liner, a bedroom mirror behind her. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
       },
       "top-right": {
         "repo": "last-login",
@@ -389,7 +251,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "A group of scene kids in a parking lot, Brynn, a 16-year-old with teased black hair, heavy liner, and a red and black outfit. centered, another girl cropped at the edge of the frame so only a sleeve remains. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene."
+        "prompt": "A group of scene kids in a parking lot, Brynn, a 16-year-old with teased black hair and heavy liner, centered, another girl cropped at the edge of the frame so only a sleeve remains. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
       },
       "bottom-left": {
         "repo": "last-login",
@@ -399,7 +261,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "Brynn, a 16-year-old with teased black hair, heavy liner, and a red and black outfit. applying eyeliner in a bathroom mirror, the compact in frame, harsh bulb light. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene."
+        "prompt": "Brynn, a 16-year-old with teased black hair and heavy liner applies eyeliner in a bathroom mirror, the compact in frame, harsh bulb light. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
       },
       "bottom-right": {
         "repo": "last-login",
@@ -409,7 +271,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "Brynn, a 16-year-old with teased black hair, heavy liner, and a red and black outfit. standing with a studded belt and an Escape the Fate shirt, mall atrium behind her. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene."
+        "prompt": "Brynn, a 16-year-old with teased black hair and heavy liner stands with a studded belt and an Escape the Fate shirt, mall atrium behind her. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
       }
     }
   },
@@ -425,7 +287,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "Wade, a 27-year-old man with short brown hair and a goatee, in a Cassette Funeral t-shirt and a Wren Lake Shows lanyard, older than the kids around him. grinning in the doorway of a roller rink, a cash box under one arm, a Wren Lake Shows lanyard. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene."
+        "prompt": "Wade, a 27-year-old man with short brown hair and a goatee, older than the kids around him grins in the doorway of a roller rink, a cash box under one arm, a Wren Lake Shows lanyard. He wears a Cassette Funeral t-shirt and a Wren Lake Shows lanyard. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
       },
       "top-right": {
         "repo": "last-login",
@@ -435,7 +297,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "Wade, a 27-year-old man with short brown hair and a goatee, in a Cassette Funeral t-shirt and a Wren Lake Shows lanyard, older than the kids around him. behind a merch table stacked with Cassette Funeral and Sadie Hawkins Riot shirts, roller rink lights behind him. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene."
+        "prompt": "Wade, a 27-year-old man with short brown hair and a goatee, older than the kids around him is behind a merch table stacked with Cassette Funeral and Sadie Hawkins Riot shirts, roller rink lights behind him. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
       },
       "bottom-left": {
         "repo": "last-login",
@@ -445,7 +307,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "Wade, a 27-year-old man with short brown hair and a goatee, in a Cassette Funeral t-shirt and a Wren Lake Shows lanyard, older than the kids around him. close, the blank lanyard and a grin, a doorway behind him. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene."
+        "prompt": "Wade, a 27-year-old man with short brown hair and a goatee, older than the kids around him close, the blank lanyard and a grin, a doorway behind him. He wears a Cassette Funeral t-shirt and a Wren Lake Shows lanyard. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
       },
       "bottom-right": {
         "repo": "last-login",
@@ -455,7 +317,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "Wade, a 27-year-old man with short brown hair and a goatee, in a Cassette Funeral t-shirt and a Wren Lake Shows lanyard, older than the kids around him. standing at the edge of a roller rink during soundcheck, arms folded, older than the kids. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene."
+        "prompt": "Wade, a 27-year-old man with short brown hair and a goatee, older than the kids around him stands at the edge of a roller rink during soundcheck, arms folded, older than the kids. He wears a Cassette Funeral t-shirt and a Wren Lake Shows lanyard. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
       }
     }
   },
@@ -471,7 +333,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "Kelsey, an 18-year-old with a ponytail and an ice-cream visor over a Matchbook Romance tee. behind an ice cream stand counter, visor, summer evening. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene."
+        "prompt": "Kelsey, an 18-year-old with a ponytail is behind an ice cream stand counter, visor, summer evening. She wears a Matchbook Romance t-shirt under an ice-cream visor. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
       },
       "top-right": {
         "repo": "last-login",
@@ -481,7 +343,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "Kelsey, an 18-year-old with a ponytail and an ice-cream visor over a Matchbook Romance tee. holding two dipped cones toward the camera, the stand window behind her. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene."
+        "prompt": "Kelsey, an 18-year-old with a ponytail holds two dipped cones toward the camera, the stand window behind her. She wears a Matchbook Romance t-shirt under an ice-cream visor. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
       },
       "bottom-left": {
         "repo": "last-login",
@@ -491,7 +353,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "Kelsey, an 18-year-old with a ponytail and an ice-cream visor over a Matchbook Romance tee. wiping the counter of a small ice cream stand at dusk. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene."
+        "prompt": "Kelsey, an 18-year-old with a ponytail wipes the counter of a small ice cream stand at dusk. She wears a Matchbook Romance t-shirt under an ice-cream visor. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
       },
       "bottom-right": {
         "repo": "last-login",
@@ -501,7 +363,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "Kelsey, an 18-year-old with a ponytail and an ice-cream visor over a Matchbook Romance tee. tying an apron over a Lovehatehero tee, fluorescent light inside the stand. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene."
+        "prompt": "Kelsey, an 18-year-old with a ponytail ties an apron over a Lovehatehero tee, fluorescent light inside the stand. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
       }
     }
   },
@@ -517,7 +379,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "Three young men in a wood-paneled basement with guitars and a drum kit, one singing, christmas lights, walls with Underoath and Saosin posters. The same three faces in every panel of this grid. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene."
+        "prompt": "Three young men in a wood-paneled basement with guitars and a drum kit, one singing, christmas lights, walls with Underoath and Saosin posters. The same three faces in every panel of this grid. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
       },
       "top-right": {
         "repo": "last-login",
@@ -527,7 +389,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "The drummer of that same basement band, sticks up, wood paneling, christmas lights. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene."
+        "prompt": "The drummer of that same basement band, sticks up, wood paneling, christmas lights. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
       },
       "bottom-left": {
         "repo": "last-login",
@@ -537,7 +399,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "The guitarist of that same basement band singing into a microphone, wood paneling. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene."
+        "prompt": "The guitarist of that same basement band singing into a microphone, wood paneling. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
       },
       "bottom-right": {
         "repo": "last-login",
@@ -547,7 +409,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "The bassist of that same basement band, wood paneling, an amp stickered with Saosin. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene."
+        "prompt": "The bassist of that same basement band, wood paneling, an amp stickered with Saosin. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
       }
     }
   },
@@ -563,7 +425,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "A screamo band under a red basement bulb, singer mid-shout, drums behind, walls wheatpasted with show flyers. The same four faces in every panel of this grid. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene."
+        "prompt": "A screamo band under a red basement bulb, singer mid-shout, drums behind, walls wheatpasted with show flyers. The same four faces in every panel of this grid. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
       },
       "top-right": {
         "repo": "last-login",
@@ -573,7 +435,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "The singer of that red-lit band, mouth open, red bulb, wall with a Drop Dead, Gorgeous poster. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene."
+        "prompt": "The singer of that red-lit band, mouth open, red bulb, wall with a Drop Dead, Gorgeous poster. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
       },
       "bottom-left": {
         "repo": "last-login",
@@ -583,7 +445,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "The drummer of that red-lit band, red bulb, cymbals. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene."
+        "prompt": "The drummer of that red-lit band, red bulb, cymbals. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
       },
       "bottom-right": {
         "repo": "last-login",
@@ -593,7 +455,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "The same band seen from the back of a small basement, red light, a few kids in front. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene."
+        "prompt": "The same band seen from the back of a small basement, red light, a few kids in front. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
       }
     }
   },
@@ -609,7 +471,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "Tasha, an 18-year-old singer with a choppy dark cut and a bright streak, holding a microphone. and two bandmates with guitars on a roller-rink floor, an all-ages crowd soft behind them. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene."
+        "prompt": "Tasha, an 18-year-old singer with a choppy dark cut and a bright streak and two bandmates with guitars on a roller-rink floor, an all-ages crowd soft behind them. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
       },
       "top-right": {
         "repo": "last-login",
@@ -619,7 +481,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "Tasha, an 18-year-old singer with a choppy dark cut and a bright streak, holding a microphone. alone at a microphone on the rink floor, overhead lights. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene."
+        "prompt": "Tasha, an 18-year-old singer with a choppy dark cut and a bright streak is alone at a microphone on the rink floor, overhead lights. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
       },
       "bottom-left": {
         "repo": "last-login",
@@ -629,7 +491,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "Tasha, an 18-year-old singer with a choppy dark cut and a bright streak, holding a microphone. holding a guitar at soundcheck, roller rink boards behind her. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene."
+        "prompt": "Tasha, an 18-year-old singer with a choppy dark cut and a bright streak holds a guitar at soundcheck, roller rink boards behind her. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
       },
       "bottom-right": {
         "repo": "last-login",
@@ -639,7 +501,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "Tasha, an 18-year-old singer with a choppy dark cut and a bright streak, holding a microphone. laughing between songs, choppy hair, a bright streak, rink lights. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene."
+        "prompt": "Tasha, an 18-year-old singer with a choppy dark cut and a bright streak laughs between songs, choppy hair, a bright streak, rink lights. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
       }
     }
   },
@@ -655,7 +517,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "A 2005 Christmas living room. Danielle, a 16-year-old girl with straight dark hair, side-swept bangs, heavy black eyeliner, a black hoodie, and sharpie stars drawn on black canvas sneakers. as a younger teen, Owen, a 9-year-old boy with a round face, short brown hair, and a green dinosaur hoodie. small, Linda, a woman in her mid-40s with tired kind eyes and brown hair pulled back, in hospital scrubs., and Gary, a broad man in his mid-40s with a mustache, in a flannel shirt. beside a tree. The last photo with all four. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene."
+        "prompt": "A 2005 Christmas living room, the last photo with all four. Danielle, a 16-year-old girl with pale skin, jet-black side-swept bangs covering one eye, a single hot-pink streak, and heavy black eyeliner, a younger teen, wears a Hawthorne Heights hoodie. Owen, a skinny 9-year-old boy with messy light-brown hair is small. He wears a green dinosaur hoodie. Linda, a woman in her mid-40s with tired kind eyes and brown hair pulled back wears hospital scrubs. Gary, a broad man in his mid-40s with a mustache wears a flannel shirt. They stand beside a tree. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
       },
       "top-right": {
         "repo": "last-login",
@@ -665,7 +527,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "Linda, a woman in her mid-40s with tired kind eyes and brown hair pulled back, in hospital scrubs. at a kitchen table after a night shift, a mug, a dark window. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene."
+        "prompt": "Linda, a woman in her mid-40s with tired kind eyes and brown hair pulled back is at a kitchen table after a night shift, a mug, a dark window. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
       },
       "bottom-left": {
         "repo": "last-login",
@@ -675,7 +537,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "Gary, a broad man in his mid-40s with a mustache, in a flannel shirt. at a backyard grill in summer, a paper plate, a chain-link fence. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene."
+        "prompt": "Gary, a broad man in his mid-40s with a mustache is at a backyard grill in summer, a paper plate, a chain-link fence. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
       },
       "bottom-right": {
         "repo": "last-login",
@@ -685,7 +547,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "The Mercer house, a modest two-story on a maple-lined street, porch light, late afternoon, a front door. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene."
+        "prompt": "The Mercer house, a modest two-story on a maple-lined street, porch light, late afternoon, a front door. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
       }
     }
   },
@@ -701,7 +563,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "A woman's forearm on a drawing table, sharpie stars tattooed down the skin, a pen in the other hand, her face outside the frame. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene."
+        "prompt": "A woman's forearm on a drawing table, sharpie stars tattooed down the skin, a pen in the other hand, her face outside the frame. An ordinary realistic phone photo from 2026."
       },
       "top-right": {
         "repo": "last-login",
@@ -711,7 +573,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "A three-legged dog asleep under a drawing table, a northern apartment window, gray light. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene."
+        "prompt": "A three-legged dog asleep under a drawing table, a northern apartment window, gray light. An ordinary realistic phone photo from 2026."
       },
       "bottom-left": {
         "repo": "last-login",
@@ -721,7 +583,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "Hands inking a picture-book page of a small dinosaur, the page's letters soft, the drawing sharp, the artist's face outside the frame. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene."
+        "prompt": "Hands inking a picture-book page of a small dinosaur, the page's letters soft, the drawing sharp, the artist's face outside the frame. An ordinary realistic phone photo from 2026."
       },
       "bottom-right": {
         "repo": "last-login",
@@ -731,7 +593,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "A porch in northern light, a dinosaur lunchbox on the step, a woman's boots, her face outside the frame. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene."
+        "prompt": "A porch in northern light, a dinosaur lunchbox on the step, a woman's boots, her face outside the frame. An ordinary realistic phone photo from 2026."
       }
     }
   },
@@ -747,7 +609,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "A teenager's bedroom wall used as a desktop photo: christmas lights, a corkboard of photo-booth strips, Sadie Hawkins Riot and The Lamplight Effect flyers, Danielle's starred sneakers on the floor. Wide enough to fill a screen. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene."
+        "prompt": "A teenager's bedroom wall used as a desktop photo: christmas lights, a corkboard of photo-booth strips, Sadie Hawkins Riot and The Lamplight Effect flyers, Danielle's starred sneakers on the floor. Wide enough to fill a screen. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
       },
       "top-right": {
         "repo": "last-login",
@@ -757,7 +619,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "A beige early-2000s desktop tower and CRT on a desk in a teenager's room, dust on the plastic, christmas lights, the screen a wash of color. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene."
+        "prompt": "A beige early-2000s desktop tower and CRT on a desk in a teenager's room, dust on the plastic, christmas lights, the screen a wash of color. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
       },
       "bottom-left": {
         "repo": "last-login",
@@ -767,7 +629,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "A CRT showing a child's paint drawing of a hamster with a little halo, the screen the subject, a bedroom around it. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene."
+        "prompt": "A CRT showing a child's paint drawing of a hamster with a little halo, the screen the subject, a bedroom around it. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
       },
       "bottom-right": {
         "repo": "last-login",
@@ -777,7 +639,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "A silver second-generation iPod nano on a desk beside a sharpie-marked cable, sharpie stars, christmas lights. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene."
+        "prompt": "A silver second-generation iPod nano on a desk beside a sharpie-marked cable, sharpie stars, christmas lights. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
       }
     }
   },
@@ -793,7 +655,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "He looks back over his shoulder at the camera, smiling, white t-shirt, a whiteboard behind him. The pose is a generic office portrait."
+        "prompt": "He looks back over his shoulder at the camera, smiling, white t-shirt, a whiteboard behind him. The pose is a generic office portrait. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
       },
       "top-right": {
         "repo": "last-login",
@@ -803,7 +665,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "He stands in front of the same whiteboard, one hand lifted in a small wave, still smiling."
+        "prompt": "He stands in front of the same whiteboard, one hand lifted in a small wave, still smiling. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
       },
       "bottom-left": {
         "repo": "last-login",
@@ -813,7 +675,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "A closer smile, white t-shirt, the whiteboard soft behind him."
+        "prompt": "A closer smile, white t-shirt, the whiteboard soft behind him. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
       },
       "bottom-right": {
         "repo": "last-login",
@@ -823,7 +685,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "He sits at a plain office desk, white t-shirt, a computer monitor turned away, the same smile."
+        "prompt": "He sits at a plain office desk, white t-shirt, a computer monitor turned away, the same smile. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
       }
     }
   },
@@ -839,7 +701,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "A T-Mobile Sidekick slider phone, open, on a stickered desk."
+        "prompt": "A T-Mobile Sidekick slider phone, open, on a stickered desk. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
       },
       "top-right": {
         "repo": "last-login",
@@ -849,7 +711,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "A Motorola Razr flip phone, closed, silver, next to a studded belt."
+        "prompt": "A Motorola Razr flip phone, closed, silver, next to a studded belt. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
       },
       "bottom-left": {
         "repo": "last-login",
@@ -859,7 +721,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "A silver second-generation iPod nano and white earbuds."
+        "prompt": "A silver second-generation iPod nano and white earbuds. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
       },
       "bottom-right": {
         "repo": "last-login",
@@ -869,7 +731,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "A skull-shaped bottle of black nail polish beside checkered Converse."
+        "prompt": "A skull-shaped bottle of black nail polish beside checkered Converse. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
       }
     }
   },
@@ -885,7 +747,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "Danielle, 16, straight dark hair, side-swept bangs, heavy black eyeliner, a To Write Love on Her Arms shirt, sharpie stars on black Converse. The digicam is high above her, she looks up through her bangs, snakebites, a studded belt."
+        "prompt": "Danielle, a 16-year-old girl with pale skin, jet-black side-swept bangs covering one eye, a single hot-pink streak, and heavy black eyeliner, wearing a To Write Love on Her Arms shirt, sharpie stars on her black canvas sneakers. The digicam is high above her, she looks up through her bangs, snakebites, a studded belt. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
       },
       "top-right": {
         "repo": "last-login",
@@ -895,7 +757,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "Mari, 15, long dark hair, warm brown skin, a bow, a bright scene tee, checkered Converse. Same extreme high angle, a silver Razr in her other hand."
+        "prompt": "Mari, a 15-year-old girl with long dark hair and warm brown skin, a bow in her hair, checkered Converse, holding a silver Razr. Same extreme high angle, a silver Razr in her other hand. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
       },
       "bottom-left": {
         "repo": "last-login",
@@ -905,7 +767,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "Brynn, 16, teased crown, raccoon-striped coontail extensions, heavy liner, snakebites, a hot-pink bow. High angle, looking up."
+        "prompt": "Brynn, a 16-year-old with teased black hair and heavy liner, a teased crown, raccoon-striped coontails, snakebites, and a hot-pink bow. High angle, looking up. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
       },
       "bottom-right": {
         "repo": "last-login",
@@ -915,7 +777,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "A close shot of hair bows, a coontail of black and blonde stripes, and a skull-shaped nail polish bottle on a checkerboard floor."
+        "prompt": "A close shot of hair bows, a coontail of black and blonde stripes, and a skull-shaped nail polish bottle on a checkerboard floor. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
       }
     }
   },
@@ -931,7 +793,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "Tasha, 18, choppy dark hair with one bright streak, heavy liner, a studded belt, holding a digicam far above her face and looking up through her bangs."
+        "prompt": "Tasha, 18, choppy dark hair with one bright streak, heavy liner, a studded belt, holding a digicam far above her face and looking up through her bangs. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
       },
       "top-right": {
         "repo": "last-login",
@@ -941,7 +803,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "Kelsey, 18, ponytail, an ice-cream visor pushed back, a scene tee under it, a high-angle selfie with a Sidekick in frame."
+        "prompt": "Kelsey, 18, ponytail, an ice-cream visor pushed back, a scene tee under it, a high-angle selfie with a Sidekick in frame. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
       },
       "bottom-left": {
         "repo": "last-login",
@@ -951,7 +813,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "A studded belt on low-rise jeans, a To Write Love on Her Arms shirt hem, christmas lights."
+        "prompt": "A studded belt on low-rise jeans, a To Write Love on Her Arms shirt hem, christmas lights. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
       },
       "bottom-right": {
         "repo": "last-login",
@@ -961,7 +823,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "Black canvas Converse covered in sharpie stars next to a pair of checkered slip-ons, on bedroom carpet."
+        "prompt": "Black canvas Converse covered in sharpie stars next to a pair of checkered slip-ons, on bedroom carpet. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
       }
     }
   },
@@ -977,7 +839,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "An invented 17-year-old scene queen, not a real person, with hot-pink and black coontails, a bow, heavy liner, and snakebites. Extreme high angle, digicam far above, she looks up through her bangs. Hawthorne Heights hoodie. A bright, saturated, soft-focus glamour photograph. Hair is teased or straightened with vivid color blocks. Do not burn a caption, a watermark, or the grid id into the image. Shirt prints are part of the scene."
+        "prompt": "An invented 17-year-old scene queen, not a real person, with hot-pink and black coontails, a bow, heavy liner, and snakebites. Extreme high angle, digicam far above, she looks up through her bangs. Hawthorne Heights hoodie. A polished soft-focus glamour photograph, bright and saturated, like a famous 2006 profile picture."
       },
       "top-right": {
         "repo": "last-login",
@@ -987,7 +849,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "The same queen in a mirror, silver digicam visible, From First to Last tee, studded belt, Senses Fail poster behind her. A bright, saturated, soft-focus glamour photograph. Hair is teased or straightened with vivid color blocks. Do not burn a caption, a watermark, or the grid id into the image. Shirt prints are part of the scene."
+        "prompt": "The same queen in a mirror, silver digicam visible, From First to Last tee, studded belt, Senses Fail poster behind her. A polished soft-focus glamour photograph, bright and saturated, like a famous 2006 profile picture."
       },
       "bottom-left": {
         "repo": "last-login",
@@ -997,7 +859,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "The same queen posed three-quarter, teased crown, To Write Love on Her Arms shirt, soft glam light. A bright, saturated, soft-focus glamour photograph. Hair is teased or straightened with vivid color blocks. Do not burn a caption, a watermark, or the grid id into the image. Shirt prints are part of the scene."
+        "prompt": "The same queen posed three-quarter, teased crown, To Write Love on Her Arms shirt, soft glam light. A polished soft-focus glamour photograph, bright and saturated, like a famous 2006 profile picture."
       },
       "bottom-right": {
         "repo": "last-login",
@@ -1007,7 +869,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "The same queen full length in a bedroom, CD stack of The Lamplight Effect and Sadie Hawkins Riot, checkered Converse. A bright, saturated, soft-focus glamour photograph. Hair is teased or straightened with vivid color blocks. Do not burn a caption, a watermark, or the grid id into the image. Shirt prints are part of the scene."
+        "prompt": "The same queen full length in a bedroom, CD stack of The Lamplight Effect and Sadie Hawkins Riot, checkered Converse. A polished soft-focus glamour photograph, bright and saturated, like a famous 2006 profile picture."
       }
     }
   },
@@ -1023,7 +885,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "An invented 18-year-old scene boy, not a real person, blond hair with a blue streak, eyeliner, snakebites. Extreme high angle. A Fall Out Boy shirt, From Under the Cork Tree era. A bright, saturated, soft-focus glamour photograph. Hair is teased or straightened with vivid color blocks. Do not burn a caption, a watermark, or the grid id into the image. Shirt prints are part of the scene."
+        "prompt": "An invented 18-year-old scene boy, not a real person, with blond hair, a blue streak, eyeliner, and snakebites. Extreme high angle. A Fall Out Boy shirt, From Under the Cork Tree era. A polished soft-focus glamour photograph, bright and saturated, like a famous 2006 profile picture."
       },
       "top-right": {
         "repo": "last-login",
@@ -1033,7 +895,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "The same boy in a mirror with a Razr, Panic! at the Disco tee, The Academy Is... poster. A bright, saturated, soft-focus glamour photograph. Hair is teased or straightened with vivid color blocks. Do not burn a caption, a watermark, or the grid id into the image. Shirt prints are part of the scene."
+        "prompt": "The same boy in a mirror with a Razr, Panic! at the Disco tee, The Academy Is poster. A polished soft-focus glamour photograph, bright and saturated, like a famous 2006 profile picture."
       },
       "bottom-left": {
         "repo": "last-login",
@@ -1043,7 +905,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "The same boy posed, teased hair, Gym Class Heroes hoodie, studded belt. A bright, saturated, soft-focus glamour photograph. Hair is teased or straightened with vivid color blocks. Do not burn a caption, a watermark, or the grid id into the image. Shirt prints are part of the scene."
+        "prompt": "The same boy posed, teased hair, Gym Class Heroes hoodie, studded belt. A polished soft-focus glamour photograph, bright and saturated, like a famous 2006 profile picture."
       },
       "bottom-right": {
         "repo": "last-login",
@@ -1053,7 +915,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "The same boy full length outside a venue, Hit the Lights flyer on the door, Sidekick in his hand. A bright, saturated, soft-focus glamour photograph. Hair is teased or straightened with vivid color blocks. Do not burn a caption, a watermark, or the grid id into the image. Shirt prints are part of the scene."
+        "prompt": "The same boy full length outside a venue, Hit the Lights flyer on the door, Sidekick in his hand. A polished soft-focus glamour photograph, bright and saturated, like a famous 2006 profile picture."
       }
     }
   },
@@ -1069,7 +931,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "An invented 16-year-old, not a real person, raccoon-stripe extensions, a side bow, heavy liner, snakebites. Extreme high angle. Alesana tee. A bright, saturated, soft-focus glamour photograph. Hair is teased or straightened with vivid color blocks. Do not burn a caption, a watermark, or the grid id into the image. Shirt prints are part of the scene."
+        "prompt": "An invented 16-year-old, not a real person, with raccoon-stripe extensions, a side bow, heavy liner, and snakebites. Extreme high angle. Alesana tee. A polished soft-focus glamour photograph, bright and saturated, like a famous 2006 profile picture."
       },
       "top-right": {
         "repo": "last-login",
@@ -1079,7 +941,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "The same person in a mirror, digicam in frame, Drop Dead, Gorgeous hoodie. A bright, saturated, soft-focus glamour photograph. Hair is teased or straightened with vivid color blocks. Do not burn a caption, a watermark, or the grid id into the image. Shirt prints are part of the scene."
+        "prompt": "The same person in a mirror, digicam in frame, Drop Dead, Gorgeous hoodie. A polished soft-focus glamour photograph, bright and saturated, like a famous 2006 profile picture."
       },
       "bottom-left": {
         "repo": "last-login",
@@ -1089,7 +951,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "The same person posed, Escape the Fate shirt, teased crown, soft glam light. A bright, saturated, soft-focus glamour photograph. Hair is teased or straightened with vivid color blocks. Do not burn a caption, a watermark, or the grid id into the image. Shirt prints are part of the scene."
+        "prompt": "The same person posed, Escape the Fate shirt, teased crown, soft glam light. A polished soft-focus glamour photograph, bright and saturated, like a famous 2006 profile picture."
       },
       "bottom-right": {
         "repo": "last-login",
@@ -1099,7 +961,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "The same person full length, early Bring Me the Horizon poster, skull-shaped nail polish on the desk, star Converse. A bright, saturated, soft-focus glamour photograph. Hair is teased or straightened with vivid color blocks. Do not burn a caption, a watermark, or the grid id into the image. Shirt prints are part of the scene."
+        "prompt": "The same person full length, early Bring Me the Horizon poster, skull-shaped nail polish on the desk, star Converse. A polished soft-focus glamour photograph, bright and saturated, like a famous 2006 profile picture."
       }
     }
   },
@@ -1115,7 +977,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "The same three Lamplight faces on a VFW hall stage, Underoath and Saosin shirts, a solid-color backdrop. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene."
+        "prompt": "The same three Lamplight faces on a VFW hall stage, Underoath and Saosin shirts, a solid-color backdrop. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
       },
       "top-right": {
         "repo": "last-login",
@@ -1125,7 +987,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "Nate singing at that VFW show, Emery tee, the same face as the basement grid. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene."
+        "prompt": "Nate singing at that VFW show, Emery tee, the same face as the basement grid. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
       },
       "bottom-left": {
         "repo": "last-login",
@@ -1135,7 +997,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "Posed press photo of the three in a hallway, The Lamplight Effect stickers on the guitar, no readable banner. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene."
+        "prompt": "Posed press photo of the three in a hallway, The Lamplight Effect stickers on the guitar, no readable banner. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
       },
       "bottom-right": {
         "repo": "last-login",
@@ -1145,7 +1007,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "Jared from that press set behind a kit, Underoath tee, sticks up. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene."
+        "prompt": "Jared from that press set behind a kit, Underoath tee, sticks up. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
       }
     }
   },
@@ -1161,7 +1023,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "The same Cassette Funeral faces on a VFW stage under red light, early Bring Me the Horizon and The Devil Wears Prada shirts. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene."
+        "prompt": "The same Cassette Funeral faces on a VFW stage under red light, early Bring Me the Horizon ands. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
       },
       "top-right": {
         "repo": "last-login",
@@ -1171,7 +1033,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "Their singer mid-shout at that show, Escape the Fate tee. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene."
+        "prompt": "Their singer mid-shout at that show, Escape the Fate tee. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
       },
       "bottom-left": {
         "repo": "last-login",
@@ -1181,7 +1043,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "Posed press photo of the four against a red wall, Alesana and Drop Dead, Gorgeous shirts. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene."
+        "prompt": "Posed press photo of the four against a red wall, Alesana and Drop Dead, Gorgeous shirts. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
       },
       "bottom-right": {
         "repo": "last-login",
@@ -1191,7 +1053,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "The same four standing in a row, solid backdrop, CD stack at their feet. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene."
+        "prompt": "The same four standing in a row, solid backdrop, CD stack at their feet. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
       }
     }
   },
@@ -1207,7 +1069,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "Tasha and Sadie Hawkins Riot in a wood basement, Silverstein tee, same faces as the rink grid. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene."
+        "prompt": "Tasha and Sadie Hawkins Riot in a wood basement, Silverstein tee, same faces as the rink grid. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
       },
       "top-right": {
         "repo": "last-login",
@@ -1217,7 +1079,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "The same band on a VFW stage, Matchbook Romance sticker on the guitar, solid backdrop. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene."
+        "prompt": "The same band on a VFW stage, Matchbook Romance sticker on the guitar, solid backdrop. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
       },
       "bottom-left": {
         "repo": "last-login",
@@ -1227,7 +1089,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "Posed press photo, Tasha's choppy cut and bright streak, studded belt. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene."
+        "prompt": "Posed press photo, Tasha's choppy cut and bright streak, studded belt. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
       },
       "bottom-right": {
         "repo": "last-login",
@@ -1237,7 +1099,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "Tasha laughing between songs in that press set, Lovehatehero hoodie on a bandmate. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene."
+        "prompt": "Tasha laughing between songs in that press set, Lovehatehero hoodie on a bandmate. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
       }
     }
   },
@@ -1253,7 +1115,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "A textless lighthouse beam over a dark porch, paint and collage, a mark for a band logo. A textless graphic: illustration or collage only. No letters, numbers, words, or type anywhere in the panel. The game will draw the name on top later."
+        "prompt": "A textless lighthouse beam over a dark porch, paint and collage, a mark for a band logo."
       },
       "top-right": {
         "repo": "last-login",
@@ -1263,7 +1125,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "A textless broken cassette tape in red and black, a mark for a band logo. A textless graphic: illustration or collage only. No letters, numbers, words, or type anywhere in the panel. The game will draw the name on top later."
+        "prompt": "A textless broken cassette tape in red and black, a mark for a band logo."
       },
       "bottom-left": {
         "repo": "last-login",
@@ -1273,7 +1135,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "A textless sun with sharpie stars, a mark for a band logo. A textless graphic: illustration or collage only. No letters, numbers, words, or type anywhere in the panel. The game will draw the name on top later."
+        "prompt": "A textless sun with sharpie stars, a mark for a band logo."
       },
       "bottom-right": {
         "repo": "last-login",
@@ -1283,7 +1145,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "A textless roller skate and a single star, a mark for a show promoter. A textless graphic: illustration or collage only. No letters, numbers, words, or type anywhere in the panel. The game will draw the name on top later."
+        "prompt": "A textless roller skate and a single star, a mark for a show promoter."
       }
     }
   },
@@ -1299,7 +1161,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "A textless album cover painting of one porch light at night. A textless graphic: illustration or collage only. No letters, numbers, words, or type anywhere in the panel. The game will draw the name on top later."
+        "prompt": "A textless album cover painting of one porch light at night."
       },
       "top-right": {
         "repo": "last-login",
@@ -1309,7 +1171,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "A textless album cover of a sunburned summer field. A textless graphic: illustration or collage only. No letters, numbers, words, or type anywhere in the panel. The game will draw the name on top later."
+        "prompt": "A textless album cover of a sunburned summer field."
       },
       "bottom-left": {
         "repo": "last-login",
@@ -1319,7 +1181,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "A textless album cover of a window fogged with condensation. A textless graphic: illustration or collage only. No letters, numbers, words, or type anywhere in the panel. The game will draw the name on top later."
+        "prompt": "A textless album cover of a window fogged with condensation."
       },
       "bottom-right": {
         "repo": "last-login",
@@ -1329,7 +1191,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "A textless album cover of a match and a heart, collage. A textless graphic: illustration or collage only. No letters, numbers, words, or type anywhere in the panel. The game will draw the name on top later."
+        "prompt": "A textless album cover of a match and a heart, collage."
       }
     }
   },
@@ -1345,7 +1207,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "A textless xerox collage of stars and a roller rink, the background of a show flyer. A textless graphic: illustration or collage only. No letters, numbers, words, or type anywhere in the panel. The game will draw the name on top later."
+        "prompt": "A textless xerox collage of stars and a roller rink, the background of a show flyer."
       },
       "top-right": {
         "repo": "last-login",
@@ -1355,7 +1217,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "A textless basement-show illustration, christmas lights and a drum kit, poster art. A textless graphic: illustration or collage only. No letters, numbers, words, or type anywhere in the panel. The game will draw the name on top later."
+        "prompt": "A textless basement-show illustration, christmas lights and a drum kit, poster art."
       },
       "bottom-left": {
         "repo": "last-login",
@@ -1365,7 +1227,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "A textless red-light poster illustration of a screaming shape and a cassette. A textless graphic: illustration or collage only. No letters, numbers, words, or type anywhere in the panel. The game will draw the name on top later."
+        "prompt": "A textless red-light poster illustration of a screaming shape and a cassette."
       },
       "bottom-right": {
         "repo": "last-login",
@@ -1375,7 +1237,145 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "A textless lawn-ticket texture, summer, perforated edge, no printing. A textless graphic: illustration or collage only. No letters, numbers, words, or type anywhere in the panel. The game will draw the name on top later."
+        "prompt": "A textless lawn-ticket texture, summer, perforated edge, no printing."
+      }
+    }
+  },
+  {
+    "grid_id": "grid-dani-1",
+    "aspect": "1:1",
+    "slots": {
+      "top-left": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/dani-myspace-angle.jpg",
+        "filename": "dani-myspace-angle.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "Danielle, a 16-year-old girl with pale skin, jet-black side-swept bangs covering one eye, a single hot-pink streak, and heavy black eyeliner. She holds a small silver digicam high for a bedroom selfie, christmas lights behind her, Hawthorne Heights and Sadie Hawkins Riot flyers on the wall. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
+      },
+      "top-right": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/dani-mirror-belt.jpg",
+        "filename": "dani-mirror-belt.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "Danielle, a 16-year-old girl with pale skin, jet-black side-swept bangs covering one eye, a single hot-pink streak, and heavy black eyeliner. A mirror selfie in a bedroom, the silver digicam visible in the reflection, a studded belt, a mirror frame. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
+      },
+      "bottom-left": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/dani-frosty-barn.jpg",
+        "filename": "dani-frosty-barn.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "Danielle, a 16-year-old girl with pale skin, jet-black side-swept bangs covering one eye, a single hot-pink streak, and heavy black eyeliner. Behind the counter of a small-town ice cream stand at dusk, a visor, a dipped cone in hand. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
+      },
+      "bottom-right": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/dani-bedroom-bed.jpg",
+        "filename": "dani-bedroom-bed.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "Danielle, a 16-year-old girl with pale skin, jet-black side-swept bangs covering one eye, a single hot-pink streak, and heavy black eyeliner. She Sits on a twin bed in a cluttered bedroom, a bass guitar resting beside her, Senses Fail and The Lamplight Effect posters on the wall. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
+      }
+    }
+  },
+  {
+    "grid_id": "grid-dani-2",
+    "aspect": "1:1",
+    "slots": {
+      "top-left": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/dani-converse-stars.jpg",
+        "filename": "dani-converse-stars.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "Danielle, a 16-year-old girl with pale skin, jet-black side-swept bangs covering one eye, a single hot-pink streak, and heavy black eyeliner. She Sits on bedroom carpet drawing sharpie stars onto black canvas sneakers, the pen in her hand. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
+      },
+      "top-right": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/dani-skateland-front-row.jpg",
+        "filename": "dani-skateland-front-row.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "Danielle, a 16-year-old girl with pale skin, jet-black side-swept bangs covering one eye, a single hot-pink streak, and heavy black eyeliner. She Stands in the front row of an all-ages show inside a roller rink, overhead lights, the whole figure in frame. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
+      },
+      "bottom-left": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/dani-floor-flyer.jpg",
+        "filename": "dani-floor-flyer.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "A crooked sheet of paper covered in marker stars lying on bedroom carpet, sharpie stars, a silver digicam beside it, Danielle's starred sneakers at the edge of the frame. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
+      },
+      "bottom-right": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/dani-desk-crt.jpg",
+        "filename": "dani-desk-crt.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "Danielle, a 16-year-old girl with pale skin, jet-black side-swept bangs covering one eye, a single hot-pink streak, and heavy black eyeliner. At a cluttered desk facing a beige CRT, the screen a wash of pink and black color, sharpie caps scattered on the desk. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
+      }
+    }
+  },
+  {
+    "grid_id": "grid-dani-3",
+    "aspect": "1:1",
+    "slots": {
+      "top-left": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/dani-owen-photobooth.jpg",
+        "filename": "dani-owen-photobooth.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "A mall photo-booth strip of four frames lies on a corkboard. In the frames, Danielle, a 16-year-old girl with pale skin, jet-black side-swept bangs covering one eye, a single hot-pink streak, and heavy black eyeliner and Owen, a skinny 9-year-old boy with messy light-brown hair lean together. The strip is the subject, with cork around it. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
+      },
+      "top-right": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/owen-9th-birthday.jpg",
+        "filename": "owen-9th-birthday.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "Danielle, a 16-year-old girl with pale skin, jet-black side-swept bangs covering one eye, a single hot-pink streak, and heavy black eyeliner and Owen, a skinny 9-year-old boy with messy light-brown hair sit at a kitchen table with a dinosaur-shaped cake and nine candles. Direct flash, both squinting and laughing. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
+      },
+      "bottom-left": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/dani-owen-dino-costumes.jpg",
+        "filename": "dani-owen-dino-costumes.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "Danielle, a 16-year-old girl with pale skin, jet-black side-swept bangs covering one eye, a single hot-pink streak, and heavy black eyeliner wears a homemade triceratops costume sewn from blankets beside Owen, a skinny 9-year-old boy with messy light-brown hair in a t-rex hoodie, on the living-room carpet at Halloween. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
+      },
+      "bottom-right": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/dani-asleep-couch.jpg",
+        "filename": "dani-asleep-couch.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "Danielle, a 16-year-old girl with pale skin, jet-black side-swept bangs covering one eye, a single hot-pink streak, and heavy black eyeliner is asleep on a couch with a paperback. Owen, a skinny 9-year-old boy with messy light-brown hair is curled at the other end. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
       }
     }
   }
