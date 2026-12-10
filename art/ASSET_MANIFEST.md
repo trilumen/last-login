@@ -1,6 +1,6 @@
 # Last Login art manifest
 
-Counts: **143** image assets. **120** are Gemini panels across **30** grids and **5** paste batches of 6. **12** panels are already in `art/gemini-in` (`done`). **108** panels are `prompted`. **1** wallpaper is a separate 16:9 still at `art/gemini-in/wallpaper-hills.jpg` (`ll/wallpaper-hills`). **22** assets are `code-drawn`.
+Counts: **143** image assets. **120** are Gemini panels across **30** grids and **11** paste batches grouped by who is in the photo. Batches can be shorter than 6. A Dani batch attaches `art/gemini-in/dani-myspace-angle.jpg`. Owen at 9 attaches `art/gemini-in/owen-9th-birthday.jpg`. Bands, props, rooms, graphics, Tom, and the famous accounts attach nothing. **12** panels are already in `art/gemini-in` (`done`). **108** panels are `prompted`. **1** wallpaper is a separate 16:9 still at `art/gemini-in/wallpaper-hills.jpg` (`ll/wallpaper-hills`). **22** assets are `code-drawn`.
 
 Status words: `done` means the file is already in `art/gemini-in`. `prompted` means a grid prompt exists and the file is not in yet. `needs prompt` means no prompt yet. `code-drawn` means SVG, pixel art, or CSS in the app.
 
@@ -33,7 +33,7 @@ Shirt and poster lettering is allowed in the scene. Captions and grid ids stay o
 
 ## Prompted photo grids
 
-Every other panel in `scripts/grid_index.json` is `prompted`. That includes Owen, Mari, Jared, Cody, Brynn, Wade, Kelsey, the three local bands, the family, Jo, the room, plus batch 4:
+Every other panel in `scripts/grid_index.json` is `prompted`. That includes Owen, Mari, Jared, Cody, Brynn, Wade, Kelsey, the three local bands, the family, Jo, the room, Tom, and the famous accounts:
 
 | id | where | source | status |
 |---|---|---|---|

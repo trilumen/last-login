@@ -70,7 +70,7 @@ Grid prompts live next to Joist's helper format:
 
 The first three grids (`grid-dani-1`, `grid-dani-2`, `grid-dani-3`) match panels Tom already has. The rest cover the story bible's shot list. Output paths are `/Users/trose/Developer/last-login/art/gemini-in/<name>.jpg` at 1024×1024. Art keys in the game are `ll/<name>`.
 
-`scripts/grid_prompts.txt` is grouped into batches of 6 (the last batch is shorter). Paste one whole batch into Gemini. The block at the top of the batch tells it to make every grid in that batch in one reply, in the listed order, without waiting to be asked for the next one. It also tells Gemini to write each grid's id in bold in the chat right above that image (for example **grid-mari-1**) and never to put any text inside the images.
+`scripts/grid_prompts.txt` is grouped by who is in the photo. A batch can be shorter than 6. Start a new Gemini chat for each batch and attach only the photo that batch names, or attach nothing. The block at the top of the batch tells Gemini to make every grid in that batch in one reply, in the listed order, without waiting to be asked for the next one. It also tells Gemini to write each grid's id in bold in the chat right above that image (for example **grid-mari-1**) and never to put any text inside the images.
 
 Save each image as `<grid_id>.png`, then from this folder:
 

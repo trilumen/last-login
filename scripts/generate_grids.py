@@ -51,7 +51,7 @@ IDENTITIES = [
     ),
     (
         "Danielle, 16, straight dark hair, side-swept bangs, heavy black eyeliner, a To Write Love on Her Arms shirt, sharpie stars on black Converse.",
-        DANI + ", wearing a To Write Love on Her Arms shirt, sharpie stars on her black canvas sneakers.",
+        DANI + ", wearing a To Write Love on Her Arms shirt.",
     ),
     (
         "Owen, a 9-year-old boy with a round face, short brown hair, and a green dinosaur hoodie",
@@ -138,6 +138,28 @@ GERUNDS = {
 STYLE_2006 = "An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
 STYLE_2026 = "An ordinary realistic phone photo from 2026."
 STYLE_GLAM = "A polished soft-focus glamour photograph, bright and saturated, like a famous 2006 profile picture."
+STYLE_TOM = "An ordinary realistic digital photo from 2006."
+TOM = (
+    "Tom, a friendly clean-cut 30-year-old man with short dark hair, clean-shaven, "
+    "a plain white t-shirt, an ordinary non-scene look, the founder of a website"
+)
+SELFIE_POV = (
+    "The photo is taken by the camera in her own outstretched hand, held far above her head and angled down at her. "
+    "We see exactly what her camera sees: her face and shoulders from high above, eyes looking up into the lens through her bangs, "
+    "her arm reaching up out of the top corner of the frame. The camera itself is not visible."
+)
+MIRROR_POV = (
+    "This is a mirror selfie. The camera is visible only in the reflection. "
+    "Her face is in the mirror, looking into the lens."
+)
+FRAME_PULL = (
+    "Frame this panel from a pulled-back medium distance so the complete subject fits inside the panel "
+    "with breathing room along all four edges."
+)
+SHIRT_RULE = (
+    "Any band shirt not named in a panel is plain black or a scene band from this list: "
+    "Hawthorne Heights, Senses Fail, Underoath, Taking Back Sunday."
+)
 BOILER = "The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene."
 OLD_STYLE = "A clean color photograph with natural skin, soft grain, and breathing room around the subject."
 GLAM_OLD = (
@@ -165,38 +187,79 @@ CAST = {
     "grid-room-1": ["dani"],
 }
 
-ORDER = [
-    "grid-owen-kid",
-    "grid-owen-2026",
-    "grid-mari-1",
-    "grid-jared-1",
-    "grid-cody-1",
-    "grid-brynn-1",
-    "grid-wade-1",
-    "grid-kelsey-1",
-    "grid-lamplight-1",
-    "grid-cassette-1",
-    "grid-sadie-1",
-    "grid-family-1",
-    "grid-jo-1",
-    "grid-room-1",
-    "grid-tom-1",
-    "grid-props-1",
-    "grid-selfie-1",
-    "grid-selfie-2",
-    "grid-famous-1",
-    "grid-famous-2",
-    "grid-famous-3",
-    "grid-lamplight-2",
-    "grid-cassette-2",
-    "grid-sadie-2",
-    "grid-gfx-1",
-    "grid-gfx-2",
-    "grid-gfx-3",
-    "grid-dani-1",
-    "grid-dani-2",
-    "grid-dani-3",
+# Who is actually in the panels. Dani's photo is attached only to her batches.
+BATCHES = [
+    {
+        "grids": ["grid-mari-1", "grid-selfie-1", "grid-dani-1", "grid-dani-2"],
+        "attach": ["art/gemini-in/dani-myspace-angle.jpg"],
+        "extra": "Use the attached photo only for panels that name Danielle. Mari and Brynn are different girls. Do not give them Danielle's face.",
+        "dani": True,
+    },
+    {
+        "grids": ["grid-dani-3", "grid-family-1"],
+        "attach": ["art/gemini-in/dani-myspace-angle.jpg", "art/gemini-in/owen-9th-birthday.jpg"],
+        "extra": "The first file is Danielle. The second file is Owen at 9. Do not swap their faces.",
+        "dani": True,
+    },
+    {
+        "grids": ["grid-owen-kid"],
+        "attach": ["art/gemini-in/owen-9th-birthday.jpg"],
+        "extra": "That photo is Owen at 9.",
+        "dani": False,
+    },
+    {
+        "grids": ["grid-owen-2026"],
+        "attach": [],
+        "extra": "Owen in the lab panel is 29. Do not draw him as a child.",
+        "dani": False,
+    },
+    {
+        "grids": ["grid-jared-1", "grid-cody-1", "grid-brynn-1", "grid-wade-1", "grid-kelsey-1"],
+        "attach": [],
+        "extra": "",
+        "dani": False,
+    },
+    {
+        "grids": ["grid-sadie-1", "grid-sadie-2", "grid-selfie-2"],
+        "attach": [],
+        "extra": "Tasha and Kelsey are different girls from each other.",
+        "dani": False,
+    },
+    {
+        "grids": ["grid-lamplight-1", "grid-lamplight-2", "grid-cassette-1", "grid-cassette-2"],
+        "attach": [],
+        "extra": "These are bands. Do not add a teenage girl with black bangs and a pink streak.",
+        "dani": False,
+    },
+    {
+        "grids": ["grid-tom-1"],
+        "attach": [],
+        "extra": "Tom is a clean-cut 30-year-old in a plain white t-shirt. He is not a scene kid.",
+        "dani": False,
+    },
+    {
+        "grids": ["grid-famous-1", "grid-famous-2", "grid-famous-3"],
+        "attach": [],
+        "extra": "These are fictional famous accounts. They are not Danielle.",
+        "dani": False,
+    },
+    {
+        "grids": ["grid-props-1", "grid-room-1", "grid-jo-1"],
+        "attach": [],
+        "extra": "",
+        "dani": False,
+    },
+    {
+        "grids": ["grid-gfx-1", "grid-gfx-2", "grid-gfx-3"],
+        "attach": [],
+        "extra": "These three grids are textless. The game draws the names.",
+        "dani": False,
+    },
 ]
+ORDER = [gid for batch in BATCHES for gid in batch["grids"]]
+DANI_GRIDS = {gid for batch in BATCHES if batch["dani"] for gid in batch["grids"]}
+SHOE_FILES = {"dani-converse-stars.jpg", "dani-floor-flyer.jpg", "prop-converse.jpg"}
+SHOE_STARS = "small hand-drawn black ink stars on the white rubber toe caps of her canvas sneakers"
 
 NAMES = [
     "Hawthorne Heights",
@@ -235,7 +298,7 @@ NAMES = [
 
 
 def strip_closers(text: str) -> str:
-    for bit in (BOILER, OLD_STYLE, GLAM_OLD, STYLE_2006, STYLE_2026, STYLE_GLAM):
+    for bit in (BOILER, OLD_STYLE, GLAM_OLD, STYLE_2006, STYLE_2026, STYLE_GLAM, STYLE_TOM, SELFIE_POV, MIRROR_POV, FRAME_PULL):
         text = text.replace(bit, "")
     text = re.sub(r"A textless graphic:.*?later\.", "", text)
     text = re.sub(r"\s+", " ", text).strip(" .")
@@ -271,7 +334,7 @@ def join_fragments(text: str) -> str:
             return " and" + rest
         if word == "centered":
             return ", centered" + rest
-        return " " + word + rest
+        return m.group(0)
 
     for _ in range(4):
         nxt = re.sub(r"\. ([a-z]+)(.*)", lower_join, text, count=1)
@@ -327,13 +390,116 @@ PANEL_FIXES = {
     "asleep on a couch": f"{DANI} is asleep on a couch with a paperback. {OWEN} is curled at the other end.",
     "2005 Christmas living room": f"A 2005 Christmas living room, the last photo with all four. {DANI}, a younger teen, wears a Hawthorne Heights hoodie. {OWEN} is small. He wears a green dinosaur hoodie. {LINDA} wears hospital scrubs. {GARY} wears a flannel shirt. They stand beside a tree.",
     "mall photo-booth strip": f"A mall photo-booth strip of four frames lies on a corkboard. In the frames, {DANI} and {OWEN} lean together. The strip is the subject, with cork around it.",
+    "bedroom floor at a sleepover": f"{MARI} and {DANI} sit on a bedroom floor at a sleepover, both making peace signs, christmas lights, camera flash.",
 }
 
 
-def rewrite_panel(gid: str, sentence: str) -> str:
+def panel_kind(sentence: str) -> str | None:
+    s = sentence.lower()
+    mirror = "mirror" in s and any(k in s for k in ("selfie", "digicam", "camera", "reflection"))
+    if mirror:
+        return "mirror"
+    if any(k in s for k in ("selfie", "high-angle", "high angle", "looks up through", "looking up", "digicam far above", "digicam is high", "camera far above", "held far above")):
+        return "pov"
+    return None
+
+
+def pov_for(sentence: str, kind: str) -> str:
+    male = any(w in sentence for w in (" boy", " man", "his ", "He ", "Tom,"))
+    text = MIRROR_POV if kind == "mirror" else SELFIE_POV
+    if male:
+        text = (
+            text.replace("her own", "his own")
+            .replace("her camera", "his camera")
+            .replace("her face", "his face")
+            .replace("her bangs", "his hair")
+            .replace("her arm", "his arm")
+            .replace("Her face", "His face")
+        )
+    if "Danielle" not in sentence:
+        text = text.replace("through her bangs", "through her hair")
+    return text
+
+
+def strip_camera_pose(sentence: str) -> str:
+    cuts = [
+        "She holds a small silver digicam high for a bedroom selfie, ",
+        "The digicam is high above her, she looks up through her bangs, ",
+        "holding a digicam far above her face and looking up through her bangs",
+        "Extreme high angle, digicam far above, she looks up through her bangs.",
+        "Extreme high angle.",
+        "High angle, looking up.",
+        "Same extreme high angle, ",
+        "a high-angle selfie with a Sidekick in frame",
+        "is in a high-angle glamour shot, teased hair, heavy liner, a bedroom mirror behind her",
+    ]
+    for bit in cuts:
+        sentence = sentence.replace(bit, "")
+    return re.sub(r"\s{2,}", " ", sentence).strip(" ,.")
+
+
+def fix_stars(sentence: str, filename: str) -> str:
+    sentence = re.sub(r"sharpie stars tattooed[^.]*", "", sentence, flags=re.I)
+    sentence = re.sub(r",?\s*sharpie stars(?: drawn)? on (?:her )?black canvas sneakers", "", sentence, flags=re.I)
+    sentence = re.sub(r",?\s*sharpie stars on (?:her )?black Converse", "", sentence, flags=re.I)
+    sentence = sentence.replace("Danielle's starred sneakers", "black canvas sneakers")
+    sentence = sentence.replace("starred sneakers", "canvas sneakers")
+    sentence = re.sub(
+        r"whose cover is a field of sharpie stars",
+        "with small hand-drawn black ink stars on the cover. The stars are on the cover, never on skin",
+        sentence,
+        flags=re.I,
+    )
+    sentence = re.sub(r"\bsharpie stars\b", "", sentence, flags=re.I)
+    sentence = sentence.replace("sharpie-marked cable", "labeled headphone cable")
+    sentence = sentence.replace("sharpie caps", "marker caps")
+    sentence = sentence.replace("with a sharpie", "with a black marker")
+    sentence = sentence.replace("star Converse", "plain black canvas sneakers")
+    sentence = sentence.replace(
+        "A crooked sheet of paper covered in marker stars",
+        "A crooked sheet of paper covered in small hand-drawn black ink stars",
+    )
+    sentence = sentence.replace(", ,", ",")
+    if filename == "prop-converse.jpg":
+        return (
+            "Black canvas Converse on bedroom carpet, next to a pair of checkered slip-ons. "
+            "There are " + SHOE_STARS + ". The stars are on the shoes, never on skin."
+        )
+    if filename in SHOE_FILES and SHOE_STARS not in sentence:
+        sentence = sentence.rstrip(".") + ". There are " + SHOE_STARS + ". The stars are on the shoes, never on skin."
+    return re.sub(r"\s{2,}", " ", sentence).strip()
+
+
+def remove_dani(sentence: str) -> str:
+    sentence = sentence.replace(DANI, "")
+    sentence = sentence.replace("Danielle's ", "")
+    sentence = sentence.replace("Danielle", "")
+    return re.sub(r"\s{2,}", " ", sentence).strip(" ,.")
+
+
+def tidy(sentence: str) -> str:
+    sentence = re.sub(r"\b(She|He) ([A-Z][a-z]+)", lambda m: f"{m.group(1)} {m.group(2).lower()}", sentence)
+    sentence = sentence.replace(", ,", ",").replace("  ", " ")
+    return sentence.strip()
+
+
+def rewrite_panel(gid: str, sentence: str, filename: str = "", grid_has_selfie: bool = False) -> str:
     raw = sentence
+    if gid == "grid-tom-1":
+        low = raw.lower()
+        if "shoulder" in low or "looks back" in low:
+            scene = f"{TOM}, looking back over his shoulder at the camera and smiling. A whiteboard is behind him."
+        elif "wave" in low or "stands in front" in low:
+            scene = f"{TOM}, standing in front of a whiteboard, one hand lifted in a small wave, still smiling."
+        elif "closer" in low or "soft behind" in low:
+            scene = f"{TOM}, smiling at the camera. A whiteboard is soft behind him. His face fills the frame."
+        else:
+            scene = f"{TOM}, sitting at a plain office desk and smiling, a computer monitor turned away."
+        return scene + " " + STYLE_TOM
     sentence = strip_closers(sentence)
     sentence = apply_identities(sentence)
+    sentence = sentence.replace("shirt snakebites", "shirt, snakebites")
+    sentence = sentence.replace("eyeliner christmas", "eyeliner. Christmas")
     sentence = join_fragments(sentence)
     extra = ""
     if DANI in sentence or raw.startswith("Danielle"):
@@ -354,19 +520,33 @@ def rewrite_panel(gid: str, sentence: str) -> str:
             sentence = replacement
             break
     sentence = cap_merch(sentence)
+    sentence = fix_stars(sentence, filename)
+    if gid not in DANI_GRIDS:
+        sentence = remove_dani(sentence)
+    kind = panel_kind(raw) or panel_kind(sentence)
     if gid in GFX:
         if "textless" not in sentence.lower():
             sentence = sentence.rstrip(".") + ". Textless graphic only, no letters or numbers."
-        return sentence
+        return tidy(sentence)
     if gid in GLAM_GRIDS:
+        sentence = sentence.replace("The same queen", QUEEN).replace("The same boy", KING).replace("The same person", GUTZ)
         closer = STYLE_GLAM
     elif gid in YEAR_2026:
         closer = STYLE_2026
     else:
         closer = STYLE_2006
+    if kind == "pov":
+        sentence = strip_camera_pose(sentence)
+        sentence = sentence.rstrip(".") + ". " + pov_for(sentence, "pov")
+    elif kind == "mirror":
+        sentence = sentence.rstrip(".") + ". " + pov_for(sentence, "mirror")
+    elif grid_has_selfie:
+        sentence = sentence.rstrip(".") + ". " + FRAME_PULL
+    if kind in ("pov", "mirror") and "face" not in sentence.lower():
+        sentence = sentence.rstrip(".") + ". The face is visible."
     if closer not in sentence:
         sentence = sentence.rstrip(".") + ". " + closer
-    return sentence
+    return tidy(sentence)
 
 
 def parse_grids(text: str) -> dict[str, str]:
@@ -402,42 +582,49 @@ def rewrite_grid(gid: str, block: str) -> str:
         panels = re.findall(r"In the ([\w-]+) panel: (.+)", block)
     if len(panels) != 4:
         raise SystemExit(f"{gid} has {len(panels)} panels")
-    create = (
-        "Create a square 1:1 image divided edge-to-edge into a clean 2x2 grid of four touching separate panels with clean plain edges. "
-        "Frame every panel from a pulled-back medium distance so each complete subject fits comfortably inside its panel with generous breathing room and clear margin along all four panel edges."
-    )
+    kinds = [panel_kind(s) for _, s in panels]
+    selfie_grid = any(k in ("pov", "mirror") for k in kinds)
+    create = "Create a square 1:1 image divided edge-to-edge into a clean 2x2 grid of four touching separate panels with clean plain edges."
     if gid in GFX:
         create += " These four panels are textless graphics. No letters, numbers, or words."
+    elif selfie_grid:
+        create += " Selfie panels are the view from the camera in that person's own hand. They are not a photograph of someone holding a camera. Mirror selfies are the only panels where the camera is visible, and only in the reflection. Every panel with a person shows that person's face."
+    else:
+        create += " Frame every panel from a pulled-back medium distance so each complete subject fits comfortably inside its panel with generous breathing room and clear margin along all four panel edges."
+    files = re.findall(r"\[last-login\] ([a-z0-9-]+\.jpg)", block)
+    if len(files) != 4:
+        files = ["", "", "", ""]
     lines = header_lines + ["--------------------------------------------------------------------------------", create]
-    for pos, sentence in panels:
-        lines.append(f"In the {pos} panel: {rewrite_panel(gid, sentence)}")
+    for (pos, sentence), filename in zip(panels, files):
+        lines.append(f"In the {pos} panel: {rewrite_panel(gid, sentence, filename, selfie_grid)}")
     return "\n".join(lines)
 
 
-def batch_note(chunk: list[str], index: int, total: int) -> str:
-    people = []
-    for gid in chunk:
-        for who in CAST.get(gid, []):
-            if who not in people and who in REFS:
-                people.append(who)
+def batch_note(batch: dict, index: int, total: int) -> str:
+    chunk = batch["grids"]
     lines = [
         "#" * 80,
-        f"# BATCH {index} of {total}  —  paste this whole block into Gemini in one go",
+        f"# BATCH {index} of {total}",
+        "# Start a NEW Gemini chat for this batch.",
         "#",
         f"# Make ALL {len(chunk)} grids in this batch in one reply, in the order listed below.",
         "# Do not wait to be asked for the next grid.",
         "# Write each grid's id in bold in the chat right above that image (for example **grid-mari-1**).",
         "# Do not burn a caption or the grid id into the image.",
         "# Shirt and poster names are fine only where a panel names them. Two named items in a panel at most.",
+        "# " + SHIRT_RULE,
     ]
-    if people:
-        lines.append("# Attach these finished photos from art/gemini-in so the faces match:")
-        for who in people:
-            lines.append(f"#   {REFS[who]} ({who})")
+    if batch["attach"]:
+        if len(batch["attach"]) == 1:
+            lines.append("# Attach " + batch["attach"][0] + ".")
+        else:
+            lines.append("# Attach " + " and ".join(batch["attach"]) + ".")
     else:
-        lines.append("# No finished reference photo yet for the new faces in this batch. Keep each face the same in every panel of its grid.")
-    if any(g in GFX for g in chunk):
-        lines.append("# grid-gfx images stay textless. The game draws the band name on top.")
+        lines.append("# Attach nothing.")
+    if batch.get("extra"):
+        lines.append("# " + batch["extra"])
+    if not batch["dani"]:
+        lines.append("# None of these photos include the girl from any earlier chat; every person is a different stranger described in the panel.")
     lines.append("#")
     lines.append("# Order:")
     for n, gid in enumerate(chunk, 1):
@@ -452,25 +639,30 @@ def main() -> None:
     if missing:
         raise SystemExit(f"missing grids {missing}")
     rewritten = {gid: rewrite_grid(gid, grids[gid]) for gid in ORDER}
-    chunks = [ORDER[i : i + 6] for i in range(0, len(ORDER), 6)]
     header = """# Last Login: Gemini 2x2 Grid Prompts
 # Save each generated 2x2 image as <grid_id>.png (or .jpg),
 # then from the last-login folder run:
 # python3 ../joist/scripts/gemini_grid_helper.py --index scripts/grid_index.json --slice ~/Downloads/gemini-grids-last-login
 #
 # Generated by scripts/generate_grids.py. Edit that script and rerun it.
-# Paste one whole batch. Gemini makes every grid in that batch, in order, in one reply.
+# Start a NEW Gemini chat for each batch. Attach only the photo that batch names.
 # The grid id goes in bold in the chat above each image, for example **grid-mari-1**.
-# Batch 1 is the work still to generate. grid-dani-1, grid-dani-2, and grid-dani-3 are already done.
+# grid-dani-1, grid-dani-2, and grid-dani-3 are already generated.
 # Wallpaper is separate, 16:9: art/gemini-in/wallpaper-hills.jpg
 """
     parts = [header.rstrip()]
-    for i, chunk in enumerate(chunks, 1):
-        note = batch_note(chunk, i, len(chunks))
+    for i, batch in enumerate(BATCHES, 1):
+        chunk = batch["grids"]
+        note = batch_note(batch, i, len(BATCHES))
+        attach = "Attach " + " and ".join(batch["attach"]) + "." if batch["attach"] else "Attach nothing."
+        stranger = "" if batch["dani"] else " None of these photos include the girl from any earlier chat; every person is a different stranger described in the panel."
         paste = [
+            "Start a NEW Gemini chat for this batch.",
             "Make ALL of the following grids in this one reply, in the order listed. Do not stop after the first image.",
             "Above each image, write that grid's id in bold, exactly like **grid-mari-1**.",
             "Do not burn a caption or the grid id into the image.",
+            SHIRT_RULE,
+            attach + stranger,
             "The order is: " + ", ".join(chunk) + ".",
             "",
         ]
@@ -507,7 +699,7 @@ def main() -> None:
             }
         by_id[gid] = {"grid_id": gid, "aspect": "1:1", "slots": slots}
     INDEX.write_text(json.dumps([by_id[g] for g in ORDER], indent=2) + "\n")
-    print(f"wrote {len(ORDER)} grids, {len(chunks)} batches")
+    print(f"wrote {len(ORDER)} grids, {len(BATCHES)} batches")
 
 
 if __name__ == "__main__":
