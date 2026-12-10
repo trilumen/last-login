@@ -1,12 +1,46 @@
 import { useEffect, useState } from 'react';
 import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { play, effect } from '@joist/audio/sound';
+import { DEEP_MAIL, JO_AFTER, VOICE, ZIP_LOGS } from '@game/content/later';
 import { BUDDIES, DANI_AWAYS, FILES, HINTS, LOGS, MAIL, PLAYLIST, THREADS } from '@game/content/world';
-import { checkPet, checkZip } from '@game/content/puzzles';
+import { checkPet, checkRazr, checkRexZip, checkZip } from '@game/content/puzzles';
 import { useRun } from '@game/state';
 import { PhotoLook } from '../photo/PhotoLook';
 import { Field } from '../input/keys';
 import { comic, mono, ui, uiBold, xp } from '../ui/type';
+
+function RexZip() {
+  const rexIn = useRun((s) => s.rexIn);
+  const unlockRex = useRun((s) => s.unlockRex);
+  const spend = useRun((s) => s.spend);
+  const [pw, setPw] = useState('');
+  const [nudge, setNudge] = useState('');
+  const [line, setLine] = useState(0);
+  return (
+    <View style={{ gap: 4, marginTop: 6 }}>
+      <Text style={styles.ampNote}>ID3 comment: the one 4 rex: ur bday + the night i left.</Text>
+      <Text style={styles.ampNote}>That opens rex.zip.</Text>
+      {rexIn ? (
+        <View style={{ gap: 4 }}>
+          <Text style={styles.alert}>{VOICE[line]}</Text>
+          <Text style={styles.ampNote}>Sixteen. Scared. Trying to sound brave. A 2006 laptop mic. Subtitles, because the file is quiet.</Text>
+          {line < VOICE.length - 1 ? (
+            <Pressable onPress={() => setLine((n) => n + 1)} style={styles.btn}><Text style={styles.btnText}>Next line</Text></Pressable>
+          ) : <Text style={styles.ampNote}>The recording ends. He is still holding the mouse.</Text>}
+        </View>
+      ) : (
+        <>
+          <Field value={pw} onChange={setPw} onSubmit={() => {
+            const r = checkRexZip(pw);
+            if (r.ok) unlockRex();
+            else { spend('wrongPassword'); setNudge(r.nudge); }
+          }} placeholder="rex.zip password" />
+          {nudge ? <Text style={styles.ampNote}>{nudge}</Text> : null}
+        </>
+      )}
+    </View>
+  );
+}
 
 export function Wavamp() {
   const songId = useRun((s) => s.songId);
@@ -34,6 +68,7 @@ export function Wavamp() {
       <Text style={styles.ampArtist}>{current.artist}</Text>
       {current.lastPlayed ? <Text style={styles.alert}>Last played {current.lastPlayed}</Text> : null}
       {current.note ? <Text style={styles.ampNote}>{current.note}</Text> : null}
+      {current.id === 'porchlight' ? <RexZip /> : null}
       {missing ? <Text style={styles.ampNote}>No audio file for {missing} yet. The key is wired. Drop a free recording in audio/clips and run npm run audio.</Text> : null}
       <View style={styles.row}>
         <Pressable onPress={() => (songOn ? stopSong() : start(current.id))} style={styles.btn}><Text style={styles.btnText}>{songOn ? 'Stop' : 'Play'}</Text></Pressable>
@@ -133,7 +168,7 @@ export function Mines() {
   );
 }
 
-export function MailView() {
+export function MailView({ onCompose }: { onCompose?: () => void }) {
   const elapsed = useRun((s) => s.elapsed);
   const mailIn = useRun((s) => s.mailIn);
   const unlockMail = useRun((s) => s.unlockMail);
@@ -141,7 +176,12 @@ export function MailView() {
   const [pw, setPw] = useState('');
   const [nudge, setNudge] = useState('');
   const [open, setOpen] = useState<string | null>(null);
-  const visible = MAIL.filter((m) => elapsed >= m.atMinute);
+  const unlocked = useRun((s) => s.unlocked);
+  const albumIn = useRun((s) => s.albumIn);
+  const visible = [
+    ...MAIL.filter((m) => elapsed >= m.atMinute).map((m) => ({ id: m.id, from: m.from, subject: m.subject, body: m.body })),
+    ...(unlocked ? DEEP_MAIL.filter((m) => m.needsUnlock).map((m) => ({ id: m.id, from: m.from, subject: m.subject, body: m.body })) : []),
+  ];
   if (!mailIn) {
     return (
       <View style={{ padding: 12, gap: 8, backgroundColor: '#fff' }}>
@@ -162,6 +202,7 @@ export function MailView() {
   return (
     <View style={{ flex: 1, backgroundColor: '#fff', padding: 8 }}>
       <Text style={{ fontFamily: uiBold, fontSize: 20, color: '#c45500' }}>Coldmail · dani_rawrxo</Text>
+      {albumIn && onCompose ? <Pressable onPress={onCompose}><Text style={styles.link}>Compose the evidence email</Text></Pressable> : null}
       {!msg ? visible.map((m) => (
         <Pressable key={m.id} onPress={() => { spend('readFile'); setOpen(m.id); }} style={styles.fileRow}>
           <Text style={{ fontFamily: uiBold }}>{m.subject}</Text>
@@ -183,7 +224,9 @@ export function MailView() {
 export function Bim() {
   const [logId, setLogId] = useState<string | null>(null);
   const spend = useRun((s) => s.spend);
-  const log = LOGS.find((l) => l.id === logId);
+  const zipIn = useRun((s) => s.zipIn);
+  const logs = zipIn ? [...LOGS, ...ZIP_LOGS] : LOGS;
+  const log = logs.find((l) => l.id === logId);
   useEffect(() => {
     effect('sfx/bim-door-open');
     return () => {
@@ -197,7 +240,7 @@ export function Bim() {
         <Text style={styles.small}>Away: {DANI_AWAYS[0]}</Text>
         {DANI_AWAYS.slice(1).map((a) => <Text key={a} style={styles.small}>earlier: {a}</Text>)}
         <Text style={[styles.bimHead, { marginTop: 8 }]}>Buddies</Text>
-        <Text style={styles.small}>BIM has been offline for years. This is what she saved.</Text>
+        <Text style={styles.small}>{zipIn ? 'stuff.zip is open. The late logs are in the list.' : 'BIM has been offline for years. stuff.zip still holds the logs she was afraid to leave in the open.'}</Text>
         {BUDDIES.map((b) => (
           <View key={b.id} style={{ padding: 6 }}>
             <Text style={{ fontFamily: uiBold }}>{b.online ? '●' : '○'} {b.name}</Text>
@@ -208,7 +251,7 @@ export function Bim() {
       </ScrollView>
       <ScrollView style={{ flex: 1 }} contentContainerStyle={{ padding: 8, gap: 6 }}>
         <Text style={{ fontFamily: uiBold }}>Saved logs</Text>
-        {!log ? LOGS.map((l) => (
+        {!log ? logs.map((l) => (
           <Pressable key={l.id} style={styles.fileRow} onPress={() => { spend('readLog'); setLogId(l.id); }}>
             <Text style={{ fontFamily: uiBold }}>{l.with}</Text>
             <Text style={styles.small}>{l.when}</Text>
@@ -229,13 +272,24 @@ export function Bim() {
 
 export function PhoneApp() {
   const [thread, setThread] = useState<string | null>(null);
-  const [tab, setTab] = useState<'texts' | 'wallet' | 'roll'>('texts');
+  const [tab, setTab] = useState<'texts' | 'wallet' | 'roll' | 'razr'>('texts');
+  const unlocked = useRun((s) => s.unlocked);
+  const razrIn = useRun((s) => s.razrIn);
+  const unlockRazr = useRun((s) => s.unlockRazr);
+  const joSent = useRun((s) => s.joSent);
+  const purged = useRun((s) => s.purged);
+  const purge = useRun((s) => s.purge);
+  const openEpilogue = useRun((s) => s.openEpilogue);
+  const evidence = useRun((s) => s.evidence);
+  const [code, setCode] = useState('');
+  const [razrNudge, setRazrNudge] = useState('');
   const dialogue = useRun((s) => s.dialogue);
   const readThreads = useRun((s) => s.readThreads);
   const readThread = useRun((s) => s.readThread);
   const askHint = useRun((s) => s.askHint);
   const asked = useRun((s) => s.askedHints);
   const discover = useRun((s) => s.discover);
+  const spend = useRun((s) => s.spend);
   const frozen = useRun((s) => s.frozen);
   const def = THREADS.find((t) => t.id === thread);
   const extra = dialogue.filter((d) => d.thread === thread);
@@ -245,7 +299,7 @@ export function PhoneApp() {
         <Text style={styles.newsText}>OurSpace will permanently delete accounts inactive since before 2016. Seven days. The porch light is on. It is on a timer.</Text>
       </View>
       <View style={styles.row}>
-        {(['texts', 'wallet', 'roll'] as const).map((t) => (
+        {(['texts', 'wallet', 'roll', 'razr'] as const).map((t) => (
           <Pressable key={t} onPress={() => setTab(t)} style={[styles.tab, tab === t && styles.tabOn]}>
             <Text style={{ fontFamily: uiBold, fontSize: 12 }}>{t}</Text>
           </Pressable>
@@ -265,9 +319,34 @@ export function PhoneApp() {
           <Text style={styles.small}>He does not know why the stars matter yet.</Text>
         </View>
       ) : null}
+      {tab === 'razr' ? (
+        <ScrollView contentContainerStyle={{ padding: 8, gap: 6 }}>
+          <Text style={{ color: '#fff', fontFamily: uiBold }}>Dani's Razr</Text>
+          <Text style={styles.small}>In the closet, inside the dinosaur lunchbox. Dead until the charger from her desk. The sticker says ♥REXY♥. The lock is four digits.</Text>
+          <PhotoLook shot={{ id: 'razr', art: 'll/prop-razr', caption: 'RAZR – DONT TOUCH OWEN', camera: 'digicam', quirks: ['no-stamp'] }} width={140} />
+          {razrIn ? (
+            <View style={{ gap: 6 }}>
+              <Text style={{ color: '#9f9', fontFamily: ui }}>Oct 13, 11:38 PM · Jared: 2nite 12. end of maple. dont park under the light.</Text>
+              <Text style={{ color: '#9f9', fontFamily: ui }}>Oct 13, 11:44 PM · Dani: ok. if i dont come out, go. dont come to the door.</Text>
+              <Text style={styles.alert}>Unsent, to Mom: mom im ok. im not running from u. please dont let dad hurt J. hes helping me.</Text>
+              <Text style={styles.alert}>Unsent, to Mom: if anything happens 2 me its wade pruitt. the insurance is in dont.</Text>
+              <Text style={styles.small}>Then Ray texts the 2026 phone: I'm outside. Let's talk about Danielle's computer.</Text>
+            </View>
+          ) : (
+            <>
+              <Field value={code} onChange={setCode} onSubmit={() => {
+                const r = checkRazr(code);
+                if (r.ok) unlockRazr();
+                else { spend('wrongPassword'); setRazrNudge(r.nudge); }
+              }} placeholder="4 digits" />
+              {razrNudge ? <Text style={styles.small}>{razrNudge}</Text> : null}
+            </>
+          )}
+        </ScrollView>
+      ) : null}
       {tab === 'texts' && !def ? (
         <ScrollView>
-          {THREADS.map((t) => {
+          {THREADS.filter((t) => unlocked || (t.id !== 'deb' && t.id !== 'ray')).map((t) => {
             const unread = readThreads.includes(t.id) ? 0 : t.unread;
             return (
               <Pressable key={t.id} style={styles.thread} onPress={() => { setThread(t.id); readThread(t.id); }}>
@@ -293,6 +372,12 @@ export function PhoneApp() {
               <Text style={styles.phoneText}>{m.text}</Text>
             </View>
           ))}
+          {def.id === 'dad' && razrIn ? (
+            <Text style={styles.small}>Owen calls. Dad, nine years sober: I put my fist in the face of the only person who was helping her.</Text>
+          ) : null}
+          {def.id === 'rhonda' && unlocked ? (
+            <Text style={styles.small}>Asked about Dad, she says the worse thing: in 2011 a card with no name, postmarked Duluth, a dinosaur sticker. Mom burned it unopened.</Text>
+          ) : null}
           {def.id === 'marcus' ? (
             <View style={{ gap: 4, marginTop: 8 }}>
               <Text style={styles.small}>Ask Marcus. He nudges. He does not hand over the password.</Text>
@@ -302,6 +387,17 @@ export function PhoneApp() {
                 </Pressable>
               ))}
               {frozen ? <Text style={styles.small}>The clock is stopped. Marcus can wait.</Text> : null}
+            </View>
+          ) : null}
+          {joSent && evidence !== 'none' && !purged ? (
+            <Pressable onPress={purge} style={styles.btn}><Text style={styles.btnText}>The deletion wave hits. Stay until the servers go dark.</Text></Pressable>
+          ) : null}
+          {purged && joSent ? (
+            <View style={{ gap: 6 }}>
+              <Text style={styles.alert}>OurSpace is dark. Her profile cannot be displayed.</Text>
+              {JO_AFTER.map((line) => <Text key={line} style={{ color: '#fff', fontFamily: ui }}>{line}</Text>)}
+              <Text style={styles.alert}>The phone rings.</Text>
+              <Pressable onPress={openEpilogue} style={styles.btn}><Text style={styles.btnText}>Answer. March 3, 2027.</Text></Pressable>
             </View>
           ) : null}
         </ScrollView>

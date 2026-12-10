@@ -46,7 +46,7 @@ There are no chapter breaks and no "Day N" label in the interface.
 
 **Free portion.** It ends when he reads Last Login: 11/2/2011 on her profile, which is after the dinosaur page she made him. The clock pauses there and resumes after the unlock.
 
-**The rest of the run**, still to build, continues in the same save: Coldmail's deeper mail, PicBucket, the zip of BIM logs, LiveDiary, the Razr, the evidence package, the archive, the voice recording, Jo Rex.
+**The rest of the run** continues in the same save after the unlock: Coldmail's deeper mail, PicBucket, the zip of BIM logs, LiveDiary, the Razr, the evidence package, the archive, the voice recording, Jo Rex, the purge, and the March 3 epilogue. Wren Lake PD rewinds. The reporter and the state investigators are the two true endings.
 
 ## Premise
 
@@ -62,13 +62,13 @@ Every name is a parody.
 |---|---|---|---|
 | Social site | MySpace | OurSpace | Locked. Band pages live here |
 | Scene boards | AbsolutePunk | AbsoluteScene | Locked. Later in the run |
-| Photos | Photobucket | PicBucket | Locked. Later |
-| Diary | Xanga, LiveJournal | LiveDiary | Locked. Later. Anonymous comments stand in for Formspring, which did not exist yet |
-| Messenger | AIM | BIM (Buddy Instant Messenger) | Locked. In the opening |
-| Email | Hotmail | Coldmail | Locked. Login is in the opening; the deep inbox comes after |
-| File sharing | LimeWire | LemonWire | Locked. A mislabeled mp3 is already in Wavamp |
-| Video | YouTube | YouClip | Locked. Later |
-| College network | Facebook | TheYearbook | Locked. College-only until Sept 26, 2006 |
+| Photos | Photobucket | PicBucket | Playable after the unlock. Album `dont` is the insurance |
+| Diary | Xanga, LiveJournal | LiveDiary | Playable after the unlock. Anonymous comments stand in for Formspring, which did not exist yet |
+| Messenger | AIM | BIM (Buddy Instant Messenger) | Playable. The late logs are inside stuff.zip |
+| Email | Hotmail | Coldmail | Playable. The security question is in the opening; the deep inbox and the evidence compose come after the unlock |
+| File sharing | LimeWire | LemonWire | Playable. The mislabeled mp3 is in Wavamp. Cody's tape opens from the private album |
+| Video | YouTube | YouClip | Not a separate site. Cody's tape plays as a LemonWire file |
+| College network | Facebook | TheYearbook | Playable after the unlock. College-only until Sept 26, 2006, in the story |
 | Operating system | Windows XP | Panes XP | The design doc's suggestion, used here |
 | Browser | Internet Explorer 6 | Internet Voyager | The design doc's suggestion, used here |
 | Music player | Winamp | Wavamp | The design doc's suggestion, used here |

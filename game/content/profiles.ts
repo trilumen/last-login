@@ -1,3 +1,4 @@
+import { MORE_PROFILES } from './more-profiles';
 import type { Profile } from './types';
 
 const star: Profile['layout'] = {
@@ -97,6 +98,7 @@ export const PROFILES: Profile[] = [
       { id: 'p8', art: 'll/dani-bedroom-bed', caption: 'the bass stays. i am still learning it.', camera: 'digicam', stamp: '07 04 06' },
       { id: 'p9', art: 'll/dani-owen-dino-costumes', caption: 'i sewed the triceratops. he roared the whole night.', camera: 'digicam', stamp: '10 31 05' },
       { id: 'p10', art: 'll/dani-asleep-couch', caption: 'jurassic park, scary parts skipped.', camera: 'disposable-scan', quirks: ['no-stamp', 'underexposed'] },
+      { id: 'p11', art: 'll/dani-desk-crt', caption: 'the computer knows more than i do.', camera: 'webcam', stamp: '10 11 06' },
     ],
     critical: true,
   },
@@ -492,6 +494,7 @@ export const PROFILES: Profile[] = [
     photos: [],
     critical: false,
   },
+  ...MORE_PROFILES,
 ];
 
 export const PROFILE_BY_ID = new Map(PROFILES.map((p) => [p.id, p]));

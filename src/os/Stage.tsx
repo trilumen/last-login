@@ -1,10 +1,11 @@
 import { useEffect, useState } from 'react';
-import { Pressable, StyleSheet, Text, View } from 'react-native';
+import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { effect } from '@joist/audio/sound';
 import { checkOs } from '@game/content/puzzles';
 import { shutdownLine } from '@game/content/costs';
 import { NOTES } from '@game/content/world';
 import { useRun } from '@game/state';
+import { EpiloguePage } from '../apps/Web2006';
 import { PhotoLook } from '../photo/PhotoLook';
 import { Field } from '../input/keys';
 import { Bim, FilesApp, MailView, Mines, PaintDino, PhoneApp, Wavamp } from '../apps/Local';
@@ -116,6 +117,7 @@ function Desktop() {
   const toasts = useRun((s) => s.toasts);
   const dismissToast = useRun((s) => s.dismissToast);
   const paywall = useRun((s) => s.paywall);
+  const epilogue = useRun((s) => s.epilogue);
   useEffect(() => {
     discover('saw-sticky');
   }, [discover]);
@@ -189,6 +191,11 @@ function Desktop() {
         </Pressable>
       ) : null}
       {paywall ? <Paywall /> : null}
+      {epilogue ? (
+        <ScrollView style={[StyleSheet.absoluteFill, { backgroundColor: '#111', zIndex: 5 }]}>
+          <EpiloguePage />
+        </ScrollView>
+      ) : null}
       {startOpen ? (
         <StartMenu
           onClose={() => setStartOpen(false)}

@@ -7,6 +7,7 @@ import { browserHistory, PAST_SEARCHES } from '@game/content/world';
 import { useRun } from '@game/state';
 import { OurSpace } from './OurSpace';
 import { MailView } from './Local';
+import { EpiloguePage, Evidence, LemonWire, LiveDiary, PicBucket, YearBook } from './Web2006';
 import { Field } from '../input/keys';
 import { ui, uiBold, xp } from '../ui/type';
 import { OurSpaceMark } from '../os/OurSpaceMark';
@@ -73,6 +74,9 @@ export function Voyager() {
         <Fav title="History" onPress={() => { discover('saw-history'); visit('http://voyager.home/history'); }} />
         <Fav title="Searchly" onPress={() => visit('http://www.searchly.com/')} />
         <Fav title="Coldmail" onPress={() => visit('http://www.coldmail.com/')} />
+        <Fav title="PicBucket" onPress={() => visit('http://www.picbucket.com/')} />
+        <Fav title="LiveDiary" onPress={() => visit('http://www.livediary.com/')} />
+        <Fav title="Yearbook" onPress={() => visit('http://www.theyearbook.com/')} />
         <Text style={styles.zoomLabel}>{Math.round(zoom * 100)}%</Text>
         <Tiny label="-" onPress={() => setZoom((z) => Math.max(0.85, z - 0.15))} />
         <Tiny label="+" onPress={() => setZoom((z) => Math.min(2.2, z + 0.15))} />
@@ -81,10 +85,16 @@ export function Voyager() {
         <ScrollView style={{ flex: 1, backgroundColor: '#fff' }} contentContainerStyle={{ paddingVertical: 8 }}>
           <View style={{ width: 800 * zoom, alignSelf: 'center' }}>
             {host.includes('ourspace') ? <OurSpace urlPath={path} onNav={(p) => visit(`http://www.ourspace.com${p}`)} /> : null}
-            {host.includes('searchly') ? <Searchly onSearch={(q) => { spend('search'); visit(`http://www.searchly.com/search?q=${encodeURIComponent(q)}`); }} query={url.split('q=')[1] ?? ''} /> : null}
-            {host.includes('coldmail') ? <MailView /> : null}
-            {host.includes('voyager.home') ? <History /> : null}
-            {!host.includes('ourspace') && !host.includes('searchly') && !host.includes('coldmail') && !host.includes('voyager.home') ? (
+            {host.includes('searchly') ? <Searchly onOpen={visit} onSearch={(q) => { spend('search'); visit(`http://www.searchly.com/search?q=${encodeURIComponent(q)}`); }} query={url.split('q=')[1] ?? ''} /> : null}
+            {host.includes('coldmail') && path.includes('compose') ? <Evidence /> : null}
+            {host.includes('coldmail') && !path.includes('compose') ? <MailView onCompose={() => visit('http://www.coldmail.com/compose')} /> : null}
+            {host.includes('picbucket') ? <PicBucket onNav={visit} /> : null}
+            {host.includes('livediary') ? <LiveDiary /> : null}
+            {host.includes('theyearbook') || host.includes('yearbook') ? <YearBook /> : null}
+            {host.includes('lemonwire') ? <LemonWire /> : null}
+            {host.includes('voyager.home') && path.includes('epilogue') ? <EpiloguePage /> : null}
+            {host.includes('voyager.home') && !path.includes('epilogue') ? <History /> : null}
+            {!['ourspace', 'searchly', 'coldmail', 'picbucket', 'livediary', 'yearbook', 'lemonwire', 'voyager.home'].some((h) => host.includes(h)) ? (
               <View style={{ padding: 16 }}>
                 <Text style={styles.missing}>The page cannot be displayed</Text>
                 <Text style={{ fontFamily: ui }}>{url}</Text>
@@ -100,10 +110,22 @@ export function Voyager() {
   );
 }
 
-function Searchly({ onSearch, query }: { onSearch: (q: string) => void; query: string }) {
+const SITES = [
+  { q: 'picbucket', title: 'PicBucket — danirawrrr', url: 'http://www.picbucket.com/' },
+  { q: 'livediary', title: 'LiveDiary — paper_lanterns', url: 'http://www.livediary.com/' },
+  { q: 'theyearbook', title: 'TheYearbook — Owen Mercer', url: 'http://www.theyearbook.com/' },
+  { q: 'yearbook', title: 'TheYearbook — Owen Mercer', url: 'http://www.theyearbook.com/' },
+  { q: 'lemonwire', title: 'LemonWire — warped_tour_2006_live.avi', url: 'http://www.lemonwire.com/share/warped' },
+  { q: 'greyhound', title: 'Searchly cache: greyhound columbus', url: 'http://www.ourspace.com/thelamplighteffect' },
+  { q: 'porchlight', title: 'THE LAMPLIGHT EFFECT', url: 'http://www.ourspace.com/thelamplighteffect' },
+  { q: 'jo rex', title: 'TheYearbook — Jo Rex', url: 'http://www.theyearbook.com/' },
+];
+
+function Searchly({ onSearch, onOpen, query }: { onSearch: (q: string) => void; onOpen: (url: string) => void; query: string }) {
   const [q, setQ] = useState(decodeURIComponent(query));
-  const qtext = decodeURIComponent(query).toLowerCase();
-  const hits = qtext ? PROFILES.filter((p) => `${p.display} ${p.about} ${p.headline}`.toLowerCase().includes(qtext)) : [];
+  const qtext = decodeURIComponent(query).replace(/\+/g, ' ').toLowerCase();
+  const hits = qtext ? PROFILES.filter((p) => `${p.display} ${p.about} ${p.headline} ${p.id}`.toLowerCase().includes(qtext)) : [];
+  const sites = qtext ? SITES.filter((s) => qtext.includes(s.q) || s.q.includes(qtext) || s.title.toLowerCase().includes(qtext)) : [];
   return (
     <View style={{ padding: 16, gap: 8, backgroundColor: '#fff' }}>
       <Text style={{ fontFamily: uiBold, fontSize: 28, color: '#1a73b8' }}>Searchly</Text>
@@ -113,7 +135,12 @@ function Searchly({ onSearch, query }: { onSearch: (q: string) => void; query: s
       {PAST_SEARCHES.map((s) => (
         <Pressable key={s} onPress={() => onSearch(s)}><Text style={styles.link}>{s}</Text></Pressable>
       ))}
-      {query ? hits.map((p) => <Text key={p.id} style={{ fontFamily: ui }}>{p.display}</Text>) : null}
+      {sites.map((s) => (
+        <Pressable key={s.url + s.q} onPress={() => onOpen(s.url)}><Text style={styles.link}>{s.title}</Text></Pressable>
+      ))}
+      {hits.map((p) => (
+        <Pressable key={p.id} onPress={() => onOpen(`http://www.ourspace.com/${p.id}`)}><Text style={styles.link}>{p.display}</Text></Pressable>
+      ))}
     </View>
   );
 }

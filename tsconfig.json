@@ -9,5 +9,5 @@
     }
   },
   "include": ["**/*.ts", "**/*.tsx", "../joist/engine/**/*.ts", "../joist/engine/**/*.tsx"],
-  "exclude": ["node_modules", "dist", "joist-engine"]
+  "exclude": ["node_modules", "dist", "joist-engine", "scripts/playthrough.ts"]
 }

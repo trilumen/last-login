@@ -8,6 +8,7 @@ import { isDeleted } from '@game/content/schedule';
 import { shutdownLine } from '@game/content/costs';
 import { checkSpace } from '@game/content/puzzles';
 import { useRun } from '@game/state';
+import { BrynnThread } from './Web2006';
 import { PhotoLook } from '../photo/PhotoLook';
 import { Field } from '../input/keys';
 import { comic, impact, monoBold, ui, uiBold } from '../ui/type';
@@ -21,7 +22,19 @@ export function OurSpace({ urlPath, onNav }: { urlPath: string; onNav: (path: st
   const elapsed = useRun((s) => s.elapsed);
   const frozen = useRun((s) => s.frozen);
   const spaceIn = useRun((s) => s.spaceIn);
+  const purged = useRun((s) => s.purged);
   const id = urlPath.replace(/^\//, '').split('/')[0];
+  if (purged) {
+    return (
+      <View style={{ backgroundColor: '#fff' }}>
+        <Chrome onNav={onNav} />
+        <View style={{ padding: 16, gap: 8 }}>
+          <Text style={styles.goneTitle}>This page cannot be displayed</Text>
+          <Text style={styles.body}>OurSpace is offline. The servers finished the deletion. Her profile is gone with them.</Text>
+        </View>
+      </View>
+    );
+  }
   if (!id || id === 'login') return <Home onNav={onNav} elapsed={elapsed} frozen={frozen} />;
   if (id === 'browse' || id === 'search') return <Browse elapsed={elapsed} onNav={onNav} />;
   const profile = profileById(id);
@@ -34,6 +47,10 @@ export function OurSpace({ urlPath, onNav }: { urlPath: string; onNav: (path: st
 function ProfilePage({ profile, full, onNav }: { profile: Profile; full: boolean; onNav: (path: string) => void }) {
   const discover = useRun((s) => s.discover);
   const playSong = useRun((s) => s.playSong);
+  const unlocked = useRun((s) => s.unlocked);
+  const albumIn = useRun((s) => s.albumIn);
+  const savePage = useRun((s) => s.savePage);
+  const [source, setSource] = useState(false);
   const [pics, setPics] = useState(false);
   useEffect(() => {
     if (profile.id !== 'danirawrrr' || !full) return;
@@ -58,12 +75,14 @@ function ProfilePage({ profile, full, onNav }: { profile: Profile; full: boolean
       {html ? <Marquee text={`★ welcome to ${name}'s profile ★ thx for the add ★ pc4pc ★ `} /> : null}
       <View style={[styles.sheet, html && styles.sheetHtml]}>
         {html ? <ThemeTile theme={theme} /> : null}
-        <View style={{ padding: 8, gap: 6 }}>
+        <View style={{ padding: 8, gap: 6, zIndex: 1 }}>
           {html ? <Text style={[styles.welcome, { fontFamily: impact, color: themeAccent(theme) }]}>Welcome to my profile</Text> : null}
           <View style={styles.columns}>
             <View style={styles.left}>
+              <View style={html ? { backgroundColor: 'rgba(0,0,0,0.92)', borderWidth: 2, borderColor: themeAccent(theme), padding: 6, gap: 6 } : { gap: 6 }}>
               <Text style={[styles.profileName, { color: html ? themeAccent(theme) : '#003399', fontFamily: html ? impact : uiBold }]}>{profile.display}</Text>
               <Thumb art={profile.photos[0]?.art} size={html ? 180 : 200} />
+              </View>
               <Text style={[styles.meta, { color: ink, fontFamily: ui }]}>
                 {profile.sex ? `${profile.sex}\n` : ''}
                 {profile.age ? `${profile.age} years old\n` : ''}
@@ -84,6 +103,10 @@ function ProfilePage({ profile, full, onNav }: { profile: Profile; full: boolean
                 <Text style={{ color: link }}>Videos</Text>
               </Text>
               {profile.layout.contact === 'bat-heart' ? <BatHeart /> : <ContactBox name={name} head={head} ink={ink} link={link} html={html} />}
+              {profile.id === 'danirawrrr' && unlocked ? (
+                <Pressable onPress={() => setSource((v) => !v)}><Text style={{ color: link, fontFamily: ui, fontSize: 12 }}>View source</Text></Pressable>
+              ) : null}
+              {source ? <Text style={{ color: ink, fontFamily: ui, fontSize: 12 }}>{'<!-- rex. im ok. i see u. u got so tall. look for the dinosaur. -->'}{'\n'}edited 11/2/2011</Text> : null}
               <Table title="OurSpace URL" head={head} html={html}>
                 <Text style={{ color: link, fontFamily: ui, fontSize: 12 }}>www.ourspace.com/{profile.id}</Text>
               </Table>
@@ -170,6 +193,24 @@ function ProfilePage({ profile, full, onNav }: { profile: Profile; full: boolean
                     {profile.photos.map((p) => <PhotoLook key={p.id} shot={p} width={150} />)}
                   </View>
                 </Table>
+              ) : null}
+              {profile.band ? (
+                <Table title="Songs" head={head} html={html}>
+                  <Text style={{ color: ink, fontFamily: ui, fontSize: 12 }}>{profile.band.members}</Text>
+                  {profile.band.show ? <Text style={{ color: ink, fontFamily: ui, fontSize: 12 }}>{profile.band.show}</Text> : null}
+                  {profile.band.songs.map((s) => (
+                    <Text key={s.title} style={{ color: ink, fontFamily: ui, fontSize: 12 }}>
+                      <Text style={{ fontFamily: uiBold }}>{s.title}. </Text>
+                      {s.title.startsWith('Maple') && albumIn
+                        ? 'January 2007. A silver dog, and north. Jared drove her to the Columbus bus. Ingrid took her in. She cut contact in 2010 to keep him safe.'
+                        : s.note}
+                    </Text>
+                  ))}
+                </Table>
+              ) : null}
+              {profile.id === 'brynnsoscene' && unlocked ? <BrynnThread onDone={() => undefined} /> : null}
+              {unlocked ? (
+                <Pressable onPress={() => savePage(profile.id)}><Text style={{ color: link, fontFamily: ui, fontSize: 12 }}>Save this page to the archive</Text></Pressable>
               ) : null}
               {profile.layout.credit ? <Text style={{ color: link, fontFamily: comic, fontSize: 12 }}>{profile.layout.credit}</Text> : null}
             </View>
@@ -402,12 +443,12 @@ function themeAccent(theme: HtmlTheme) {
 
 function ThemeTile({ theme }: { theme: HtmlTheme }) {
   return (
-    <Svg style={StyleSheet.absoluteFill} pointerEvents="none">
+    <Svg style={[StyleSheet.absoluteFill, { zIndex: 0 }]} pointerEvents="none">
       <Defs>
         {theme === 'stars' ? (
-          <Pattern id="tile" width="40" height="40" patternUnits="userSpaceOnUse">
-            <Rect width="40" height="40" fill="#14040f" />
-            <Path d="M20 6 L22 16 L32 16 L24 22 L27 32 L20 26 L13 32 L16 22 L8 16 L18 16 Z" fill="#ff4fa3" />
+          <Pattern id="tile" width="36" height="36" patternUnits="userSpaceOnUse">
+            <Rect width="36" height="36" fill="#14040f" />
+            <Path d="M8 2 L9 6 L13 6 L10 8 L11 12 L8 10 L5 12 L6 8 L3 6 L7 6 Z" fill="#ff4fa3" />
           </Pattern>
         ) : null}
         {theme === 'checker' ? (

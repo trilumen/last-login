@@ -126,6 +126,13 @@ Ms. Kellner says I am not supposed to say "this is personal" in paragraph one. I
     body: 'Saved in a hurry. The spelling is his.',
   },
   {
+    id: 'drawer',
+    name: 'RAZR - DONT TOUCH OWEN.txt',
+    where: 'docs',
+    kind: 'text',
+    body: 'Taped to the charger in the desk drawer.\n\nRAZR – DONT TOUCH OWEN\n\nThe phone is not in the drawer. The sticker she put on it says ♥REXY♥. On a T9 pad that is 7399. The phone itself is in the lunchbox, in his old closet.',
+  },
+  {
     id: 'night',
     name: 'nightnight.txt',
     where: 'recycle',
@@ -379,6 +386,25 @@ export const THREADS: ThreadDef[] = [
     unread: 1,
     messages: [
       { id: 'v1', from: 'them', text: 'drinks thursday? the place with the string lights. you can say no. you can also say you\'re at your mom\'s and I\'ll pretend I understand houses.' },
+    ],
+  },
+  {
+    id: 'deb',
+    title: 'Deb',
+    preview: 'the silver car',
+    unread: 1,
+    messages: [
+      { id: 'deb1', from: 'them', text: 'Owen, it is Deb from next door. I told an officer in 2006 about a silver car at the end of Maple, a little after midnight. He said it was nothing. I still have the night written down.' },
+    ],
+  },
+  {
+    id: 'ray',
+    title: 'Ray Sutter',
+    preview: 'Danielle\'s computer',
+    unread: 1,
+    messages: [
+      { id: 'ray1', from: 'them', text: 'Owen, Ray Sutter. I am sorry about your mother. If you find anything official in Danielle\'s room, the department should have it. I can come by.' },
+      { id: 'ray2', from: 'them', text: 'I\'m outside. Let\'s talk about Danielle\'s computer.' },
     ],
   },
   {
