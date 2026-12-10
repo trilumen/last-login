@@ -1,0 +1,10 @@
+node_modules/
+.expo/
+dist/
+ios/
+android/
+joist-engine/
+.DS_Store
+.env
+*.jks
+npm-debug.log*

@@ -1,0 +1,13 @@
+{
+  "extends": "expo/tsconfig.base",
+  "compilerOptions": {
+    "strict": true,
+    "paths": {
+      "@/*": ["./src/*"],
+      "@game/*": ["./game/*"],
+      "@joist/*": ["../joist/engine/*"]
+    }
+  },
+  "include": ["**/*.ts", "**/*.tsx", "../joist/engine/**/*.ts", "../joist/engine/**/*.tsx"],
+  "exclude": ["node_modules", "dist", "joist-engine"]
+}
