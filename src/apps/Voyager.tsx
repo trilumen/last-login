@@ -1,0 +1,155 @@
+import { useEffect, useState } from 'react';
+import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
+import { Gesture, GestureDetector } from 'react-native-gesture-handler';
+import { runOnJS } from 'react-native-reanimated';
+import { PROFILES } from '@game/content/profiles';
+import { browserHistory, PAST_SEARCHES } from '@game/content/world';
+import { useRun } from '@game/state';
+import { OurSpace } from './OurSpace';
+import { MailView } from './Local';
+import { Field } from '../input/keys';
+import { ui, uiBold, xp } from '../ui/type';
+
+function parse(raw: string): { host: string; path: string } {
+  const s = raw.trim().replace(/^https?:\/\//, '').replace(/^www\./, '');
+  const [before] = s.split('?');
+  const slash = before.indexOf('/');
+  const host = (slash < 0 ? before : before.slice(0, slash)).toLowerCase();
+  const path = slash < 0 ? '/' : before.slice(slash) || '/';
+  return { host, path };
+}
+
+export function Voyager() {
+  const url = useRun((s) => s.voyagerUrl);
+  const go = useRun((s) => s.go);
+  const discover = useRun((s) => s.discover);
+  const spend = useRun((s) => s.spend);
+  const [draft, setDraft] = useState(url);
+  useEffect(() => setDraft(url), [url]);
+  const [zoom, setZoom] = useState(1);
+  const [back, setBack] = useState<string[]>([]);
+  const { host, path } = parse(url);
+
+  const visit = (next: string) => {
+    setBack((b) => [...b, url]);
+    setDraft(next);
+    go(next);
+  };
+
+  const applyZoom = (scale: number) => setZoom((z) => Math.min(2.2, Math.max(0.85, +(z * scale).toFixed(2))));
+  const pinch = Gesture.Pinch().onEnd((e) => {
+    runOnJS(applyZoom)(e.scale);
+  });
+
+  return (
+    <View style={{ flex: 1, backgroundColor: '#d6d3c8' }}>
+      <View style={styles.menu}>
+        {['File', 'Edit', 'View', 'Favorites', 'Tools', 'Help'].map((m) => (
+          <Text key={m} style={styles.menuItem}>{m}</Text>
+        ))}
+      </View>
+      <View style={styles.nav}>
+        <Tiny label="Back" onPress={() => {
+          const prev = back[back.length - 1];
+          if (!prev) return;
+          setBack((b) => b.slice(0, -1));
+          setDraft(prev);
+          go(prev);
+        }} />
+        <Tiny label="Home" onPress={() => visit('http://www.ourspace.com/')} />
+        <Field value={draft} onChange={setDraft} onSubmit={() => visit(draft.includes('://') ? draft : `http://${draft}`)} />
+        <Tiny label="Go" onPress={() => visit(draft.includes('://') ? draft : `http://${draft}`)} />
+      </View>
+      <View style={styles.favs}>
+        <Fav title="OurSpace" onPress={() => visit('http://www.ourspace.com/')} />
+        <Fav title="History" onPress={() => { discover('saw-history'); visit('http://voyager.home/history'); }} />
+        <Fav title="Searchly" onPress={() => visit('http://www.searchly.com/')} />
+        <Fav title="Coldmail" onPress={() => visit('http://www.coldmail.com/')} />
+        <Text style={styles.zoomLabel}>{Math.round(zoom * 100)}%</Text>
+        <Tiny label="-" onPress={() => setZoom((z) => Math.max(0.85, z - 0.15))} />
+        <Tiny label="+" onPress={() => setZoom((z) => Math.min(2.2, z + 0.15))} />
+      </View>
+      <GestureDetector gesture={pinch}>
+        <ScrollView style={{ flex: 1, backgroundColor: '#fff' }} contentContainerStyle={{ paddingVertical: 8 }}>
+          <View style={{ width: 800 * zoom, alignSelf: 'center' }}>
+            {host.includes('ourspace') ? <OurSpace urlPath={path} onNav={(p) => visit(`http://www.ourspace.com${p}`)} /> : null}
+            {host.includes('searchly') ? <Searchly onSearch={(q) => { spend('search'); visit(`http://www.searchly.com/search?q=${encodeURIComponent(q)}`); }} query={url.split('q=')[1] ?? ''} /> : null}
+            {host.includes('coldmail') ? <MailView /> : null}
+            {host.includes('voyager.home') ? <History /> : null}
+            {!host.includes('ourspace') && !host.includes('searchly') && !host.includes('coldmail') && !host.includes('voyager.home') ? (
+              <View style={{ padding: 16 }}>
+                <Text style={styles.missing}>The page cannot be displayed</Text>
+                <Text style={{ fontFamily: ui }}>{url}</Text>
+              </View>
+            ) : null}
+          </View>
+        </ScrollView>
+      </GestureDetector>
+      <View style={styles.status}>
+        <Text style={styles.statusText}>Done · Internet Voyager · pinch or + to zoom the 2006 page</Text>
+      </View>
+    </View>
+  );
+}
+
+function Searchly({ onSearch, query }: { onSearch: (q: string) => void; query: string }) {
+  const [q, setQ] = useState(decodeURIComponent(query));
+  const qtext = decodeURIComponent(query).toLowerCase();
+  const hits = qtext ? PROFILES.filter((p) => `${p.display} ${p.about} ${p.headline}`.toLowerCase().includes(qtext)) : [];
+  return (
+    <View style={{ padding: 16, gap: 8, backgroundColor: '#fff' }}>
+      <Text style={{ fontFamily: uiBold, fontSize: 28, color: '#1a73b8' }}>Searchly</Text>
+      <Field value={q} onChange={setQ} onSubmit={() => onSearch(q)} placeholder="search the 2006 web" />
+      <Pressable onPress={() => onSearch(q)} style={styles.go}><Text style={{ color: '#fff', fontFamily: uiBold }}>Search</Text></Pressable>
+      <Text style={{ fontFamily: uiBold }}>Her past searches, still in the box:</Text>
+      {PAST_SEARCHES.map((s) => (
+        <Pressable key={s} onPress={() => onSearch(s)}><Text style={styles.link}>{s}</Text></Pressable>
+      ))}
+      {query ? hits.map((p) => <Text key={p.id} style={{ fontFamily: ui }}>{p.display}</Text>) : null}
+    </View>
+  );
+}
+
+function History() {
+  return (
+    <View style={{ padding: 12, backgroundColor: '#fff' }}>
+      <Text style={{ fontFamily: uiBold, fontSize: 18 }}>History</Text>
+      {browserHistory().map((row) => (
+        <Text key={row.when + row.url} style={{ fontFamily: ui, fontSize: 12, paddingVertical: 2 }}>
+          {row.when}  {row.title}  {row.url}
+        </Text>
+      ))}
+    </View>
+  );
+}
+
+function Tiny({ label, onPress }: { label: string; onPress: () => void }) {
+  return (
+    <Pressable onPress={onPress} style={styles.tiny}>
+      <Text style={{ fontFamily: ui, fontSize: 12 }}>{label}</Text>
+    </Pressable>
+  );
+}
+
+function Fav({ title, onPress }: { title: string; onPress: () => void }) {
+  return (
+    <Pressable onPress={onPress} style={styles.fav}>
+      <Text style={{ fontFamily: ui, fontSize: 12, color: xp.text }}>{title}</Text>
+    </Pressable>
+  );
+}
+
+const styles = StyleSheet.create({
+  menu: { flexDirection: 'row', gap: 10, paddingHorizontal: 8, paddingVertical: 2, backgroundColor: xp.window },
+  menuItem: { fontFamily: ui, fontSize: 12 },
+  nav: { flexDirection: 'row', gap: 4, alignItems: 'center', padding: 4, backgroundColor: xp.window },
+  favs: { flexDirection: 'row', gap: 6, alignItems: 'center', paddingHorizontal: 6, paddingVertical: 3, backgroundColor: '#efece2', flexWrap: 'wrap' },
+  fav: { backgroundColor: '#fff', borderWidth: 1, borderColor: '#bbb', paddingHorizontal: 6, paddingVertical: 2 },
+  tiny: { backgroundColor: '#e4e1d6', borderWidth: 1, borderColor: '#888', paddingHorizontal: 6, paddingVertical: 4 },
+  zoomLabel: { fontFamily: ui, fontSize: 11, marginLeft: 8 },
+  status: { backgroundColor: xp.window, paddingHorizontal: 8, paddingVertical: 2 },
+  statusText: { fontFamily: ui, fontSize: 11 },
+  go: { backgroundColor: '#1a73b8', alignSelf: 'flex-start', paddingHorizontal: 10, paddingVertical: 6 },
+  link: { color: '#0645ad', fontFamily: ui, textDecorationLine: 'underline' },
+  missing: { fontFamily: uiBold, fontSize: 18 },
+});
