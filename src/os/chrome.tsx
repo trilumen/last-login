@@ -5,10 +5,18 @@ import { hasArt, Picture } from '@joist/media/Picture';
 import { formatTime, useStoryTime } from '@joist/harbor/clock';
 import { comic, ui, uiBold } from '../ui/type';
 
-const WALLPAPER_KEY = 'll/dani-desktop-wallpaper';
+const HILLS_KEY = 'll/wallpaper-hills';
+const HERS_KEY = 'll/dani-desktop-wallpaper';
+
+function herWallpaper(): boolean {
+  if (typeof window === 'undefined') return false;
+  return new URLSearchParams(window.location.search).get('wallpaper') === 'dani';
+}
 
 export function DesktopWallpaper() {
-  if (hasArt(WALLPAPER_KEY)) return <Picture art={WALLPAPER_KEY} fill />;
+  if (herWallpaper() && hasArt(HERS_KEY)) return <Picture art={HERS_KEY} fill />;
+  if (hasArt(HILLS_KEY)) return <Picture art={HILLS_KEY} fill fit="cover" />;
+  if (hasArt(HERS_KEY)) return <Picture art={HERS_KEY} fill fit="cover" />;
   return (
     <Svg width="100%" height="100%" viewBox="0 0 1280 800" preserveAspectRatio="xMidYMid slice">
       <Defs>

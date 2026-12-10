@@ -3,18 +3,27 @@
 # then from the last-login folder run:
 # python3 ../joist/scripts/gemini_grid_helper.py --index scripts/grid_index.json --slice ~/Downloads/gemini-grids-last-login
 #
-# The grids are grouped into batches of 6. Paste one whole batch into Gemini.
-# Gemini should answer with every grid in that batch, in order, in a single reply.
-# Each image is labeled in the chat as **grid-id**, and the pictures themselves stay free of lettering.
-# Art stays plain and clean. The game adds the camera look.
+# Paste one whole batch. Gemini makes every grid in that batch, in order, in one reply.
+# Above each image, the grid id is bold in the chat, for example **grid-mari-1**.
+# Captions and grid ids stay off the image. Shirt, poster, flyer, and sticker lettering stays in the scene.
+# Graphic grids (grid-gfx-*) are textless. The game draws the band name on top.
+# Real 2005-2007 scene and screamo names are intentional, plus The Lamplight Effect, Sadie Hawkins Riot, and Cassette Funeral.
+# Each character keeps a different pile of bands. Nu-metal stays out of these prompts.
+# Wallpaper is a separate 16:9 still, not a grid: art/gemini-in/wallpaper-hills.jpg
+# An original photographic hill and sky. Not a cartoon, and not anyone else's wallpaper.
 
 ################################################################################
-# BATCH 1 of 3  —  paste this whole block into Gemini in one go
+# BATCH 1 of 5  —  paste this whole block into Gemini in one go
 #
 # Make ALL 6 grids in this batch in one reply, in the order listed below.
 # Do not wait to be asked for the next grid.
 # Write each grid's id in bold in the chat right above that image (for example **grid-mari-1**).
-# Never put any text inside the images themselves.
+# Selfies are extreme high-angle MySpace shots, camera held far above, looking up through bangs.
+# Mirror shots include a flip phone or a silver digicam.
+# Scene clothes include coontails, bows, teased crowns, snakebites, studded belts, and checkered or star Converse.
+# Rooms hold a Sidekick, a Razr, an iPod nano, and a skull-shaped bottle of nail polish.
+# Names printed on shirts, including To Write Love on Her Arms, are part of the scene.
+# Do not burn a caption or the grid id into the image.
 #
 # Order:
 #   1. grid-dani-1
@@ -27,7 +36,7 @@
 
 Make ALL of the following grids in this one reply, in this order. Do not stop after the first image and do not wait to be asked for the next one.
 Above each image, write that grid's id in bold, exactly like **grid-mari-1**.
-Never put any text, captions, logos, or lettering inside the images themselves.
+Selfies are extreme high-angle MySpace shots, camera held far above, looking up through bangs. Mirror shots include a flip phone or a silver digicam. Scene clothes include coontails, bows, teased crowns, snakebites, studded belts, and checkered or star Converse. Rooms hold a Sidekick, a Razr, an iPod nano, and a skull-shaped bottle of nail polish. Names printed on shirts, including To Write Love on Her Arms, are part of the scene. Do not burn a caption or the grid id into the image.
 The order is: grid-dani-1, grid-dani-2, grid-dani-3, grid-owen-kid, grid-owen-2026, grid-mari-1.
 
 ================================================================================
@@ -37,11 +46,11 @@ GRID: grid-dani-1  |  Aspect: 1:1  |  Save as: grid-dani-1.png
   - bottom-left  -> [last-login] dani-frosty-barn.jpg (1024x1024)
   - bottom-right -> [last-login] dani-bedroom-bed.jpg (1024x1024)
 --------------------------------------------------------------------------------
-Create a square 1:1 image divided edge-to-edge into a clean 2x2 grid of four touching separate panels with clean plain edges. Frame every panel from a pulled-back medium distance so each complete subject fits comfortably inside its panel with generous breathing room and clear margin along all four panel edges.
-In the top-left panel: Danielle, a 16-year-old girl with straight dark hair, side-swept bangs, heavy black eyeliner, a black hoodie, and sharpie stars drawn on black canvas sneakers. She holds a small silver digicam high for a bedroom selfie, christmas lights behind her, band flyers whose marks are abstract shapes. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
-In the top-right panel: Danielle, a 16-year-old girl with straight dark hair, side-swept bangs, heavy black eyeliner, a black hoodie, and sharpie stars drawn on black canvas sneakers. A mirror selfie in a bedroom, the silver digicam visible in the reflection, a studded belt, a plain mirror frame. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
-In the bottom-left panel: Danielle, a 16-year-old girl with straight dark hair, side-swept bangs, heavy black eyeliner, a black hoodie, and sharpie stars drawn on black canvas sneakers. Behind the counter of a small-town ice cream stand at dusk, a plain visor, a dipped cone in hand. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
-In the bottom-right panel: Danielle, a 16-year-old girl with straight dark hair, side-swept bangs, heavy black eyeliner, a black hoodie, and sharpie stars drawn on black canvas sneakers. Sitting on a twin bed in a cluttered bedroom, a bass guitar resting beside her, posters with abstract marks on the wall. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
+Create a square 1:1 image divided edge-to-edge into a clean 2x2 grid of four touching separate panels with clean plain edges. Frame every panel from a pulled-back medium distance so each complete subject fits comfortably inside its panel with generous breathing room and clear margin along all four panel edges. Danielle's pile is Hawthorne Heights, Senses Fail, From First to Last, The Lamplight Effect, and Sadie Hawkins Riot, plus a To Write Love on Her Arms shirt.
+In the top-left panel: Danielle, a 16-year-old girl with straight dark hair, side-swept bangs, heavy black eyeliner, a black hoodie, and sharpie stars drawn on black canvas sneakers. She holds a small silver digicam high for a bedroom selfie, christmas lights behind her, Hawthorne Heights and Sadie Hawkins Riot flyers on the wall. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene.
+In the top-right panel: Danielle, a 16-year-old girl with straight dark hair, side-swept bangs, heavy black eyeliner, a black hoodie, and sharpie stars drawn on black canvas sneakers. A mirror selfie in a bedroom, the silver digicam visible in the reflection, a studded belt, a mirror frame. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene.
+In the bottom-left panel: Danielle, a 16-year-old girl with straight dark hair, side-swept bangs, heavy black eyeliner, a black hoodie, and sharpie stars drawn on black canvas sneakers. Behind the counter of a small-town ice cream stand at dusk, a visor, a dipped cone in hand. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene.
+In the bottom-right panel: Danielle, a 16-year-old girl with straight dark hair, side-swept bangs, heavy black eyeliner, a black hoodie, and sharpie stars drawn on black canvas sneakers. Sitting on a twin bed in a cluttered bedroom, a bass guitar resting beside her, Senses Fail and The Lamplight Effect posters on the wall. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene.
 
 ================================================================================
 GRID: grid-dani-2  |  Aspect: 1:1  |  Save as: grid-dani-2.png
@@ -50,11 +59,11 @@ GRID: grid-dani-2  |  Aspect: 1:1  |  Save as: grid-dani-2.png
   - bottom-left  -> [last-login] dani-floor-flyer.jpg (1024x1024)
   - bottom-right -> [last-login] dani-desk-crt.jpg (1024x1024)
 --------------------------------------------------------------------------------
-Create a square 1:1 image divided edge-to-edge into a clean 2x2 grid of four touching separate panels with clean plain edges. Frame every panel from a pulled-back medium distance so each complete subject fits comfortably inside its panel with generous breathing room and clear margin along all four panel edges.
-In the top-left panel: Danielle, a 16-year-old girl with straight dark hair, side-swept bangs, heavy black eyeliner, a black hoodie, and sharpie stars drawn on black canvas sneakers. Sitting on bedroom carpet drawing sharpie stars onto black canvas sneakers, the pen in her hand. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
-In the top-right panel: Danielle, a 16-year-old girl with straight dark hair, side-swept bangs, heavy black eyeliner, a black hoodie, and sharpie stars drawn on black canvas sneakers. Standing in the front row of an all-ages show inside a roller rink, overhead lights, the whole figure in frame. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
-In the bottom-left panel: A crooked sheet of paper covered in marker stars lying on bedroom carpet, the marks abstract, a silver digicam beside it, Danielle's starred sneakers at the edge of the frame. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
-In the bottom-right panel: Danielle, a 16-year-old girl with straight dark hair, side-swept bangs, heavy black eyeliner, a black hoodie, and sharpie stars drawn on black canvas sneakers. At a cluttered desk facing a beige CRT, the screen a wash of pink and black color, sharpie caps scattered on the desk. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
+Create a square 1:1 image divided edge-to-edge into a clean 2x2 grid of four touching separate panels with clean plain edges. Frame every panel from a pulled-back medium distance so each complete subject fits comfortably inside its panel with generous breathing room and clear margin along all four panel edges. Danielle's pile is Silverstein, Taking Back Sunday, Brand New, and the flyers she drew for Sadie Hawkins Riot.
+In the top-left panel: Danielle, a 16-year-old girl with straight dark hair, side-swept bangs, heavy black eyeliner, a black hoodie, and sharpie stars drawn on black canvas sneakers. Sitting on bedroom carpet drawing sharpie stars onto black canvas sneakers, the pen in her hand. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene.
+In the top-right panel: Danielle, a 16-year-old girl with straight dark hair, side-swept bangs, heavy black eyeliner, a black hoodie, and sharpie stars drawn on black canvas sneakers. Standing in the front row of an all-ages show inside a roller rink, overhead lights, the whole figure in frame. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene.
+In the bottom-left panel: A crooked sheet of paper covered in marker stars lying on bedroom carpet, sharpie stars, a silver digicam beside it, Danielle's starred sneakers at the edge of the frame. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene.
+In the bottom-right panel: Danielle, a 16-year-old girl with straight dark hair, side-swept bangs, heavy black eyeliner, a black hoodie, and sharpie stars drawn on black canvas sneakers. At a cluttered desk facing a beige CRT, the screen a wash of pink and black color, sharpie caps scattered on the desk. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene.
 
 ================================================================================
 GRID: grid-dani-3  |  Aspect: 1:1  |  Save as: grid-dani-3.png
@@ -63,11 +72,11 @@ GRID: grid-dani-3  |  Aspect: 1:1  |  Save as: grid-dani-3.png
   - bottom-left  -> [last-login] dani-owen-dino-costumes.jpg (1024x1024)
   - bottom-right -> [last-login] dani-asleep-couch.jpg (1024x1024)
 --------------------------------------------------------------------------------
-Create a square 1:1 image divided edge-to-edge into a clean 2x2 grid of four touching separate panels with clean plain edges. Frame every panel from a pulled-back medium distance so each complete subject fits comfortably inside its panel with generous breathing room and clear margin along all four panel edges.
-In the top-left panel: A mall photo-booth strip of four frames lying on a corkboard. In the frames Danielle, a 16-year-old girl with straight dark hair, side-swept bangs, heavy black eyeliner, a black hoodie, and sharpie stars drawn on black canvas sneakers. and Owen, a 9-year-old boy with a round face, short brown hair, and a green dinosaur hoodie. lean together. The strip is the subject, cork around it. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
-In the top-right panel: Danielle, a 16-year-old girl with straight dark hair, side-swept bangs, heavy black eyeliner, a black hoodie, and sharpie stars drawn on black canvas sneakers. and Owen, a 9-year-old boy with a round face, short brown hair, and a green dinosaur hoodie. at a kitchen table with a dinosaur-shaped cake and nine candles, direct flash, both squinting and laughing. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
-In the bottom-left panel: Danielle, a 16-year-old girl with straight dark hair, side-swept bangs, heavy black eyeliner, a black hoodie, and sharpie stars drawn on black canvas sneakers. in a homemade triceratops costume sewn from blankets beside Owen, a 9-year-old boy with a round face, short brown hair, and a green dinosaur hoodie. in a t-rex hoodie, living-room carpet, halloween. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
-In the bottom-right panel: Danielle, a 16-year-old girl with straight dark hair, side-swept bangs, heavy black eyeliner, a black hoodie, and sharpie stars drawn on black canvas sneakers. asleep on a couch with a paperback whose cover is a blank cream field, Owen, a 9-year-old boy with a round face, short brown hair, and a green dinosaur hoodie. curled at the other end. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
+Create a square 1:1 image divided edge-to-edge into a clean 2x2 grid of four touching separate panels with clean plain edges. Frame every panel from a pulled-back medium distance so each complete subject fits comfortably inside its panel with generous breathing room and clear margin along all four panel edges. Dani's room behind the family photos shows Hawthorne Heights and Senses Fail posters. Owen stays in the dinosaur hoodie.
+In the top-left panel: A mall photo-booth strip of four frames lying on a corkboard. In the frames Danielle, a 16-year-old girl with straight dark hair, side-swept bangs, heavy black eyeliner, a black hoodie, and sharpie stars drawn on black canvas sneakers. and Owen, a 9-year-old boy with a round face, short brown hair, and a green dinosaur hoodie. lean together. The strip is the subject, cork around it. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene.
+In the top-right panel: Danielle, a 16-year-old girl with straight dark hair, side-swept bangs, heavy black eyeliner, a black hoodie, and sharpie stars drawn on black canvas sneakers. and Owen, a 9-year-old boy with a round face, short brown hair, and a green dinosaur hoodie. at a kitchen table with a dinosaur-shaped cake and nine candles, direct flash, both squinting and laughing. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene.
+In the bottom-left panel: Danielle, a 16-year-old girl with straight dark hair, side-swept bangs, heavy black eyeliner, a black hoodie, and sharpie stars drawn on black canvas sneakers. in a homemade triceratops costume sewn from blankets beside Owen, a 9-year-old boy with a round face, short brown hair, and a green dinosaur hoodie. in a t-rex hoodie, living-room carpet, halloween. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene.
+In the bottom-right panel: Danielle, a 16-year-old girl with straight dark hair, side-swept bangs, heavy black eyeliner, a black hoodie, and sharpie stars drawn on black canvas sneakers. asleep on a couch with a paperback a paperback, Owen, a 9-year-old boy with a round face, short brown hair, and a green dinosaur hoodie. curled at the other end. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene.
 
 ================================================================================
 GRID: grid-owen-kid  |  Aspect: 1:1  |  Save as: grid-owen-kid.png
@@ -76,11 +85,11 @@ GRID: grid-owen-kid  |  Aspect: 1:1  |  Save as: grid-owen-kid.png
   - bottom-left  -> [last-login] owen-drawing-teeth.jpg (1024x1024)
   - bottom-right -> [last-login] owen-costume-tail.jpg (1024x1024)
 --------------------------------------------------------------------------------
-Create a square 1:1 image divided edge-to-edge into a clean 2x2 grid of four touching separate panels with clean plain edges. Frame every panel from a pulled-back medium distance so each complete subject fits comfortably inside its panel with generous breathing room and clear margin along all four panel edges.
-In the top-left panel: Owen, a 9-year-old boy with a round face, short brown hair, and a green dinosaur hoodie. facing the camera in a plain school-portrait setup, the green dinosaur hoodie filling the frame. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
-In the top-right panel: Owen, a 9-year-old boy with a round face, short brown hair, and a green dinosaur hoodie. walking a leafy creek path after school, backpack, late afternoon light. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
-In the bottom-left panel: Owen, a 9-year-old boy with a round face, short brown hair, and a green dinosaur hoodie. at a kitchen table drawing dinosaur teeth on notebook paper, crayon in hand, the paper a field of shapes. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
-In the bottom-right panel: Owen, a 9-year-old boy with a round face, short brown hair, and a green dinosaur hoodie. showing the tail of a homemade t-rex hoodie, standing in a living room. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
+Create a square 1:1 image divided edge-to-edge into a clean 2x2 grid of four touching separate panels with clean plain edges. Frame every panel from a pulled-back medium distance so each complete subject fits comfortably inside its panel with generous breathing room and clear margin along all four panel edges. Owen stays in the green dinosaur hoodie. Dani's Hawthorne Heights poster and a Sadie Hawkins Riot sticker show up in the house behind him.
+In the top-left panel: Owen, a 9-year-old boy with a round face, short brown hair, and a green dinosaur hoodie. facing the camera in a school-portrait setup, the green dinosaur hoodie filling the frame. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene.
+In the top-right panel: Owen, a 9-year-old boy with a round face, short brown hair, and a green dinosaur hoodie. walking a leafy creek path after school, backpack, late afternoon light. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene.
+In the bottom-left panel: Owen, a 9-year-old boy with a round face, short brown hair, and a green dinosaur hoodie. at a kitchen table drawing dinosaur teeth on notebook paper, crayon in hand, the paper a field of shapes. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene.
+In the bottom-right panel: Owen, a 9-year-old boy with a round face, short brown hair, and a green dinosaur hoodie. showing the tail of a homemade t-rex hoodie, standing in a living room. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene.
 
 ================================================================================
 GRID: grid-owen-2026  |  Aspect: 1:1  |  Save as: grid-owen-2026.png
@@ -89,11 +98,11 @@ GRID: grid-owen-2026  |  Aspect: 1:1  |  Save as: grid-owen-2026.png
   - bottom-left  -> [last-login] lunchbox-closet.jpg (1024x1024)
   - bottom-right -> [last-login] owen-teacher.jpg (1024x1024)
 --------------------------------------------------------------------------------
-Create a square 1:1 image divided edge-to-edge into a clean 2x2 grid of four touching separate panels with clean plain edges. Frame every panel from a pulled-back medium distance so each complete subject fits comfortably inside its panel with generous breathing room and clear margin along all four panel edges.
-In the top-left panel: A classroom shelf in a science room, plastic dinosaurs, and a picture book whose cover is a field of sharpie stars. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
-In the top-right panel: A small Ohio house at night, one porch light glowing, a quiet street, a plain front door. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
-In the bottom-left panel: An open childhood closet, a metal dinosaur lunchbox on the floor among sneakers, a dark flip phone beside it. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
-In the bottom-right panel: Owen at 29, a quiet man with short brown hair in a plain button shirt, a middle-school science teacher. standing at a lab table covered in paper dinosaurs, fluorescent classroom light. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
+Create a square 1:1 image divided edge-to-edge into a clean 2x2 grid of four touching separate panels with clean plain edges. Frame every panel from a pulled-back medium distance so each complete subject fits comfortably inside its panel with generous breathing room and clear margin along all four panel edges. The 2026 teacher wears a button shirt. The childhood closet still holds a Hawthorne Heights tee and a stack of burned CD-Rs.
+In the top-left panel: A classroom shelf in a science room, plastic dinosaurs, and a picture book whose cover is a field of sharpie stars. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene.
+In the top-right panel: A small Ohio house at night, one porch light glowing, a quiet street, a front door. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene.
+In the bottom-left panel: An open childhood closet, a metal dinosaur lunchbox on the floor among sneakers, a dark flip phone beside it. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene.
+In the bottom-right panel: Owen at 29, a quiet man with short brown hair in a button shirt, a middle-school science teacher. standing at a lab table covered in paper dinosaurs, fluorescent classroom light. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene.
 
 ================================================================================
 GRID: grid-mari-1  |  Aspect: 1:1  |  Save as: grid-mari-1.png
@@ -102,19 +111,24 @@ GRID: grid-mari-1  |  Aspect: 1:1  |  Save as: grid-mari-1.png
   - bottom-left  -> [last-login] mari-peace.jpg (1024x1024)
   - bottom-right -> [last-login] mari-mall.jpg (1024x1024)
 --------------------------------------------------------------------------------
-Create a square 1:1 image divided edge-to-edge into a clean 2x2 grid of four touching separate panels with clean plain edges. Frame every panel from a pulled-back medium distance so each complete subject fits comfortably inside its panel with generous breathing room and clear margin along all four panel edges.
-In the top-left panel: Mari, a 15-year-old girl with long dark hair, warm brown skin, and a bright top. and Danielle, a 16-year-old girl with straight dark hair, side-swept bangs, heavy black eyeliner, a black hoodie, and sharpie stars drawn on black canvas sneakers. on a bedroom floor at a sleepover, both making peace signs, christmas lights, flash. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
-In the top-right panel: Mari, a 15-year-old girl with long dark hair, warm brown skin, and a bright top. in a backstage hallway, smile tight, a taller man's arm entering the frame, harsh flash. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
-In the bottom-left panel: Mari, a 15-year-old girl with long dark hair, warm brown skin, and a bright top. alone making a peace sign in a bedroom, flash, blankets on the floor. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
-In the bottom-right panel: Mari, a 15-year-old girl with long dark hair, warm brown skin, and a bright top. in a mall corridor holding a blank ticket stub, bright overhead lights. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
+Create a square 1:1 image divided edge-to-edge into a clean 2x2 grid of four touching separate panels with clean plain edges. Frame every panel from a pulled-back medium distance so each complete subject fits comfortably inside its panel with generous breathing room and clear margin along all four panel edges. Mari's pile is Cute Is What We Aim For, The Academy Is..., Panic! at the Disco, Fall Out Boy from the From Under the Cork Tree era, Gym Class Heroes, and Hit the Lights.
+In the top-left panel: Mari, a 15-year-old girl with long dark hair, warm brown skin, and a bright top. and Danielle, a 16-year-old girl with straight dark hair, side-swept bangs, heavy black eyeliner, a black hoodie, and sharpie stars drawn on black canvas sneakers. on a bedroom floor at a sleepover, both making peace signs, christmas lights, flash. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene.
+In the top-right panel: Mari, a 15-year-old girl with long dark hair, warm brown skin, and a bright top. in a backstage hallway, smile tight, a taller man's arm entering the frame, harsh flash. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene.
+In the bottom-left panel: Mari, a 15-year-old girl with long dark hair, warm brown skin, and a bright top. alone making a peace sign in a bedroom, flash, blankets on the floor. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene.
+In the bottom-right panel: Mari, a 15-year-old girl with long dark hair, warm brown skin, and a bright top. in a mall corridor holding a Panic! at the Disco ticket stub, bright overhead lights. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene.
 
 ################################################################################
-# BATCH 2 of 3  —  paste this whole block into Gemini in one go
+# BATCH 2 of 5  —  paste this whole block into Gemini in one go
 #
 # Make ALL 6 grids in this batch in one reply, in the order listed below.
 # Do not wait to be asked for the next grid.
 # Write each grid's id in bold in the chat right above that image (for example **grid-mari-1**).
-# Never put any text inside the images themselves.
+# Selfies are extreme high-angle MySpace shots, camera held far above, looking up through bangs.
+# Mirror shots include a flip phone or a silver digicam.
+# Scene clothes include coontails, bows, teased crowns, snakebites, studded belts, and checkered or star Converse.
+# Rooms hold a Sidekick, a Razr, an iPod nano, and a skull-shaped bottle of nail polish.
+# Names printed on shirts, including To Write Love on Her Arms, are part of the scene.
+# Do not burn a caption or the grid id into the image.
 #
 # Order:
 #   1. grid-jared-1
@@ -127,7 +141,7 @@ In the bottom-right panel: Mari, a 15-year-old girl with long dark hair, warm br
 
 Make ALL of the following grids in this one reply, in this order. Do not stop after the first image and do not wait to be asked for the next one.
 Above each image, write that grid's id in bold, exactly like **grid-mari-1**.
-Never put any text, captions, logos, or lettering inside the images themselves.
+Selfies are extreme high-angle MySpace shots, camera held far above, looking up through bangs. Mirror shots include a flip phone or a silver digicam. Scene clothes include coontails, bows, teased crowns, snakebites, studded belts, and checkered or star Converse. Rooms hold a Sidekick, a Razr, an iPod nano, and a skull-shaped bottle of nail polish. Names printed on shirts, including To Write Love on Her Arms, are part of the scene. Do not burn a caption or the grid id into the image.
 The order is: grid-jared-1, grid-cody-1, grid-brynn-1, grid-wade-1, grid-kelsey-1, grid-lamplight-1.
 
 ================================================================================
@@ -137,11 +151,11 @@ GRID: grid-jared-1  |  Aspect: 1:1  |  Save as: grid-jared-1.png
   - bottom-left  -> [last-login] jared-curb.jpg (1024x1024)
   - bottom-right -> [last-login] jared-van.jpg (1024x1024)
 --------------------------------------------------------------------------------
-Create a square 1:1 image divided edge-to-edge into a clean 2x2 grid of four touching separate panels with clean plain edges. Frame every panel from a pulled-back medium distance so each complete subject fits comfortably inside its panel with generous breathing room and clear margin along all four panel edges.
-In the top-left panel: Jared, a 19-year-old with sandy hair in a plain dark t-shirt, a college drummer. behind a drum kit on a roller-rink stage, sticks raised, an all-ages crowd soft behind him. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
-In the top-right panel: A silver early-2000s sedan in a driveway at night, a star drawn in window marker on the rear glass. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
-In the bottom-left panel: Jared, a 19-year-old with sandy hair in a plain dark t-shirt, a college drummer. sitting on a curb with a paper cup, a venue door behind him, night. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
-In the bottom-right panel: Jared, a 19-year-old with sandy hair in a plain dark t-shirt, a college drummer. loading a drum into the back of a plain van outside a roller rink. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
+Create a square 1:1 image divided edge-to-edge into a clean 2x2 grid of four touching separate panels with clean plain edges. Frame every panel from a pulled-back medium distance so each complete subject fits comfortably inside its panel with generous breathing room and clear margin along all four panel edges. Jared's pile is Underoath, Saosin, Emery, and his own band The Lamplight Effect.
+In the top-left panel: Jared, a 19-year-old with sandy hair in an Underoath t-shirt, a college drummer. behind a drum kit on a roller-rink stage, sticks raised, an all-ages crowd soft behind him. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene.
+In the top-right panel: A silver early-2000s sedan in a driveway at night, a star drawn in window marker on the rear glass. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene.
+In the bottom-left panel: Jared, a 19-year-old with sandy hair in an Underoath t-shirt, a college drummer. sitting on a curb with a paper cup, a venue door behind him, night. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene.
+In the bottom-right panel: Jared, a 19-year-old with sandy hair in an Underoath t-shirt, a college drummer. loading a drum into the back of a van covered in The Lamplight Effect and Underoath stickers outside a roller rink. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene.
 
 ================================================================================
 GRID: grid-cody-1  |  Aspect: 1:1  |  Save as: grid-cody-1.png
@@ -150,11 +164,11 @@ GRID: grid-cody-1  |  Aspect: 1:1  |  Save as: grid-cody-1.png
   - bottom-left  -> [last-login] cody-hall.jpg (1024x1024)
   - bottom-right -> [last-login] cody-tape.jpg (1024x1024)
 --------------------------------------------------------------------------------
-Create a square 1:1 image divided edge-to-edge into a clean 2x2 grid of four touching separate panels with clean plain edges. Frame every panel from a pulled-back medium distance so each complete subject fits comfortably inside its panel with generous breathing room and clear margin along all four panel edges.
-In the top-left panel: Cody, a 17-year-old with black hair, a camcorder, and a plain yellow and black jacket. holding a camcorder pointed at the viewer, a slight grin, a basement behind him. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
-In the top-right panel: Cody, a 17-year-old with black hair, a camcorder, and a plain yellow and black jacket. filming a band from the floor of a roller rink, seen from the side, the camcorder flip screen a blank glow. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
-In the bottom-left panel: Cody, a 17-year-old with black hair, a camcorder, and a plain yellow and black jacket. in a school hallway with a camera bag, fluorescent lights, a row of plain lockers. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
-In the bottom-right panel: Cody, a 17-year-old with black hair, a camcorder, and a plain yellow and black jacket. labeling a miniDV tape with a sharpie, the letters abstract marks, a desk lamp. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
+Create a square 1:1 image divided edge-to-edge into a clean 2x2 grid of four touching separate panels with clean plain edges. Frame every panel from a pulled-back medium distance so each complete subject fits comfortably inside its panel with generous breathing room and clear margin along all four panel edges. Cody's yellow and black jacket carries Chiodos, Scary Kids Scaring Kids, A Skylit Drive, and Dance Gavin Dance stickers.
+In the top-left panel: Cody, a 17-year-old with black hair, a camcorder, and a yellow and black jacket patched with Chiodos and Scary Kids Scaring Kids stickers. holding a camcorder pointed at the viewer, a slight grin, a basement behind him. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene.
+In the top-right panel: Cody, a 17-year-old with black hair, a camcorder, and a yellow and black jacket patched with Chiodos and Scary Kids Scaring Kids stickers. filming a band from the floor of a roller rink, seen from the side, the camcorder flip screen a glow. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene.
+In the bottom-left panel: Cody, a 17-year-old with black hair, a camcorder, and a yellow and black jacket patched with Chiodos and Scary Kids Scaring Kids stickers. in a school hallway with a camera bag, fluorescent lights, a row of plain lockers. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene.
+In the bottom-right panel: Cody, a 17-year-old with black hair, a camcorder, and a yellow and black jacket patched with Chiodos and Scary Kids Scaring Kids stickers. labeling a miniDV tape with a sharpie, a show date, a desk lamp. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene.
 
 ================================================================================
 GRID: grid-brynn-1  |  Aspect: 1:1  |  Save as: grid-brynn-1.png
@@ -163,11 +177,11 @@ GRID: grid-brynn-1  |  Aspect: 1:1  |  Save as: grid-brynn-1.png
   - bottom-left  -> [last-login] brynn-liner.jpg (1024x1024)
   - bottom-right -> [last-login] brynn-belt.jpg (1024x1024)
 --------------------------------------------------------------------------------
-Create a square 1:1 image divided edge-to-edge into a clean 2x2 grid of four touching separate panels with clean plain edges. Frame every panel from a pulled-back medium distance so each complete subject fits comfortably inside its panel with generous breathing room and clear margin along all four panel edges.
-In the top-left panel: Brynn, a 16-year-old with teased black hair, heavy liner, and a red and black outfit. in a high-angle glamour shot, teased hair, heavy liner, a bedroom mirror behind her. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
-In the top-right panel: A group of scene kids in a parking lot, Brynn, a 16-year-old with teased black hair, heavy liner, and a red and black outfit. centered, another girl cropped at the edge of the frame so only a sleeve remains. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
-In the bottom-left panel: Brynn, a 16-year-old with teased black hair, heavy liner, and a red and black outfit. applying eyeliner in a bathroom mirror, the compact in frame, harsh bulb light. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
-In the bottom-right panel: Brynn, a 16-year-old with teased black hair, heavy liner, and a red and black outfit. standing with a studded belt and a plain black shirt, mall atrium behind her. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
+Create a square 1:1 image divided edge-to-edge into a clean 2x2 grid of four touching separate panels with clean plain edges. Frame every panel from a pulled-back medium distance so each complete subject fits comfortably inside its panel with generous breathing room and clear margin along all four panel edges. Brynn's pile is Escape the Fate, Drop Dead, Gorgeous, Alesana, The Devil Wears Prada, and early Bring Me the Horizon.
+In the top-left panel: Brynn, a 16-year-old with teased black hair, heavy liner, and a red and black outfit. in a high-angle glamour shot, teased hair, heavy liner, a bedroom mirror behind her. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene.
+In the top-right panel: A group of scene kids in a parking lot, Brynn, a 16-year-old with teased black hair, heavy liner, and a red and black outfit. centered, another girl cropped at the edge of the frame so only a sleeve remains. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene.
+In the bottom-left panel: Brynn, a 16-year-old with teased black hair, heavy liner, and a red and black outfit. applying eyeliner in a bathroom mirror, the compact in frame, harsh bulb light. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene.
+In the bottom-right panel: Brynn, a 16-year-old with teased black hair, heavy liner, and a red and black outfit. standing with a studded belt and an Escape the Fate shirt, mall atrium behind her. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene.
 
 ================================================================================
 GRID: grid-wade-1  |  Aspect: 1:1  |  Save as: grid-wade-1.png
@@ -176,11 +190,11 @@ GRID: grid-wade-1  |  Aspect: 1:1  |  Save as: grid-wade-1.png
   - bottom-left  -> [last-login] wade-lanyard.jpg (1024x1024)
   - bottom-right -> [last-login] wade-rink.jpg (1024x1024)
 --------------------------------------------------------------------------------
-Create a square 1:1 image divided edge-to-edge into a clean 2x2 grid of four touching separate panels with clean plain edges. Frame every panel from a pulled-back medium distance so each complete subject fits comfortably inside its panel with generous breathing room and clear margin along all four panel edges.
-In the top-left panel: Wade, a 27-year-old man with short brown hair and a goatee, in a plain black t-shirt and a blank lanyard, older than the kids around him. grinning in the doorway of a roller rink, a cash box under one arm, a blank lanyard. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
-In the top-right panel: Wade, a 27-year-old man with short brown hair and a goatee, in a plain black t-shirt and a blank lanyard, older than the kids around him. behind a merch table stacked with plain black shirts, roller rink lights behind him. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
-In the bottom-left panel: Wade, a 27-year-old man with short brown hair and a goatee, in a plain black t-shirt and a blank lanyard, older than the kids around him. close, the blank lanyard and a grin, a doorway behind him. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
-In the bottom-right panel: Wade, a 27-year-old man with short brown hair and a goatee, in a plain black t-shirt and a blank lanyard, older than the kids around him. standing at the edge of a roller rink during soundcheck, arms folded, older than the kids. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
+Create a square 1:1 image divided edge-to-edge into a clean 2x2 grid of four touching separate panels with clean plain edges. Frame every panel from a pulled-back medium distance so each complete subject fits comfortably inside its panel with generous breathing room and clear margin along all four panel edges. Wade's table is Cassette Funeral, Sadie Hawkins Riot, and Drop Dead, Gorgeous. His lanyard reads Wren Lake Shows.
+In the top-left panel: Wade, a 27-year-old man with short brown hair and a goatee, in a Cassette Funeral t-shirt and a Wren Lake Shows lanyard, older than the kids around him. grinning in the doorway of a roller rink, a cash box under one arm, a Wren Lake Shows lanyard. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene.
+In the top-right panel: Wade, a 27-year-old man with short brown hair and a goatee, in a Cassette Funeral t-shirt and a Wren Lake Shows lanyard, older than the kids around him. behind a merch table stacked with Cassette Funeral and Sadie Hawkins Riot shirts, roller rink lights behind him. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene.
+In the bottom-left panel: Wade, a 27-year-old man with short brown hair and a goatee, in a Cassette Funeral t-shirt and a Wren Lake Shows lanyard, older than the kids around him. close, the blank lanyard and a grin, a doorway behind him. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene.
+In the bottom-right panel: Wade, a 27-year-old man with short brown hair and a goatee, in a Cassette Funeral t-shirt and a Wren Lake Shows lanyard, older than the kids around him. standing at the edge of a roller rink during soundcheck, arms folded, older than the kids. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene.
 
 ================================================================================
 GRID: grid-kelsey-1  |  Aspect: 1:1  |  Save as: grid-kelsey-1.png
@@ -189,11 +203,11 @@ GRID: grid-kelsey-1  |  Aspect: 1:1  |  Save as: grid-kelsey-1.png
   - bottom-left  -> [last-login] kelsey-closing.jpg (1024x1024)
   - bottom-right -> [last-login] kelsey-apron.jpg (1024x1024)
 --------------------------------------------------------------------------------
-Create a square 1:1 image divided edge-to-edge into a clean 2x2 grid of four touching separate panels with clean plain edges. Frame every panel from a pulled-back medium distance so each complete subject fits comfortably inside its panel with generous breathing room and clear margin along all four panel edges.
-In the top-left panel: Kelsey, an 18-year-old with a ponytail and a plain ice-cream-stand visor. behind an ice cream stand counter, plain visor, summer evening. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
-In the top-right panel: Kelsey, an 18-year-old with a ponytail and a plain ice-cream-stand visor. holding two dipped cones toward the camera, the stand window behind her. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
-In the bottom-left panel: Kelsey, an 18-year-old with a ponytail and a plain ice-cream-stand visor. wiping the counter of a small ice cream stand at dusk. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
-In the bottom-right panel: Kelsey, an 18-year-old with a ponytail and a plain ice-cream-stand visor. tying a plain apron, fluorescent light inside the stand. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
+Create a square 1:1 image divided edge-to-edge into a clean 2x2 grid of four touching separate panels with clean plain edges. Frame every panel from a pulled-back medium distance so each complete subject fits comfortably inside its panel with generous breathing room and clear margin along all four panel edges. Kelsey wears Matchbook Romance, Lovehatehero, and Bless the Fall under the visor and apron.
+In the top-left panel: Kelsey, an 18-year-old with a ponytail and an ice-cream visor over a Matchbook Romance tee. behind an ice cream stand counter, visor, summer evening. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene.
+In the top-right panel: Kelsey, an 18-year-old with a ponytail and an ice-cream visor over a Matchbook Romance tee. holding two dipped cones toward the camera, the stand window behind her. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene.
+In the bottom-left panel: Kelsey, an 18-year-old with a ponytail and an ice-cream visor over a Matchbook Romance tee. wiping the counter of a small ice cream stand at dusk. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene.
+In the bottom-right panel: Kelsey, an 18-year-old with a ponytail and an ice-cream visor over a Matchbook Romance tee. tying an apron over a Lovehatehero tee, fluorescent light inside the stand. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene.
 
 ================================================================================
 GRID: grid-lamplight-1  |  Aspect: 1:1  |  Save as: grid-lamplight-1.png
@@ -202,19 +216,24 @@ GRID: grid-lamplight-1  |  Aspect: 1:1  |  Save as: grid-lamplight-1.png
   - bottom-left  -> [last-login] lamplight-guitar.jpg (1024x1024)
   - bottom-right -> [last-login] lamplight-bass.jpg (1024x1024)
 --------------------------------------------------------------------------------
-Create a square 1:1 image divided edge-to-edge into a clean 2x2 grid of four touching separate panels with clean plain edges. Frame every panel from a pulled-back medium distance so each complete subject fits comfortably inside its panel with generous breathing room and clear margin along all four panel edges.
-In the top-left panel: Three young men in a wood-paneled basement with guitars and a drum kit, one singing, christmas lights, blank walls. The same three faces in every panel of this grid. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
-In the top-right panel: The drummer of that same basement band, sticks up, wood paneling, christmas lights. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
-In the bottom-left panel: The guitarist of that same basement band singing into a microphone, wood paneling. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
-In the bottom-right panel: The bassist of that same basement band, wood paneling, a plain amp. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
+Create a square 1:1 image divided edge-to-edge into a clean 2x2 grid of four touching separate panels with clean plain edges. Frame every panel from a pulled-back medium distance so each complete subject fits comfortably inside its panel with generous breathing room and clear margin along all four panel edges. The Lamplight Effect in their basement. They wear Underoath, Saosin, and Emery. The bass drum is a solid color.
+In the top-left panel: Three young men in a wood-paneled basement with guitars and a drum kit, one singing, christmas lights, walls with Underoath and Saosin posters. The same three faces in every panel of this grid. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene.
+In the top-right panel: The drummer of that same basement band, sticks up, wood paneling, christmas lights. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene.
+In the bottom-left panel: The guitarist of that same basement band singing into a microphone, wood paneling. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene.
+In the bottom-right panel: The bassist of that same basement band, wood paneling, an amp stickered with Saosin. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene.
 
 ################################################################################
-# BATCH 3 of 3  —  paste this whole block into Gemini in one go
+# BATCH 3 of 5  —  paste this whole block into Gemini in one go
 #
-# Make ALL 5 grids in this batch in one reply, in the order listed below.
+# Make ALL 6 grids in this batch in one reply, in the order listed below.
 # Do not wait to be asked for the next grid.
 # Write each grid's id in bold in the chat right above that image (for example **grid-mari-1**).
-# Never put any text inside the images themselves.
+# Selfies are extreme high-angle MySpace shots, camera held far above, looking up through bangs.
+# Mirror shots include a flip phone or a silver digicam.
+# Scene clothes include coontails, bows, teased crowns, snakebites, studded belts, and checkered or star Converse.
+# Rooms hold a Sidekick, a Razr, an iPod nano, and a skull-shaped bottle of nail polish.
+# Names printed on shirts, including To Write Love on Her Arms, are part of the scene.
+# Do not burn a caption or the grid id into the image.
 #
 # Order:
 #   1. grid-cassette-1
@@ -222,12 +241,13 @@ In the bottom-right panel: The bassist of that same basement band, wood paneling
 #   3. grid-family-1
 #   4. grid-jo-1
 #   5. grid-room-1
+#   6. grid-tom-1
 ################################################################################
 
 Make ALL of the following grids in this one reply, in this order. Do not stop after the first image and do not wait to be asked for the next one.
 Above each image, write that grid's id in bold, exactly like **grid-mari-1**.
-Never put any text, captions, logos, or lettering inside the images themselves.
-The order is: grid-cassette-1, grid-sadie-1, grid-family-1, grid-jo-1, grid-room-1.
+Selfies are extreme high-angle MySpace shots, camera held far above, looking up through bangs. Mirror shots include a flip phone or a silver digicam. Scene clothes include coontails, bows, teased crowns, snakebites, studded belts, and checkered or star Converse. Rooms hold a Sidekick, a Razr, an iPod nano, and a skull-shaped bottle of nail polish. Names printed on shirts, including To Write Love on Her Arms, are part of the scene. Do not burn a caption or the grid id into the image.
+The order is: grid-cassette-1, grid-sadie-1, grid-family-1, grid-jo-1, grid-room-1, grid-tom-1.
 
 ================================================================================
 GRID: grid-cassette-1  |  Aspect: 1:1  |  Save as: grid-cassette-1.png
@@ -236,11 +256,11 @@ GRID: grid-cassette-1  |  Aspect: 1:1  |  Save as: grid-cassette-1.png
   - bottom-left  -> [last-login] cassette-drums.jpg (1024x1024)
   - bottom-right -> [last-login] cassette-crowd.jpg (1024x1024)
 --------------------------------------------------------------------------------
-Create a square 1:1 image divided edge-to-edge into a clean 2x2 grid of four touching separate panels with clean plain edges. Frame every panel from a pulled-back medium distance so each complete subject fits comfortably inside its panel with generous breathing room and clear margin along all four panel edges.
-In the top-left panel: A screamo band under a red basement bulb, singer mid-shout, drums behind, plain painted walls. The same four faces in every panel of this grid. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
-In the top-right panel: The singer of that red-lit band, mouth open, red bulb, plain wall. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
-In the bottom-left panel: The drummer of that red-lit band, red bulb, cymbals. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
-In the bottom-right panel: The same band seen from the back of a small basement, red light, a few kids in front. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
+Create a square 1:1 image divided edge-to-edge into a clean 2x2 grid of four touching separate panels with clean plain edges. Frame every panel from a pulled-back medium distance so each complete subject fits comfortably inside its panel with generous breathing room and clear margin along all four panel edges. Cassette Funeral under red light. They wear early Bring Me the Horizon, The Devil Wears Prada, and Escape the Fate.
+In the top-left panel: A screamo band under a red basement bulb, singer mid-shout, drums behind, walls wheatpasted with show flyers. The same four faces in every panel of this grid. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene.
+In the top-right panel: The singer of that red-lit band, mouth open, red bulb, wall with a Drop Dead, Gorgeous poster. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene.
+In the bottom-left panel: The drummer of that red-lit band, red bulb, cymbals. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene.
+In the bottom-right panel: The same band seen from the back of a small basement, red light, a few kids in front. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene.
 
 ================================================================================
 GRID: grid-sadie-1  |  Aspect: 1:1  |  Save as: grid-sadie-1.png
@@ -249,11 +269,11 @@ GRID: grid-sadie-1  |  Aspect: 1:1  |  Save as: grid-sadie-1.png
   - bottom-left  -> [last-login] sadie-guitar.jpg (1024x1024)
   - bottom-right -> [last-login] sadie-smile.jpg (1024x1024)
 --------------------------------------------------------------------------------
-Create a square 1:1 image divided edge-to-edge into a clean 2x2 grid of four touching separate panels with clean plain edges. Frame every panel from a pulled-back medium distance so each complete subject fits comfortably inside its panel with generous breathing room and clear margin along all four panel edges.
-In the top-left panel: Tasha, an 18-year-old singer with a choppy dark cut and a bright streak, holding a microphone. and two bandmates with guitars on a roller-rink floor, an all-ages crowd soft behind them. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
-In the top-right panel: Tasha, an 18-year-old singer with a choppy dark cut and a bright streak, holding a microphone. alone at a microphone on the rink floor, overhead lights. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
-In the bottom-left panel: Tasha, an 18-year-old singer with a choppy dark cut and a bright streak, holding a microphone. holding a guitar at soundcheck, roller rink boards behind her. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
-In the bottom-right panel: Tasha, an 18-year-old singer with a choppy dark cut and a bright streak, holding a microphone. laughing between songs, choppy hair, a bright streak, rink lights. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
+Create a square 1:1 image divided edge-to-edge into a clean 2x2 grid of four touching separate panels with clean plain edges. Frame every panel from a pulled-back medium distance so each complete subject fits comfortably inside its panel with generous breathing room and clear margin along all four panel edges. Sadie Hawkins Riot on the rink. Tasha wears Silverstein. The banner is a solid color.
+In the top-left panel: Tasha, an 18-year-old singer with a choppy dark cut and a bright streak, holding a microphone. and two bandmates with guitars on a roller-rink floor, an all-ages crowd soft behind them. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene.
+In the top-right panel: Tasha, an 18-year-old singer with a choppy dark cut and a bright streak, holding a microphone. alone at a microphone on the rink floor, overhead lights. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene.
+In the bottom-left panel: Tasha, an 18-year-old singer with a choppy dark cut and a bright streak, holding a microphone. holding a guitar at soundcheck, roller rink boards behind her. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene.
+In the bottom-right panel: Tasha, an 18-year-old singer with a choppy dark cut and a bright streak, holding a microphone. laughing between songs, choppy hair, a bright streak, rink lights. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene.
 
 ================================================================================
 GRID: grid-family-1  |  Aspect: 1:1  |  Save as: grid-family-1.png
@@ -262,11 +282,11 @@ GRID: grid-family-1  |  Aspect: 1:1  |  Save as: grid-family-1.png
   - bottom-left  -> [last-login] dad-grill.jpg (1024x1024)
   - bottom-right -> [last-login] maple-house.jpg (1024x1024)
 --------------------------------------------------------------------------------
-Create a square 1:1 image divided edge-to-edge into a clean 2x2 grid of four touching separate panels with clean plain edges. Frame every panel from a pulled-back medium distance so each complete subject fits comfortably inside its panel with generous breathing room and clear margin along all four panel edges.
-In the top-left panel: A 2005 Christmas living room. Danielle, a 16-year-old girl with straight dark hair, side-swept bangs, heavy black eyeliner, a black hoodie, and sharpie stars drawn on black canvas sneakers. as a younger teen, Owen, a 9-year-old boy with a round face, short brown hair, and a green dinosaur hoodie. small, Linda, a woman in her mid-40s with tired kind eyes and brown hair pulled back, in plain hospital scrubs., and Gary, a broad man in his mid-40s with a mustache, in a plain flannel. beside a tree. The last photo with all four. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
-In the top-right panel: Linda, a woman in her mid-40s with tired kind eyes and brown hair pulled back, in plain hospital scrubs. at a kitchen table after a night shift, a mug, a dark window. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
-In the bottom-left panel: Gary, a broad man in his mid-40s with a mustache, in a plain flannel. at a backyard grill in summer, a paper plate, a chain-link fence. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
-In the bottom-right panel: The Mercer house, a modest two-story on a maple-lined street, porch light, late afternoon, a plain front door. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
+Create a square 1:1 image divided edge-to-edge into a clean 2x2 grid of four touching separate panels with clean plain edges. Frame every panel from a pulled-back medium distance so each complete subject fits comfortably inside its panel with generous breathing room and clear margin along all four panel edges. Young Dani wears a Hawthorne Heights hoodie. Mom stays in scrubs. Dad stays in a flannel.
+In the top-left panel: A 2005 Christmas living room. Danielle, a 16-year-old girl with straight dark hair, side-swept bangs, heavy black eyeliner, a black hoodie, and sharpie stars drawn on black canvas sneakers. as a younger teen, Owen, a 9-year-old boy with a round face, short brown hair, and a green dinosaur hoodie. small, Linda, a woman in her mid-40s with tired kind eyes and brown hair pulled back, in hospital scrubs., and Gary, a broad man in his mid-40s with a mustache, in a flannel shirt. beside a tree. The last photo with all four. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene.
+In the top-right panel: Linda, a woman in her mid-40s with tired kind eyes and brown hair pulled back, in hospital scrubs. at a kitchen table after a night shift, a mug, a dark window. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene.
+In the bottom-left panel: Gary, a broad man in his mid-40s with a mustache, in a flannel shirt. at a backyard grill in summer, a paper plate, a chain-link fence. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene.
+In the bottom-right panel: The Mercer house, a modest two-story on a maple-lined street, porch light, late afternoon, a front door. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene.
 
 ================================================================================
 GRID: grid-jo-1  |  Aspect: 1:1  |  Save as: grid-jo-1.png
@@ -275,11 +295,11 @@ GRID: grid-jo-1  |  Aspect: 1:1  |  Save as: grid-jo-1.png
   - bottom-left  -> [last-login] jo-drawing.jpg (1024x1024)
   - bottom-right -> [last-login] jo-porch.jpg (1024x1024)
 --------------------------------------------------------------------------------
-Create a square 1:1 image divided edge-to-edge into a clean 2x2 grid of four touching separate panels with clean plain edges. Frame every panel from a pulled-back medium distance so each complete subject fits comfortably inside its panel with generous breathing room and clear margin along all four panel edges.
-In the top-left panel: A woman's forearm on a drawing table, sharpie stars tattooed down the skin, a pen in the other hand, her face outside the frame. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
-In the top-right panel: A three-legged dog asleep under a drawing table, a northern apartment window, gray light. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
-In the bottom-left panel: Hands inking a picture-book page of a small dinosaur, the page's letters soft, the drawing sharp, the artist's face outside the frame. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
-In the bottom-right panel: A porch in northern light, a dinosaur lunchbox on the step, a woman's boots, her face outside the frame. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
+Create a square 1:1 image divided edge-to-edge into a clean 2x2 grid of four touching separate panels with clean plain edges. Frame every panel from a pulled-back medium distance so each complete subject fits comfortably inside its panel with generous breathing room and clear margin along all four panel edges. A few old stickers from The Lamplight Effect and Hawthorne Heights sit at the edge of the drawing table.
+In the top-left panel: A woman's forearm on a drawing table, sharpie stars tattooed down the skin, a pen in the other hand, her face outside the frame. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene.
+In the top-right panel: A three-legged dog asleep under a drawing table, a northern apartment window, gray light. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene.
+In the bottom-left panel: Hands inking a picture-book page of a small dinosaur, the page's letters soft, the drawing sharp, the artist's face outside the frame. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene.
+In the bottom-right panel: A porch in northern light, a dinosaur lunchbox on the step, a woman's boots, her face outside the frame. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene.
 
 ================================================================================
 GRID: grid-room-1  |  Aspect: 1:1  |  Save as: grid-room-1.png
@@ -288,8 +308,230 @@ GRID: grid-room-1  |  Aspect: 1:1  |  Save as: grid-room-1.png
   - bottom-left  -> [last-login] bojangles.jpg (1024x1024)
   - bottom-right -> [last-login] nano.jpg (1024x1024)
 --------------------------------------------------------------------------------
+Create a square 1:1 image divided edge-to-edge into a clean 2x2 grid of four touching separate panels with clean plain edges. Frame every panel from a pulled-back medium distance so each complete subject fits comfortably inside its panel with generous breathing room and clear margin along all four panel edges. Dani's room: Sadie Hawkins Riot and The Lamplight Effect flyers, Hawthorne Heights and Senses Fail posters, a CD stack, stickers on the tower.
+In the top-left panel: A teenager's bedroom wall used as a desktop photo: christmas lights, a corkboard of photo-booth strips, Sadie Hawkins Riot and The Lamplight Effect flyers, Danielle's starred sneakers on the floor. Wide enough to fill a screen. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene.
+In the top-right panel: A beige early-2000s desktop tower and CRT on a desk in a teenager's room, dust on the plastic, christmas lights, the screen a wash of color. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene.
+In the bottom-left panel: A CRT showing a child's paint drawing of a hamster with a little halo, the screen the subject, a bedroom around it. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene.
+In the bottom-right panel: A silver second-generation iPod nano on a desk beside a sharpie-marked cable, sharpie stars, christmas lights. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene.
+
+================================================================================
+GRID: grid-tom-1  |  Aspect: 1:1  |  Save as: grid-tom-1.png
+  - top-left     -> [last-login] tom-shoulder.jpg (1024x1024)
+  - top-right    -> [last-login] tom-whiteboard.jpg (1024x1024)
+  - bottom-left  -> [last-login] tom-smile.jpg (1024x1024)
+  - bottom-right -> [last-login] tom-desk.jpg (1024x1024)
+--------------------------------------------------------------------------------
+Create a square 1:1 image divided edge-to-edge into a clean 2x2 grid of four touching separate panels with clean plain edges. The same invented man in every panel: early thirties, short brown hair, a friendly face that belongs to nobody famous, a plain white t-shirt. A clean color photograph, soft office light, breathing room around him.
+In the top-left panel: He looks back over his shoulder at the camera, smiling, white t-shirt, a whiteboard behind him. The pose is a generic office portrait.
+In the top-right panel: He stands in front of the same whiteboard, one hand lifted in a small wave, still smiling.
+In the bottom-left panel: A closer smile, white t-shirt, the whiteboard soft behind him.
+In the bottom-right panel: He sits at a plain office desk, white t-shirt, a computer monitor turned away, the same smile.
+
+################################################################################
+# BATCH 4 of 5  —  paste this whole block into Gemini in one go
+#
+# Make ALL 6 grids in this batch in one reply, in the order listed below.
+# Do not wait to be asked for the next grid.
+# Write each grid's id in bold in the chat right above that image (for example **grid-mari-1**).
+# Selfies are extreme high-angle MySpace shots, camera held far above, looking up through bangs.
+# Mirror shots include a flip phone or a silver digicam.
+# Scene clothes include coontails, bows, teased crowns, snakebites, studded belts, and checkered or star Converse.
+# Rooms hold a Sidekick, a Razr, an iPod nano, and a skull-shaped bottle of nail polish.
+# Names printed on shirts, including To Write Love on Her Arms, are part of the scene.
+# Do not burn a caption or the grid id into the image.
+#
+# Order:
+#   1. grid-props-1
+#   2. grid-selfie-1
+#   3. grid-selfie-2
+#   4. grid-famous-1
+#   5. grid-famous-2
+#   6. grid-famous-3
+################################################################################
+
+Make ALL of the following grids in this one reply, in this order. Do not stop after the first image and do not wait to be asked for the next one.
+Above each image, write that grid's id in bold, exactly like **grid-mari-1**.
+Selfies are extreme high-angle MySpace shots, camera held far above, looking up through bangs. Mirror shots include a flip phone or a silver digicam. Scene clothes include coontails, bows, teased crowns, snakebites, studded belts, and checkered or star Converse. Rooms hold a Sidekick, a Razr, an iPod nano, and a skull-shaped bottle of nail polish. Names printed on shirts, including To Write Love on Her Arms, are part of the scene. Do not burn a caption or the grid id into the image.
+The order is: grid-props-1, grid-selfie-1, grid-selfie-2, grid-famous-1, grid-famous-2, grid-famous-3.
+
+================================================================================
+GRID: grid-props-1  |  Aspect: 1:1  |  Save as: grid-props-1.png
+  - top-left     -> [last-login] prop-sidekick.jpg (1024x1024)
+  - top-right    -> [last-login] prop-razr.jpg (1024x1024)
+  - bottom-left  -> [last-login] prop-nano.jpg (1024x1024)
+  - bottom-right -> [last-login] prop-skull-polish.jpg (1024x1024)
+--------------------------------------------------------------------------------
+Create a square 1:1 image divided edge-to-edge into a clean 2x2 grid of four touching separate panels. Each panel is one object on a bedroom desk, christmas lights, 2006, a clean color photograph. Do not burn a caption into the image.
+In the top-left panel: A T-Mobile Sidekick slider phone, open, on a stickered desk.
+In the top-right panel: A Motorola Razr flip phone, closed, silver, next to a studded belt.
+In the bottom-left panel: A silver second-generation iPod nano and white earbuds.
+In the bottom-right panel: A skull-shaped bottle of black nail polish beside checkered Converse.
+
+================================================================================
+GRID: grid-selfie-1  |  Aspect: 1:1  |  Save as: grid-selfie-1.png
+  - top-left     -> [last-login] dani-high-angle.jpg (1024x1024)
+  - top-right    -> [last-login] mari-high-angle.jpg (1024x1024)
+  - bottom-left  -> [last-login] brynn-coontails.jpg (1024x1024)
+  - bottom-right -> [last-login] prop-bows.jpg (1024x1024)
+--------------------------------------------------------------------------------
+Create a square 1:1 image divided edge-to-edge into a clean 2x2 grid of four touching separate panels. Extreme high-angle MySpace selfies: the camera is held far above the face, looking up through bangs. A clean color photograph. Shirt lettering can be in the scene. Do not burn a caption or the grid id into the image.
+In the top-left panel: Danielle, 16, straight dark hair, side-swept bangs, heavy black eyeliner, a To Write Love on Her Arms shirt, sharpie stars on black Converse. The digicam is high above her, she looks up through her bangs, snakebites, a studded belt.
+In the top-right panel: Mari, 15, long dark hair, warm brown skin, a bow, a bright scene tee, checkered Converse. Same extreme high angle, a silver Razr in her other hand.
+In the bottom-left panel: Brynn, 16, teased crown, raccoon-striped coontail extensions, heavy liner, snakebites, a hot-pink bow. High angle, looking up.
+In the bottom-right panel: A close shot of hair bows, a coontail of black and blonde stripes, and a skull-shaped nail polish bottle on a checkerboard floor.
+
+================================================================================
+GRID: grid-selfie-2  |  Aspect: 1:1  |  Save as: grid-selfie-2.png
+  - top-left     -> [last-login] tasha-high-angle.jpg (1024x1024)
+  - top-right    -> [last-login] kelsey-high-angle.jpg (1024x1024)
+  - bottom-left  -> [last-login] prop-belt.jpg (1024x1024)
+  - bottom-right -> [last-login] prop-converse.jpg (1024x1024)
+--------------------------------------------------------------------------------
+Create a square 1:1 image divided edge-to-edge into a clean 2x2 grid of four touching separate panels. A clean color photograph. Do not burn a caption or the grid id into the image.
+In the top-left panel: Tasha, 18, choppy dark hair with one bright streak, heavy liner, a studded belt, holding a digicam far above her face and looking up through her bangs.
+In the top-right panel: Kelsey, 18, ponytail, an ice-cream visor pushed back, a scene tee under it, a high-angle selfie with a Sidekick in frame.
+In the bottom-left panel: A studded belt on low-rise jeans, a To Write Love on Her Arms shirt hem, christmas lights.
+In the bottom-right panel: Black canvas Converse covered in sharpie stars next to a pair of checkered slip-ons, on bedroom carpet.
+
+================================================================================
+GRID: grid-famous-1  |  Aspect: 1:1  |  Save as: grid-famous-1.png
+  - top-left     -> [last-login] rawrqueen-angle.jpg (1024x1024)
+  - top-right    -> [last-login] rawrqueen-mirror.jpg (1024x1024)
+  - bottom-left  -> [last-login] rawrqueen-pose.jpg (1024x1024)
+  - bottom-right -> [last-login] rawrqueen-full.jpg (1024x1024)
+--------------------------------------------------------------------------------
 Create a square 1:1 image divided edge-to-edge into a clean 2x2 grid of four touching separate panels with clean plain edges. Frame every panel from a pulled-back medium distance so each complete subject fits comfortably inside its panel with generous breathing room and clear margin along all four panel edges.
-In the top-left panel: A teenager's bedroom wall used as a desktop photo: christmas lights, a corkboard of photo-booth strips, band flyers with abstract marks, Danielle's starred sneakers on the floor. Wide enough to fill a screen. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
-In the top-right panel: A beige early-2000s desktop tower and CRT on a desk in a teenager's room, dust on the plastic, christmas lights, the screen a wash of color. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
-In the bottom-left panel: A CRT showing a child's paint drawing of a hamster with a little halo, the screen the subject, a bedroom around it. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
-In the bottom-right panel: A silver second-generation iPod nano on a desk beside a sharpie-marked cable, the marks abstract, christmas lights. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
+In the top-left panel: An invented 17-year-old scene queen, not a real person, with hot-pink and black coontails, a bow, heavy liner, and snakebites. Extreme high angle, digicam far above, she looks up through her bangs. Hawthorne Heights hoodie. A bright, saturated, soft-focus glamour photograph. Hair is teased or straightened with vivid color blocks. Do not burn a caption, a watermark, or the grid id into the image. Shirt prints are part of the scene.
+In the top-right panel: The same queen in a mirror, silver digicam visible, From First to Last tee, studded belt, Senses Fail poster behind her. A bright, saturated, soft-focus glamour photograph. Hair is teased or straightened with vivid color blocks. Do not burn a caption, a watermark, or the grid id into the image. Shirt prints are part of the scene.
+In the bottom-left panel: The same queen posed three-quarter, teased crown, To Write Love on Her Arms shirt, soft glam light. A bright, saturated, soft-focus glamour photograph. Hair is teased or straightened with vivid color blocks. Do not burn a caption, a watermark, or the grid id into the image. Shirt prints are part of the scene.
+In the bottom-right panel: The same queen full length in a bedroom, CD stack of The Lamplight Effect and Sadie Hawkins Riot, checkered Converse. A bright, saturated, soft-focus glamour photograph. Hair is teased or straightened with vivid color blocks. Do not burn a caption, a watermark, or the grid id into the image. Shirt prints are part of the scene.
+
+================================================================================
+GRID: grid-famous-2  |  Aspect: 1:1  |  Save as: grid-famous-2.png
+  - top-left     -> [last-login] sceneking-angle.jpg (1024x1024)
+  - top-right    -> [last-login] sceneking-mirror.jpg (1024x1024)
+  - bottom-left  -> [last-login] sceneking-pose.jpg (1024x1024)
+  - bottom-right -> [last-login] sceneking-full.jpg (1024x1024)
+--------------------------------------------------------------------------------
+Create a square 1:1 image divided edge-to-edge into a clean 2x2 grid of four touching separate panels with clean plain edges. Frame every panel from a pulled-back medium distance so each complete subject fits comfortably inside its panel with generous breathing room and clear margin along all four panel edges.
+In the top-left panel: An invented 18-year-old scene boy, not a real person, blond hair with a blue streak, eyeliner, snakebites. Extreme high angle. A Fall Out Boy shirt, From Under the Cork Tree era. A bright, saturated, soft-focus glamour photograph. Hair is teased or straightened with vivid color blocks. Do not burn a caption, a watermark, or the grid id into the image. Shirt prints are part of the scene.
+In the top-right panel: The same boy in a mirror with a Razr, Panic! at the Disco tee, The Academy Is... poster. A bright, saturated, soft-focus glamour photograph. Hair is teased or straightened with vivid color blocks. Do not burn a caption, a watermark, or the grid id into the image. Shirt prints are part of the scene.
+In the bottom-left panel: The same boy posed, teased hair, Gym Class Heroes hoodie, studded belt. A bright, saturated, soft-focus glamour photograph. Hair is teased or straightened with vivid color blocks. Do not burn a caption, a watermark, or the grid id into the image. Shirt prints are part of the scene.
+In the bottom-right panel: The same boy full length outside a venue, Hit the Lights flyer on the door, Sidekick in his hand. A bright, saturated, soft-focus glamour photograph. Hair is teased or straightened with vivid color blocks. Do not burn a caption, a watermark, or the grid id into the image. Shirt prints are part of the scene.
+
+================================================================================
+GRID: grid-famous-3  |  Aspect: 1:1  |  Save as: grid-famous-3.png
+  - top-left     -> [last-login] glittergutz-angle.jpg (1024x1024)
+  - top-right    -> [last-login] glittergutz-mirror.jpg (1024x1024)
+  - bottom-left  -> [last-login] glittergutz-pose.jpg (1024x1024)
+  - bottom-right -> [last-login] glittergutz-full.jpg (1024x1024)
+--------------------------------------------------------------------------------
+Create a square 1:1 image divided edge-to-edge into a clean 2x2 grid of four touching separate panels with clean plain edges. Frame every panel from a pulled-back medium distance so each complete subject fits comfortably inside its panel with generous breathing room and clear margin along all four panel edges.
+In the top-left panel: An invented 16-year-old, not a real person, raccoon-stripe extensions, a side bow, heavy liner, snakebites. Extreme high angle. Alesana tee. A bright, saturated, soft-focus glamour photograph. Hair is teased or straightened with vivid color blocks. Do not burn a caption, a watermark, or the grid id into the image. Shirt prints are part of the scene.
+In the top-right panel: The same person in a mirror, digicam in frame, Drop Dead, Gorgeous hoodie. A bright, saturated, soft-focus glamour photograph. Hair is teased or straightened with vivid color blocks. Do not burn a caption, a watermark, or the grid id into the image. Shirt prints are part of the scene.
+In the bottom-left panel: The same person posed, Escape the Fate shirt, teased crown, soft glam light. A bright, saturated, soft-focus glamour photograph. Hair is teased or straightened with vivid color blocks. Do not burn a caption, a watermark, or the grid id into the image. Shirt prints are part of the scene.
+In the bottom-right panel: The same person full length, early Bring Me the Horizon poster, skull-shaped nail polish on the desk, star Converse. A bright, saturated, soft-focus glamour photograph. Hair is teased or straightened with vivid color blocks. Do not burn a caption, a watermark, or the grid id into the image. Shirt prints are part of the scene.
+
+################################################################################
+# BATCH 5 of 5  —  paste this whole block into Gemini in one go
+#
+# Make ALL 6 grids in this batch in one reply, in the order listed below.
+# Do not wait to be asked for the next grid.
+# Write each grid's id in bold in the chat right above that image (for example **grid-mari-1**).
+# grid-lamplight-2, grid-cassette-2, and grid-sadie-2 are band photographs.
+# Shirt prints are fine on those.
+# grid-gfx-1, grid-gfx-2, and grid-gfx-3 are textless graphics: no letters, numbers, or words anywhere in those three images.
+# The game draws the band names on top of the graphics.
+# Do not burn a caption or the grid id into any image.
+#
+# Order:
+#   1. grid-lamplight-2
+#   2. grid-cassette-2
+#   3. grid-sadie-2
+#   4. grid-gfx-1
+#   5. grid-gfx-2
+#   6. grid-gfx-3
+################################################################################
+
+Make ALL of the following grids in this one reply, in this order. Do not stop after the first image and do not wait to be asked for the next one.
+Above each image, write that grid's id in bold, exactly like **grid-mari-1**.
+grid-lamplight-2, grid-cassette-2, and grid-sadie-2 are band photographs. Shirt prints are fine on those. grid-gfx-1, grid-gfx-2, and grid-gfx-3 are textless graphics: no letters, numbers, or words anywhere in those three images. The game draws the band names on top of the graphics. Do not burn a caption or the grid id into any image.
+The order is: grid-lamplight-2, grid-cassette-2, grid-sadie-2, grid-gfx-1, grid-gfx-2, grid-gfx-3.
+
+================================================================================
+GRID: grid-lamplight-2  |  Aspect: 1:1  |  Save as: grid-lamplight-2.png
+  - top-left     -> [last-login] lamplight-vfw.jpg (1024x1024)
+  - top-right    -> [last-login] lamplight-vfw-nate.jpg (1024x1024)
+  - bottom-left  -> [last-login] lamplight-press.jpg (1024x1024)
+  - bottom-right -> [last-login] lamplight-press-jared.jpg (1024x1024)
+--------------------------------------------------------------------------------
+Create a square 1:1 image divided edge-to-edge into a clean 2x2 grid of four touching separate panels with clean plain edges. Frame every panel from a pulled-back medium distance so each complete subject fits comfortably inside its panel with generous breathing room and clear margin along all four panel edges.
+In the top-left panel: The same three Lamplight faces on a VFW hall stage, Underoath and Saosin shirts, a solid-color backdrop. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene.
+In the top-right panel: Nate singing at that VFW show, Emery tee, the same face as the basement grid. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene.
+In the bottom-left panel: Posed press photo of the three in a hallway, The Lamplight Effect stickers on the guitar, no readable banner. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene.
+In the bottom-right panel: Jared from that press set behind a kit, Underoath tee, sticks up. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene.
+
+================================================================================
+GRID: grid-cassette-2  |  Aspect: 1:1  |  Save as: grid-cassette-2.png
+  - top-left     -> [last-login] cassette-vfw.jpg (1024x1024)
+  - top-right    -> [last-login] cassette-vfw-singer.jpg (1024x1024)
+  - bottom-left  -> [last-login] cassette-press.jpg (1024x1024)
+  - bottom-right -> [last-login] cassette-press-wide.jpg (1024x1024)
+--------------------------------------------------------------------------------
+Create a square 1:1 image divided edge-to-edge into a clean 2x2 grid of four touching separate panels with clean plain edges. Frame every panel from a pulled-back medium distance so each complete subject fits comfortably inside its panel with generous breathing room and clear margin along all four panel edges.
+In the top-left panel: The same Cassette Funeral faces on a VFW stage under red light, early Bring Me the Horizon and The Devil Wears Prada shirts. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene.
+In the top-right panel: Their singer mid-shout at that show, Escape the Fate tee. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene.
+In the bottom-left panel: Posed press photo of the four against a red wall, Alesana and Drop Dead, Gorgeous shirts. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene.
+In the bottom-right panel: The same four standing in a row, solid backdrop, CD stack at their feet. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene.
+
+================================================================================
+GRID: grid-sadie-2  |  Aspect: 1:1  |  Save as: grid-sadie-2.png
+  - top-left     -> [last-login] sadie-basement.jpg (1024x1024)
+  - top-right    -> [last-login] sadie-vfw.jpg (1024x1024)
+  - bottom-left  -> [last-login] sadie-press.jpg (1024x1024)
+  - bottom-right -> [last-login] sadie-press-smile.jpg (1024x1024)
+--------------------------------------------------------------------------------
+Create a square 1:1 image divided edge-to-edge into a clean 2x2 grid of four touching separate panels with clean plain edges. Frame every panel from a pulled-back medium distance so each complete subject fits comfortably inside its panel with generous breathing room and clear margin along all four panel edges.
+In the top-left panel: Tasha and Sadie Hawkins Riot in a wood basement, Silverstein tee, same faces as the rink grid. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene.
+In the top-right panel: The same band on a VFW stage, Matchbook Romance sticker on the guitar, solid backdrop. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene.
+In the bottom-left panel: Posed press photo, Tasha's choppy cut and bright streak, studded belt. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene.
+In the bottom-right panel: Tasha laughing between songs in that press set, Lovehatehero hoodie on a bandmate. A clean color photograph with natural skin, soft grain, and breathing room around the subject. The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene.
+
+================================================================================
+GRID: grid-gfx-1  |  Aspect: 1:1  |  Save as: grid-gfx-1.png
+  - top-left     -> [last-login] logo-lamplight.jpg (1024x1024)
+  - top-right    -> [last-login] logo-cassette.jpg (1024x1024)
+  - bottom-left  -> [last-login] logo-sadie.jpg (1024x1024)
+  - bottom-right -> [last-login] logo-wrenlake.jpg (1024x1024)
+--------------------------------------------------------------------------------
+Create a square 1:1 image divided edge-to-edge into a clean 2x2 grid of four touching separate panels with clean plain edges. Frame every panel from a pulled-back medium distance so each complete subject fits comfortably inside its panel with generous breathing room and clear margin along all four panel edges.
+In the top-left panel: A textless lighthouse beam over a dark porch, paint and collage, a mark for a band logo. A textless graphic: illustration or collage only. No letters, numbers, words, or type anywhere in the panel. The game will draw the name on top later.
+In the top-right panel: A textless broken cassette tape in red and black, a mark for a band logo. A textless graphic: illustration or collage only. No letters, numbers, words, or type anywhere in the panel. The game will draw the name on top later.
+In the bottom-left panel: A textless sun with sharpie stars, a mark for a band logo. A textless graphic: illustration or collage only. No letters, numbers, words, or type anywhere in the panel. The game will draw the name on top later.
+In the bottom-right panel: A textless roller skate and a single star, a mark for a show promoter. A textless graphic: illustration or collage only. No letters, numbers, words, or type anywhere in the panel. The game will draw the name on top later.
+
+================================================================================
+GRID: grid-gfx-2  |  Aspect: 1:1  |  Save as: grid-gfx-2.png
+  - top-left     -> [last-login] cover-porchlight.jpg (1024x1024)
+  - top-right    -> [last-login] cover-summer.jpg (1024x1024)
+  - bottom-left  -> [last-login] cover-condensation.jpg (1024x1024)
+  - bottom-right -> [last-login] cover-xoxo.jpg (1024x1024)
+--------------------------------------------------------------------------------
+Create a square 1:1 image divided edge-to-edge into a clean 2x2 grid of four touching separate panels with clean plain edges. Frame every panel from a pulled-back medium distance so each complete subject fits comfortably inside its panel with generous breathing room and clear margin along all four panel edges.
+In the top-left panel: A textless album cover painting of one porch light at night. A textless graphic: illustration or collage only. No letters, numbers, words, or type anywhere in the panel. The game will draw the name on top later.
+In the top-right panel: A textless album cover of a sunburned summer field. A textless graphic: illustration or collage only. No letters, numbers, words, or type anywhere in the panel. The game will draw the name on top later.
+In the bottom-left panel: A textless album cover of a window fogged with condensation. A textless graphic: illustration or collage only. No letters, numbers, words, or type anywhere in the panel. The game will draw the name on top later.
+In the bottom-right panel: A textless album cover of a match and a heart, collage. A textless graphic: illustration or collage only. No letters, numbers, words, or type anywhere in the panel. The game will draw the name on top later.
+
+================================================================================
+GRID: grid-gfx-3  |  Aspect: 1:1  |  Save as: grid-gfx-3.png
+  - top-left     -> [last-login] flyer-oct13-bg.jpg (1024x1024)
+  - top-right    -> [last-login] poster-lamplight-bg.jpg (1024x1024)
+  - bottom-left  -> [last-login] poster-cassette-bg.jpg (1024x1024)
+  - bottom-right -> [last-login] ticket-warped-bg.jpg (1024x1024)
+--------------------------------------------------------------------------------
+Create a square 1:1 image divided edge-to-edge into a clean 2x2 grid of four touching separate panels with clean plain edges. Frame every panel from a pulled-back medium distance so each complete subject fits comfortably inside its panel with generous breathing room and clear margin along all four panel edges.
+In the top-left panel: A textless xerox collage of stars and a roller rink, the background of a show flyer. A textless graphic: illustration or collage only. No letters, numbers, words, or type anywhere in the panel. The game will draw the name on top later.
+In the top-right panel: A textless basement-show illustration, christmas lights and a drum kit, poster art. A textless graphic: illustration or collage only. No letters, numbers, words, or type anywhere in the panel. The game will draw the name on top later.
+In the bottom-left panel: A textless red-light poster illustration of a screaming shape and a cassette. A textless graphic: illustration or collage only. No letters, numbers, words, or type anywhere in the panel. The game will draw the name on top later.
+In the bottom-right panel: A textless lawn-ticket texture, summer, perforated edge, no printing. A textless graphic: illustration or collage only. No letters, numbers, words, or type anywhere in the panel. The game will draw the name on top later.
