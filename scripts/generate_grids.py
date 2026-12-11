@@ -61,8 +61,8 @@ DANI = ("Danielle (Dani), a 16-year-old girl with pale skin, jet-black side-swep
         "hot-pink streak, heavy black eyeliner and two snakebite lip rings")
 DANI_SHORT = "Danielle (the same girl all through this chat)"
 OWEN = "Owen (Danielle's little brother, a skinny 9-year-old boy with messy light-brown hair and a gap in his front teeth)"
-MARI = ("Mari (Danielle's best friend, a 15-year-old girl with warm brown skin, long dark wavy hair, a big pink hair bow, "
-        "braces on her teeth and a bright yellow top. She looks nothing like Danielle: no bangs, no pink streak, no eyeliner)")
+MARI = ("Mari (Danielle's best friend, a 15-year-old girl with warm brown skin, long straight dark hair, a friendly "
+        "round face and a big smile. She looks nothing like Danielle: no bangs, no pink streak, no heavy eyeliner, no lip rings)")
 LINDA = "Linda, their mom, a tired kind woman in her mid-40s with brown hair pulled back in a clip"
 GARY = "Gary, their dad, a broad man in his mid-40s with a thick brown mustache and a ball cap"
 
@@ -105,6 +105,7 @@ DANI_CHAT = {
         "This whole chat is about one girl, Danielle, and her family. Use the same face, hair and build for Danielle in every grid in this chat.",
         "Anyone else in a grid is a different person who looks clearly different from her. Never give another person Danielle's face, bangs, pink streak or eyeliner.",
         "Never add Danielle to a photo that does not name her.",
+        "If a photo is attached to this message, it shows Danielle only. Use it for Danielle's face and hair, and for nobody else.",
     ],
     "cast": [DANI, OWEN, MARI, LINDA, GARY],
     "grids": [
