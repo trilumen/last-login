@@ -26,14 +26,25 @@ RULES = [
     "Keep every face in the middle of its photo with clear space above the head and below the chin, because the top and bottom of each photo get trimmed.",
     "Everyone is fully dressed in everyday clothes. These are ordinary snapshots that friends and family took.",
     "Real band shirts and posters are fine where a photo names them.",
+    "A selfie is never a photo of someone holding up a camera. It is the view from the camera itself, so no camera or phone appears in it. Only a mirror selfie shows the camera, and only in the mirror.",
     "Plain image only: no date stamp, no red-eye, no vignette, no film grain, no frame or border. The game adds those itself.",
     "No captions, names or the grid id inside the image.",
 ]
 
 
 def selfie(pron="her"):
-    return (f"This is a selfie: we see exactly what the camera in {pron} own outstretched hand sees, held above {pron} head "
-            f"and angled down. The camera and the arm holding it are not in the photo.")
+    # A marker. panel_prompt moves the selfie wording to the front of the panel,
+    # because Gemini reads the start of a panel as what kind of photo it is.
+    return f"[[selfie:{pron}]]"
+
+
+def selfie_lead(pron):
+    they = "she" if pron == "her" else "he"
+    return (f"A high-angle selfie, seen from the camera's own point of view. The camera is far above {pron} head in {pron} own "
+            f"outstretched hand, pointing straight down at {pron} face, so {they} looks up into the lens with {pron} chin tucked "
+            f"and eyes wide, {pron} face big in the middle of the photo and {pron} shoulders and the room falling away below. "
+            f"The photo is what the camera sees, not a photo of someone taking a selfie: there is no camera, phone or hand "
+            f"holding a camera anywhere in the photo.")
 
 
 def mirror(pron="her"):
@@ -473,7 +484,11 @@ POSITIONS = ["top-left", "top-right", "bottom-left", "bottom-right"]
 
 
 def panel_prompt(panel):
-    return f"{panel['text']} {panel['style']}".strip()
+    text = panel["text"]
+    m = re.search(r"\s*\[\[selfie:(\w+)\]\]", text)
+    if m:
+        text = f"{selfie_lead(m.group(1))} {text.replace(m.group(0), '')}"
+    return f"{text} {panel['style']}".strip()
 
 
 def message(chat, gid, panels, first):
