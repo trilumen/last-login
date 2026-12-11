@@ -1,97 +1,5 @@
 [
   {
-    "grid_id": "v2-dani-1",
-    "aspect": "1:1",
-    "slots": {
-      "top-left": {
-        "repo": "last-login",
-        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/dani-myspace-angle.jpg",
-        "filename": "dani-myspace-angle.jpg",
-        "aspect": "1:1",
-        "width": 1024,
-        "height": 1024,
-        "tag": "GEMINI_PRO_ONLY",
-        "prompt": "A high-angle selfie, seen from the camera's own point of view. The camera is far above her head in her own outstretched hand, pointing straight down at her face, so she looks up into the lens with her chin tucked and eyes wide, her face big in the middle of the photo and her shoulders and the room falling away below. The photo is what the camera sees, not a photo of someone taking a selfie: there is no camera, phone or hand holding a camera anywhere in the photo. Danielle (Dani), a 16-year-old girl with pale skin, a round face, light freckles across her nose, jet-black hair with long side-swept bangs over her left eye and one hot-pink streak, and heavy black eyeliner, in a black zip hoodie with silver sharpie stars on the sleeves. Christmas lights on the wall behind her, and band flyers taped up, the biggest one reading \"HAWTHORNE HEIGHTS\". A small smirk, eyes up at the lens. An ordinary realistic snapshot taken in 2006 on a cheap compact digital camera, plain clean image quality."
-      },
-      "top-right": {
-        "repo": "last-login",
-        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/dani-mirror-belt.jpg",
-        "filename": "dani-mirror-belt.jpg",
-        "aspect": "1:1",
-        "width": 1024,
-        "height": 1024,
-        "tag": "GEMINI_PRO_ONLY",
-        "prompt": "Danielle (Dani), a 16-year-old girl with pale skin, a round face, light freckles across her nose, jet-black hair with long side-swept bangs over her left eye and one hot-pink streak, and heavy black eyeliner, in a t-shirt printed with \"TAKING BACK SUNDAY\", black skinny jeans and a white studded belt, standing in her cluttered bedroom. This is a mirror selfie: she faces the mirror and the small silver camera shows only in the reflection, held at chest height so it does not cover her face. An ordinary realistic snapshot taken in 2006 on a cheap compact digital camera, plain clean image quality."
-      },
-      "bottom-left": {
-        "repo": "last-login",
-        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/dani-desk-crt.jpg",
-        "filename": "dani-desk-crt.jpg",
-        "aspect": "1:1",
-        "width": 1024,
-        "height": 1024,
-        "tag": "GEMINI_PRO_ONLY",
-        "prompt": "Danielle (Dani), a 16-year-old girl with pale skin, a round face, light freckles across her nose, jet-black hair with long side-swept bangs over her left eye and one hot-pink streak, and heavy black eyeliner, sitting at a cluttered desk in front of a beige CRT computer whose screen glows pink and black, marker caps scattered around, turning to look back at the camera over her shoulder. An ordinary realistic snapshot taken in 2006 on a cheap compact digital camera, plain clean image quality."
-      },
-      "bottom-right": {
-        "repo": "last-login",
-        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/dani-bedroom-bed.jpg",
-        "filename": "dani-bedroom-bed.jpg",
-        "aspect": "1:1",
-        "width": 1024,
-        "height": 1024,
-        "tag": "GEMINI_PRO_ONLY",
-        "prompt": "Danielle (Dani), a 16-year-old girl with pale skin, a round face, light freckles across her nose, jet-black hair with long side-swept bangs over her left eye and one hot-pink streak, and heavy black eyeliner, sitting cross-legged on her twin bed tuning a black bass guitar, a poster printed with \"SENSES FAIL\" and a corkboard of photo-booth strips on the wall behind her. An ordinary realistic snapshot taken in 2006 on a cheap compact digital camera, plain clean image quality."
-      }
-    }
-  },
-  {
-    "grid_id": "v2-dani-2",
-    "aspect": "1:1",
-    "slots": {
-      "top-left": {
-        "repo": "last-login",
-        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/dani-high-angle.jpg",
-        "filename": "dani-high-angle.jpg",
-        "aspect": "1:1",
-        "width": 1024,
-        "height": 1024,
-        "tag": "GEMINI_PRO_ONLY",
-        "prompt": "A high-angle selfie, seen from the camera's own point of view. The camera is far above her head in her own outstretched hand, pointing straight down at her face, so she looks up into the lens with her chin tucked and eyes wide, her face big in the middle of the photo and her shoulders and the room falling away below. The photo is what the camera sees, not a photo of someone taking a selfie: there is no camera, phone or hand holding a camera anywhere in the photo. Danielle (the same girl as in the earlier grids), in a t-shirt printed with \"TO WRITE LOVE ON HER ARMS\" and a studded belt, lip rings in. An ordinary realistic snapshot taken in 2006 on a cheap compact digital camera, plain clean image quality."
-      },
-      "top-right": {
-        "repo": "last-login",
-        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/dani-converse-stars.jpg",
-        "filename": "dani-converse-stars.jpg",
-        "aspect": "1:1",
-        "width": 1024,
-        "height": 1024,
-        "tag": "GEMINI_PRO_ONLY",
-        "prompt": "Danielle (the same girl as in the earlier grids), sitting on bedroom carpet with one black Converse sneaker in her lap, drawing small black ink stars onto its white rubber toe cap with a pen. The stars are on the shoe, never on skin. An ordinary realistic snapshot taken in 2006 on a cheap compact digital camera, plain clean image quality."
-      },
-      "bottom-left": {
-        "repo": "last-login",
-        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/dani-frosty-barn.jpg",
-        "filename": "dani-frosty-barn.jpg",
-        "aspect": "1:1",
-        "width": 1024,
-        "height": 1024,
-        "tag": "GEMINI_PRO_ONLY",
-        "prompt": "Danielle (the same girl as in the earlier grids), behind the counter of a small-town walk-up ice cream stand at dusk, wearing a paper visor over her bangs, holding out a chocolate-dipped cone. An ordinary realistic snapshot taken in 2006 on a cheap compact digital camera, plain clean image quality."
-      },
-      "bottom-right": {
-        "repo": "last-login",
-        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/dani-skateland-front-row.jpg",
-        "filename": "dani-skateland-front-row.jpg",
-        "aspect": "1:1",
-        "width": 1024,
-        "height": 1024,
-        "tag": "GEMINI_PRO_ONLY",
-        "prompt": "Danielle (the same girl as in the earlier grids), in a t-shirt printed with \"UNDEROATH\", standing in the front row of an all-ages show inside a roller rink, colored rink lights overhead, her whole body in frame. An ordinary realistic snapshot taken in 2006 on a cheap compact digital camera, plain clean image quality."
-      }
-    }
-  },
-  {
     "grid_id": "v2-dani-3",
     "aspect": "1:1",
     "slots": {
@@ -103,7 +11,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "A mall photo-booth strip of four small frames pinned to a corkboard. In every frame Danielle (the same girl as in the earlier grids) and Owen (Danielle's little brother, a skinny 9-year-old boy with messy light-brown hair and a gap in his front teeth) squeeze into the booth making silly faces. The strip is the subject of the photo. An ordinary realistic snapshot taken in 2006 on a cheap compact digital camera, plain clean image quality."
+        "prompt": "A mall photo-booth strip of four small frames pinned to a corkboard. In every frame Danielle (the same girl all through this chat) and Owen (Danielle's little brother, a skinny 9-year-old boy with messy light-brown hair and a gap in his front teeth) squeeze into the booth making silly faces. The strip is the subject of the photo. An ordinary realistic snapshot taken in 2006 on a cheap compact digital camera, plain clean image quality."
       },
       "top-right": {
         "repo": "last-login",
@@ -113,7 +21,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "Owen (Danielle's little brother, a skinny 9-year-old boy with messy light-brown hair and a gap in his front teeth), in a green dinosaur hoodie, blowing out nine candles on a homemade dinosaur-shaped cake at a kitchen table, Danielle (the same girl as in the earlier grids) leaning in beside him laughing. An ordinary realistic snapshot taken in 2006 on a cheap compact digital camera, plain clean image quality."
+        "prompt": "Owen (Danielle's little brother, a skinny 9-year-old boy with messy light-brown hair and a gap in his front teeth), in a green dinosaur hoodie, blowing out nine candles on a homemade dinosaur-shaped cake at a kitchen table, Danielle (the same girl all through this chat) leaning in beside him laughing. An ordinary realistic snapshot taken in 2006 on a cheap compact digital camera, plain clean image quality."
       },
       "bottom-left": {
         "repo": "last-login",
@@ -123,7 +31,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "Halloween in a living room. Danielle (the same girl as in the earlier grids) wears a homemade triceratops costume sewn from old blankets, and Owen (Danielle's little brother, a skinny 9-year-old boy with messy light-brown hair and a gap in his front teeth) wears a green t-rex hoodie with felt spikes. Both roar at the camera. An ordinary realistic snapshot taken in 2006 on a cheap compact digital camera, plain clean image quality."
+        "prompt": "Halloween in a living room. Danielle (the same girl all through this chat) wears a homemade triceratops costume sewn from old blankets, and Owen (Danielle's little brother, a skinny 9-year-old boy with messy light-brown hair and a gap in his front teeth) wears a green t-rex hoodie with felt spikes. Both roar at the camera. An ordinary realistic snapshot taken in 2006 on a cheap compact digital camera, plain clean image quality."
       },
       "bottom-right": {
         "repo": "last-login",
@@ -133,7 +41,7 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "Danielle (the same girl as in the earlier grids), asleep on a plaid couch with a paperback open on her chest, and Owen (Danielle's little brother, a skinny 9-year-old boy with messy light-brown hair and a gap in his front teeth) curled up at the other end of the couch holding a plastic dinosaur. A lamp is on. An ordinary realistic snapshot taken in 2006 on a cheap compact digital camera, plain clean image quality."
+        "prompt": "Danielle (the same girl all through this chat), asleep on a plaid couch with a paperback open on her chest, and Owen (Danielle's little brother, a skinny 9-year-old boy with messy light-brown hair and a gap in his front teeth) curled up at the other end of the couch holding a plastic dinosaur. A lamp is on. An ordinary realistic snapshot taken in 2006 on a cheap compact digital camera, plain clean image quality."
       }
     }
   },
@@ -189,35 +97,15 @@
     "slots": {
       "top-left": {
         "repo": "last-login",
-        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/mari-sleepover.jpg",
-        "filename": "mari-sleepover.jpg",
-        "aspect": "1:1",
-        "width": 1024,
-        "height": 1024,
-        "tag": "GEMINI_PRO_ONLY",
-        "prompt": "A sleepover on a bedroom floor with sleeping bags and christmas lights. Danielle (the same girl as in the earlier grids) and Mari (Danielle's best friend, a 15-year-old girl with warm brown skin, long dark wavy hair, a big pink hair bow, braces on her teeth and a bright yellow top. She looks nothing like Danielle: no bangs, no pink streak, no eyeliner) sit side by side making peace signs, flash photo. An ordinary realistic snapshot taken in 2006 on a cheap compact digital camera, plain clean image quality."
-      },
-      "top-right": {
-        "repo": "last-login",
         "output_path": "/Users/trose/Developer/last-login/art/gemini-in/christmas-2005.jpg",
         "filename": "christmas-2005.jpg",
         "aspect": "1:1",
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "A living room on Christmas morning 2005 in front of a decorated tree, the last photo with all four of them on a couch, smiling at the camera: Danielle (the same girl as in the earlier grids), a year younger, in a hoodie printed with \"HAWTHORNE HEIGHTS\"; Owen (Danielle's little brother, a skinny 9-year-old boy with messy light-brown hair and a gap in his front teeth), at 8, holding a toy dinosaur; Linda, their mom, a tired kind woman in her mid-40s with brown hair pulled back in a clip; and Gary, their dad, a broad man in his mid-40s with a thick brown mustache and a ball cap. An ordinary realistic snapshot taken in 2006 on a cheap compact digital camera, plain clean image quality."
+        "prompt": "A living room on Christmas morning 2005 in front of a decorated tree, the last photo with all four of them on a couch, smiling at the camera: Danielle (the same girl all through this chat), a year younger, in a hoodie printed with \"HAWTHORNE HEIGHTS\"; Owen (Danielle's little brother, a skinny 9-year-old boy with messy light-brown hair and a gap in his front teeth), at 8, holding a toy dinosaur; Linda, their mom, a tired kind woman in her mid-40s with brown hair pulled back in a clip; and Gary, their dad, a broad man in his mid-40s with a thick brown mustache and a ball cap. An ordinary realistic snapshot taken in 2006 on a cheap compact digital camera, plain clean image quality."
       },
-      "bottom-left": {
-        "repo": "last-login",
-        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/dani-floor-flyer.jpg",
-        "filename": "dani-floor-flyer.jpg",
-        "aspect": "1:1",
-        "width": 1024,
-        "height": 1024,
-        "tag": "GEMINI_PRO_ONLY",
-        "prompt": "No people. A hand-drawn show flyer lying crooked on bedroom carpet: black ink stars, a roller skate and a doodled lighthouse, with the lettering just soft scribbles you cannot read. A small silver digital camera beside it and the toes of black Converse at the edge of the frame. An ordinary realistic snapshot taken in 2006 on a cheap compact digital camera, plain clean image quality."
-      },
-      "bottom-right": {
+      "top-right": {
         "repo": "last-login",
         "output_path": "/Users/trose/Developer/last-login/art/gemini-in/dani-mall-fountain.jpg",
         "filename": "dani-mall-fountain.jpg",
@@ -225,53 +113,27 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "Danielle (the same girl as in the earlier grids) and Mari (Danielle's best friend, a 15-year-old girl with warm brown skin, long dark wavy hair, a big pink hair bow, braces on her teeth and a bright yellow top. She looks nothing like Danielle: no bangs, no pink streak, no eyeliner) sitting on the edge of a mall fountain, both holding orange smoothies, a Hot Topic storefront blurred behind them. An ordinary realistic snapshot taken in 2006 on a cheap compact digital camera, plain clean image quality."
-      }
-    }
-  },
-  {
-    "grid_id": "v2-mari-1",
-    "aspect": "1:1",
-    "slots": {
-      "top-left": {
-        "repo": "last-login",
-        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/mari-high-angle.jpg",
-        "filename": "mari-high-angle.jpg",
-        "aspect": "1:1",
-        "width": 1024,
-        "height": 1024,
-        "tag": "GEMINI_PRO_ONLY",
-        "prompt": "A high-angle selfie, seen from the camera's own point of view. The camera is far above her head in her own outstretched hand, pointing straight down at her face, so she looks up into the lens with her chin tucked and eyes wide, her face big in the middle of the photo and her shoulders and the room falling away below. The photo is what the camera sees, not a photo of someone taking a selfie: there is no camera, phone or hand holding a camera anywhere in the photo. Mari (Danielle's best friend, a 15-year-old girl with warm brown skin, long dark wavy hair, a big pink hair bow, braces on her teeth and a bright yellow top. She looks nothing like Danielle: no bangs, no pink streak, no eyeliner), alone, with checkered Converse and a silver Razr flip phone in her other hand. Danielle is not in this grid. An ordinary realistic snapshot taken in 2006 on a cheap compact digital camera, plain clean image quality."
-      },
-      "top-right": {
-        "repo": "last-login",
-        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/mari-backstage.jpg",
-        "filename": "mari-backstage.jpg",
-        "aspect": "1:1",
-        "width": 1024,
-        "height": 1024,
-        "tag": "GEMINI_PRO_ONLY",
-        "prompt": "Mari (Danielle's best friend, a 15-year-old girl with warm brown skin, long dark wavy hair, a big pink hair bow, braces on her teeth and a bright yellow top. She looks nothing like Danielle: no bangs, no pink streak, no eyeliner), alone, in a bright hallway behind the stage at a roller rink, holding up a laminated all-ages show pass and smiling, a few band members carrying amps far down the hallway behind her. An ordinary realistic snapshot taken in 2006 on a cheap compact digital camera, plain clean image quality."
+        "prompt": "Danielle (the same girl all through this chat) and Mari (Danielle's best friend, a 15-year-old girl with warm brown skin, long dark wavy hair, a big pink hair bow, braces on her teeth and a bright yellow top. She looks nothing like Danielle: no bangs, no pink streak, no eyeliner) sitting on the edge of a mall fountain, both holding orange smoothies, a Hot Topic storefront blurred behind them. An ordinary realistic snapshot taken in 2006 on a cheap compact digital camera, plain clean image quality."
       },
       "bottom-left": {
         "repo": "last-login",
-        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/mari-peace.jpg",
-        "filename": "mari-peace.jpg",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/dani-warped-lawn.jpg",
+        "filename": "dani-warped-lawn.jpg",
         "aspect": "1:1",
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "Mari (Danielle's best friend, a 15-year-old girl with warm brown skin, long dark wavy hair, a big pink hair bow, braces on her teeth and a bright yellow top. She looks nothing like Danielle: no bangs, no pink streak, no eyeliner), alone, sitting on a bedroom floor among sleeping bags, making a peace sign, flash photo. An ordinary realistic snapshot taken in 2006 on a cheap compact digital camera, plain clean image quality."
+        "prompt": "Danielle (the same girl all through this chat), on a sunny festival lawn in summer, sunburned shoulders, a paper wristband, a t-shirt printed with \"FALL OUT BOY\", tents and crowds behind her. An ordinary realistic snapshot taken in 2006 on a cheap compact digital camera, plain clean image quality."
       },
       "bottom-right": {
         "repo": "last-login",
-        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/mari-mall.jpg",
-        "filename": "mari-mall.jpg",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/dani-walk-to-school.jpg",
+        "filename": "dani-walk-to-school.jpg",
         "aspect": "1:1",
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "Mari (Danielle's best friend, a 15-year-old girl with warm brown skin, long dark wavy hair, a big pink hair bow, braces on her teeth and a bright yellow top. She looks nothing like Danielle: no bangs, no pink streak, no eyeliner), alone, in a mall corridor holding up a concert ticket stub and grinning, bright overhead lights. An ordinary realistic snapshot taken in 2006 on a cheap compact digital camera, plain clean image quality."
+        "prompt": "Danielle (the same girl all through this chat) walking Owen (Danielle's little brother, a skinny 9-year-old boy with messy light-brown hair and a gap in his front teeth) to school on an autumn sidewalk, his dinosaur backpack bouncing, leaves on the ground, both looking back at the camera. An ordinary realistic snapshot taken in 2006 on a cheap compact digital camera, plain clean image quality."
       }
     }
   },
@@ -281,35 +143,15 @@
     "slots": {
       "top-left": {
         "repo": "last-login",
-        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/dani-warped-lawn.jpg",
-        "filename": "dani-warped-lawn.jpg",
-        "aspect": "1:1",
-        "width": 1024,
-        "height": 1024,
-        "tag": "GEMINI_PRO_ONLY",
-        "prompt": "Danielle (the same girl as in the earlier grids), on a sunny festival lawn in summer, sunburned shoulders, a paper wristband, a t-shirt printed with \"FALL OUT BOY\", tents and crowds behind her. An ordinary realistic snapshot taken in 2006 on a cheap compact digital camera, plain clean image quality."
-      },
-      "top-right": {
-        "repo": "last-login",
-        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/dani-walk-to-school.jpg",
-        "filename": "dani-walk-to-school.jpg",
-        "aspect": "1:1",
-        "width": 1024,
-        "height": 1024,
-        "tag": "GEMINI_PRO_ONLY",
-        "prompt": "Danielle (the same girl as in the earlier grids) walking Owen (Danielle's little brother, a skinny 9-year-old boy with messy light-brown hair and a gap in his front teeth) to school on an autumn sidewalk, his dinosaur backpack bouncing, leaves on the ground, both looking back at the camera. An ordinary realistic snapshot taken in 2006 on a cheap compact digital camera, plain clean image quality."
-      },
-      "bottom-left": {
-        "repo": "last-login",
         "output_path": "/Users/trose/Developer/last-login/art/gemini-in/dani-lake-dock.jpg",
         "filename": "dani-lake-dock.jpg",
         "aspect": "1:1",
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "Danielle (the same girl as in the earlier grids), in her starry black hoodie, sitting at the end of a wooden dock on a small lake at sunset, knees pulled up, looking back over her shoulder. An ordinary realistic snapshot taken in 2006 on a cheap compact digital camera, plain clean image quality."
+        "prompt": "Danielle (the same girl all through this chat), in her starry black hoodie, sitting at the end of a wooden dock on a small lake at sunset, knees pulled up, looking back over her shoulder. An ordinary realistic snapshot taken in 2006 on a cheap compact digital camera, plain clean image quality."
       },
-      "bottom-right": {
+      "top-right": {
         "repo": "last-login",
         "output_path": "/Users/trose/Developer/last-login/art/gemini-in/dani-cereal-face.jpg",
         "filename": "dani-cereal-face.jpg",
@@ -317,7 +159,27 @@
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "Danielle (the same girl as in the earlier grids), at a kitchen table early in the morning with bedhead and yesterday's eyeliner smudged, a bowl of cereal, pulling a face at the camera. An ordinary realistic snapshot taken in 2006 on a cheap compact digital camera, plain clean image quality."
+        "prompt": "Danielle (the same girl all through this chat), at a kitchen table early in the morning with bedhead and yesterday's eyeliner smudged, a bowl of cereal, pulling a face at the camera. An ordinary realistic snapshot taken in 2006 on a cheap compact digital camera, plain clean image quality."
+      },
+      "bottom-left": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/dani-mari-bus.jpg",
+        "filename": "dani-mari-bus.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "Danielle (the same girl all through this chat) and Mari (Danielle's best friend, a 15-year-old girl with warm brown skin, long dark wavy hair, a big pink hair bow, braces on her teeth and a bright yellow top. She looks nothing like Danielle: no bangs, no pink streak, no eyeliner) squeezed into one school bus seat, sharing a pair of earbuds, a fogged window beside them. An ordinary realistic snapshot taken in 2006 on a cheap compact digital camera, plain clean image quality."
+      },
+      "bottom-right": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/dani-rink-skates.jpg",
+        "filename": "dani-rink-skates.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "Danielle (the same girl all through this chat), on a carpeted bench at a roller rink lacing up tan rental skates, rink lights blurred behind her. An ordinary realistic snapshot taken in 2006 on a cheap compact digital camera, plain clean image quality."
       }
     }
   },
@@ -373,13 +235,13 @@
     "slots": {
       "top-left": {
         "repo": "last-login",
-        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/brynn-coontails.jpg",
-        "filename": "brynn-coontails.jpg",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/brynn-rink.jpg",
+        "filename": "brynn-rink.jpg",
         "aspect": "1:1",
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "A high-angle selfie, seen from the camera's own point of view. The camera is far above her head in her own outstretched hand, pointing straight down at her face, so she looks up into the lens with her chin tucked and eyes wide, her face big in the middle of the photo and her shoulders and the room falling away below. The photo is what the camera sees, not a photo of someone taking a selfie: there is no camera, phone or hand holding a camera anywhere in the photo. Brynn, a 16-year-old girl with olive skin, a long narrow face, dark brown eyes, teased black hair with a big crown, blonde-and-black raccoon-striped coontail extensions, two snakebite lip rings and a hot-pink bow. An ordinary realistic snapshot taken in 2006 on a cheap compact digital camera, plain clean image quality."
+        "prompt": "Brynn, a 16-year-old girl with olive skin, a long narrow face, dark brown eyes, teased black hair with a big crown, blonde-and-black raccoon-striped coontail extensions, two snakebite lip rings and a hot-pink bow, on a bench at a roller rink lacing up rental skates, rink lights blurred behind her. An ordinary realistic snapshot taken in 2006 on a cheap compact digital camera, plain clean image quality."
       },
       "top-right": {
         "repo": "last-login",
@@ -1267,13 +1129,13 @@
       },
       "bottom-left": {
         "repo": "last-login",
-        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/prop-bows.jpg",
-        "filename": "prop-bows.jpg",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/prop-cd-stack.jpg",
+        "filename": "prop-cd-stack.jpg",
         "aspect": "1:1",
         "width": 1024,
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
-        "prompt": "Hair bows, a black-and-blonde striped coontail extension and a skull nail polish bottle on a checkerboard floor. An ordinary realistic snapshot taken in 2006 on a cheap compact digital camera, plain clean image quality."
+        "prompt": "A stack of burned CDs in clear cases with hand-drawn covers and no readable words, on a bedroom floor. An ordinary realistic snapshot taken in 2006 on a cheap compact digital camera, plain clean image quality."
       },
       "bottom-right": {
         "repo": "last-login",
@@ -3308,6 +3170,190 @@
         "height": 1024,
         "tag": "GEMINI_PRO_ONLY",
         "prompt": "Tanner, the same person as in the top-left photo, in his bedroom with a ceiling of glow-in-the-dark stars. An ordinary realistic snapshot taken in 2006 on a cheap compact digital camera, plain clean image quality."
+      }
+    }
+  },
+  {
+    "grid_id": "grid-mari-1",
+    "aspect": "1:1",
+    "slots": {
+      "top-left": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/mari-sleepover.jpg",
+        "filename": "mari-sleepover.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "Kept from the first prompt file."
+      },
+      "top-right": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/mari-backstage.jpg",
+        "filename": "mari-backstage.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "Kept from the first prompt file."
+      },
+      "bottom-left": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/mari-peace.jpg",
+        "filename": "mari-peace.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "Kept from the first prompt file."
+      },
+      "bottom-right": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/mari-mall.jpg",
+        "filename": "mari-mall.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "Kept from the first prompt file."
+      }
+    }
+  },
+  {
+    "grid_id": "grid-selfie-1",
+    "aspect": "1:1",
+    "slots": {
+      "top-left": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/dani-high-angle.jpg",
+        "filename": "dani-high-angle.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "Kept from the first prompt file."
+      },
+      "top-right": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/mari-high-angle.jpg",
+        "filename": "mari-high-angle.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "Kept from the first prompt file."
+      },
+      "bottom-left": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/brynn-coontails.jpg",
+        "filename": "brynn-coontails.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "Kept from the first prompt file."
+      },
+      "bottom-right": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/prop-bows.jpg",
+        "filename": "prop-bows.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "Kept from the first prompt file."
+      }
+    }
+  },
+  {
+    "grid_id": "grid-dani-1",
+    "aspect": "1:1",
+    "slots": {
+      "top-left": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/dani-myspace-angle.jpg",
+        "filename": "dani-myspace-angle.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "Kept from the first prompt file."
+      },
+      "top-right": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/dani-mirror-belt.jpg",
+        "filename": "dani-mirror-belt.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "Kept from the first prompt file."
+      },
+      "bottom-left": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/dani-frosty-barn.jpg",
+        "filename": "dani-frosty-barn.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "Kept from the first prompt file."
+      },
+      "bottom-right": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/dani-bedroom-bed.jpg",
+        "filename": "dani-bedroom-bed.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "Kept from the first prompt file."
+      }
+    }
+  },
+  {
+    "grid_id": "grid-dani-2",
+    "aspect": "1:1",
+    "slots": {
+      "top-left": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/dani-converse-stars.jpg",
+        "filename": "dani-converse-stars.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "Kept from the first prompt file."
+      },
+      "top-right": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/dani-skateland-front-row.jpg",
+        "filename": "dani-skateland-front-row.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "Kept from the first prompt file."
+      },
+      "bottom-left": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/dani-floor-flyer.jpg",
+        "filename": "dani-floor-flyer.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "Kept from the first prompt file."
+      },
+      "bottom-right": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/dani-desk-crt.jpg",
+        "filename": "dani-desk-crt.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "Kept from the first prompt file."
       }
     }
   }

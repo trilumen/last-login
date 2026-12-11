@@ -57,9 +57,9 @@ def mirror(pron="her"):
 # ---------------------------------------------------------------------------
 # Cast. Each chat's first message lists the people in it so faces stay fixed.
 # ---------------------------------------------------------------------------
-DANI = ("Danielle (Dani), a 16-year-old girl with pale skin, a round face, light freckles across her nose, "
-        "jet-black hair with long side-swept bangs over her left eye and one hot-pink streak, and heavy black eyeliner")
-DANI_SHORT = "Danielle (the same girl as in the earlier grids)"
+DANI = ("Danielle (Dani), a 16-year-old girl with pale skin, jet-black side-swept bangs covering one eye, a single "
+        "hot-pink streak, heavy black eyeliner and two snakebite lip rings")
+DANI_SHORT = "Danielle (the same girl all through this chat)"
 OWEN = "Owen (Danielle's little brother, a skinny 9-year-old boy with messy light-brown hair and a gap in his front teeth)"
 MARI = ("Mari (Danielle's best friend, a 15-year-old girl with warm brown skin, long dark wavy hair, a big pink hair bow, "
         "braces on her teeth and a bright yellow top. She looks nothing like Danielle: no bangs, no pink streak, no eyeliner)")
@@ -108,18 +108,6 @@ DANI_CHAT = {
     ],
     "cast": [DANI, OWEN, MARI, LINDA, GARY],
     "grids": [
-        ("v2-dani-1", [
-            p("dani-myspace-angle", f"{DANI}, in a black zip hoodie with silver sharpie stars on the sleeves. Christmas lights on the wall behind her, and band flyers taped up, the biggest one reading \"HAWTHORNE HEIGHTS\". A small smirk, eyes up at the lens. {selfie()}"),
-            p("dani-mirror-belt", f"{DANI}, in a Taking Back Sunday t-shirt, black skinny jeans and a white studded belt, standing in her cluttered bedroom. {mirror()}"),
-            p("dani-desk-crt", f"{DANI}, sitting at a cluttered desk in front of a beige CRT computer whose screen glows pink and black, marker caps scattered around, turning to look back at the camera over her shoulder."),
-            p("dani-bedroom-bed", f"{DANI}, sitting cross-legged on her twin bed tuning a black bass guitar, a poster printed with \"SENSES FAIL\" and a corkboard of photo-booth strips on the wall behind her."),
-        ]),
-        ("v2-dani-2", [
-            p("dani-high-angle", f"{DANI_SHORT}, in a To Write Love on Her Arms t-shirt and a studded belt, lip rings in. {selfie()}"),
-            p("dani-converse-stars", f"{DANI_SHORT}, sitting on bedroom carpet with one black Converse sneaker in her lap, drawing small black ink stars onto its white rubber toe cap with a pen. The stars are on the shoe, never on skin."),
-            p("dani-frosty-barn", f"{DANI_SHORT}, behind the counter of a small-town walk-up ice cream stand at dusk, wearing a paper visor over her bangs, holding out a chocolate-dipped cone."),
-            p("dani-skateland-front-row", f"{DANI_SHORT}, in an Underoath t-shirt, standing in the front row of an all-ages show inside a roller rink, colored rink lights overhead, her whole body in frame."),
-        ]),
         ("v2-dani-3", [
             p("dani-owen-photobooth", f"A mall photo-booth strip of four small frames pinned to a corkboard. In every frame {DANI_SHORT} and {OWEN} squeeze into the booth making silly faces. The strip is the subject of the photo."),
             p("owen-9th-birthday", f"{OWEN}, in a green dinosaur hoodie, blowing out nine candles on a homemade dinosaur-shaped cake at a kitchen table, {DANI_SHORT} leaning in beside him laughing."),
@@ -133,22 +121,16 @@ DANI_CHAT = {
             p("owen-costume-tail", f"{OWEN}, in a living room, turning around to show off the stuffed felt tail of his homemade t-rex hoodie, looking back at the camera."),
         ]),
         ("v2-dani-4", [
-            p("mari-sleepover", f"A sleepover on a bedroom floor with sleeping bags and christmas lights. {DANI_SHORT} and {MARI} sit side by side making peace signs, flash photo."),
             p("christmas-2005", f"A living room on Christmas morning 2005 in front of a decorated tree, the last photo with all four of them on a couch, smiling at the camera: {DANI_SHORT}, a year younger, in a Hawthorne Heights hoodie; {OWEN}, at 8, holding a toy dinosaur; {LINDA}; and {GARY}."),
-            p("dani-floor-flyer", "No people. A hand-drawn show flyer lying crooked on bedroom carpet: black ink stars, a roller skate and a doodled lighthouse, with the lettering just soft scribbles you cannot read. A small silver digital camera beside it and the toes of black Converse at the edge of the frame."),
             p("dani-mall-fountain", f"{DANI_SHORT} and {MARI} sitting on the edge of a mall fountain, both holding orange smoothies, a Hot Topic storefront blurred behind them."),
-        ]),
-        ("v2-mari-1", [
-            p("mari-high-angle", f"{MARI}, alone, with checkered Converse and a silver Razr flip phone in her other hand. {selfie()} Danielle is not in this grid."),
-            p("mari-backstage", f"{MARI}, alone, in a bright hallway behind the stage at a roller rink, holding up a laminated all-ages show pass and smiling, a few band members carrying amps far down the hallway behind her."),
-            p("mari-peace", f"{MARI}, alone, sitting on a bedroom floor among sleeping bags, making a peace sign, flash photo."),
-            p("mari-mall", f"{MARI}, alone, in a mall corridor holding up a concert ticket stub and grinning, bright overhead lights."),
-        ]),
-        ("v2-dani-5", [
             p("dani-warped-lawn", f"{DANI_SHORT}, on a sunny festival lawn in summer, sunburned shoulders, a paper wristband, a Fall Out Boy t-shirt, tents and crowds behind her."),
             p("dani-walk-to-school", f"{DANI_SHORT} walking {OWEN} to school on an autumn sidewalk, his dinosaur backpack bouncing, leaves on the ground, both looking back at the camera."),
+        ]),
+        ("v2-dani-5", [
             p("dani-lake-dock", f"{DANI_SHORT}, in her starry black hoodie, sitting at the end of a wooden dock on a small lake at sunset, knees pulled up, looking back over her shoulder."),
             p("dani-cereal-face", f"{DANI_SHORT}, at a kitchen table early in the morning with bedhead and yesterday's eyeliner smudged, a bowl of cereal, pulling a face at the camera."),
+            p("dani-mari-bus", f"{DANI_SHORT} and {MARI} squeezed into one school bus seat, sharing a pair of earbuds, a fogged window beside them."),
+            p("dani-rink-skates", f"{DANI_SHORT}, on a carpeted bench at a roller rink lacing up tan rental skates, rink lights blurred behind her."),
         ]),
         ("v2-family-1", [
             p("maple-house", "No people. A modest two-story house on a maple-lined street in a small Ohio town, late afternoon, the porch light on, a front door and a mailbox."),
@@ -161,7 +143,7 @@ DANI_CHAT = {
 
 SIDE_CHATS = [
     {"name": "Brynn", "cast": [BRYNN], "grids": [("v2-brynn-1", [
-        p("brynn-coontails", f"{BRYNN}. {selfie()}"),
+        p("brynn-rink", f"{BRYNN}, on a bench at a roller rink lacing up rental skates, rink lights blurred behind her."),
         p("brynn-glamour", f"{BRYNN}, in a bathroom with harsh bulb lights, fixing her teased hair with one hand. {mirror()}"),
         p("brynn-group", f"{BRYNN} in the middle of three friends in a roller-rink parking lot at night, flash photo. Her friends are a short boy in a striped hoodie, a girl with a blond bob in a t-shirt reading \"MY CHEMICAL ROMANCE\", and a tall boy with a black fringe in a t-shirt reading \"THE USED\"."),
         p("brynn-belt", f"{BRYNN}, standing in a mall atrium in an Escape the Fate t-shirt and a wide white studded belt, hand on her hip."),
@@ -302,7 +284,7 @@ SIDE_CHATS = [
         ("v2-props-2", [
             p("prop-nano", "A silver second-generation iPod nano and tangled white earbuds on a desk."),
             p("prop-converse", "A pair of black canvas Converse on bedroom carpet, small hand-drawn black ink stars on the white toe caps, next to checkered slip-ons."),
-            p("prop-bows", "Hair bows, a black-and-blonde striped coontail extension and a skull nail polish bottle on a checkerboard floor."),
+            p("prop-cd-stack", "A stack of burned CDs in clear cases with hand-drawn covers and no readable words, on a bedroom floor."),
             p("prop-mint-tin", "A small dented metal mint tin on a nightstand, a strip of masking tape on the lid with no writing on it."),
         ]),
     ]},
@@ -481,6 +463,15 @@ for n, group in enumerate(CROWD, 1):
     })
 
 CHATS = [DANI_CHAT] + SIDE_CHATS + CROWD_CHATS
+
+# Grids Tom made from the first prompt file and is keeping. They slice with their
+# old ids and slot order; nobody pastes them again.
+KEPT = [
+    ("grid-mari-1", ["mari-sleepover", "mari-backstage", "mari-peace", "mari-mall"]),
+    ("grid-selfie-1", ["dani-high-angle", "mari-high-angle", "brynn-coontails", "prop-bows"]),
+    ("grid-dani-1", ["dani-myspace-angle", "dani-mirror-belt", "dani-frosty-barn", "dani-bedroom-bed"]),
+    ("grid-dani-2", ["dani-converse-stars", "dani-skateland-front-row", "dani-floor-flyer", "dani-desk-crt"]),
+]
 POSITIONS = ["top-left", "top-right", "bottom-left", "bottom-right"]
 
 
@@ -549,6 +540,10 @@ def main():
         f"#     python3 ../joist/scripts/gemini_grid_helper.py --index scripts/grid_index.json --slice {GRID_FOLDER}",
         "#     npm run art",
         "# The wallpaper (art/gemini-in/wallpaper-hills.jpg) is separate and already done.",
+        "#",
+        "# Already made and kept (do not paste these again). Put their saved files in the same folder",
+        "# with their old names and the slicer cuts them too: "
+        + ", ".join(f"{g}.png" for g, _ in KEPT) + ".",
         "",
     ]
     index, keys, rows = [], set(), []
@@ -579,6 +574,17 @@ def main():
                 }
                 rows.append((chat["name"], gid, key))
             index.append({"grid_id": gid, "aspect": "1:1", "slots": slots})
+
+    for gid, kept in KEPT:
+        slots = {}
+        for pos, key in zip(POSITIONS, kept):
+            assert key not in keys, f"kept key {key} is also in a new grid"
+            keys.add(key)
+            slots[pos] = {"repo": "last-login", "output_path": f"{MAC_OUT}/{key}.jpg", "filename": f"{key}.jpg",
+                          "aspect": "1:1", "width": SIZE, "height": SIZE, "tag": "GEMINI_PRO_ONLY",
+                          "prompt": "Kept from the first prompt file."}
+            rows.append(("Kept from the first prompts", gid, key))
+        index.append({"grid_id": gid, "aspect": "1:1", "slots": slots})
 
     missing = sorted(k for k in used if k not in keys and k != "wallpaper-hills")
     if missing:
