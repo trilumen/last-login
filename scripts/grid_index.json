@@ -184,6 +184,52 @@
     }
   },
   {
+    "grid_id": "v2-mari-2",
+    "aspect": "1:1",
+    "slots": {
+      "top-left": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/mari-mirror.jpg",
+        "filename": "mari-mirror.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "Mari (Danielle's best friend, a 15-year-old girl with warm brown skin, long straight dark hair, a friendly round face and a big smile. She looks nothing like Danielle: no bangs, no pink streak, no heavy eyeliner, no lip rings), alone, in a black band hoodie and a bow, in a bedroom full of posters. This is a mirror selfie: she faces the mirror and the small silver camera shows only in the reflection, held at chest height so it does not cover her face. Danielle is not in this grid. An ordinary realistic snapshot taken in 2006 on a cheap compact digital camera, plain clean image quality."
+      },
+      "top-right": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/mari-rink-skating.jpg",
+        "filename": "mari-rink-skating.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "Mari (Danielle's best friend, a 15-year-old girl with warm brown skin, long straight dark hair, a friendly round face and a big smile. She looks nothing like Danielle: no bangs, no pink streak, no heavy eyeliner, no lip rings), alone, skating at a roller rink under colored lights, laughing, arms out for balance. An ordinary realistic snapshot taken in 2006 on a cheap compact digital camera, plain clean image quality."
+      },
+      "bottom-left": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/mari-locker.jpg",
+        "filename": "mari-locker.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "Mari (Danielle's best friend, a 15-year-old girl with warm brown skin, long straight dark hair, a friendly round face and a big smile. She looks nothing like Danielle: no bangs, no pink streak, no heavy eyeliner, no lip rings), alone, at her school locker with a photo-booth strip taped inside the door, turning to grin at the camera. An ordinary realistic snapshot taken in 2006 on a cheap compact digital camera, plain clean image quality."
+      },
+      "bottom-right": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/mari-porch-swing.jpg",
+        "filename": "mari-porch-swing.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "Mari (Danielle's best friend, a 15-year-old girl with warm brown skin, long straight dark hair, a friendly round face and a big smile. She looks nothing like Danielle: no bangs, no pink streak, no heavy eyeliner, no lip rings), alone, on a front porch swing on a summer evening with a portable CD player and headphones. An ordinary realistic snapshot taken in 2006 on a cheap compact digital camera, plain clean image quality."
+      }
+    }
+  },
+  {
     "grid_id": "v2-family-1",
     "aspect": "1:1",
     "slots": {

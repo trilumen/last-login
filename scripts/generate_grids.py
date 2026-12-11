@@ -133,6 +133,12 @@ DANI_CHAT = {
             p("dani-mari-bus", f"{DANI_SHORT} and {MARI} squeezed into one school bus seat, sharing a pair of earbuds, a fogged window beside them."),
             p("dani-rink-skates", f"{DANI_SHORT}, on a carpeted bench at a roller rink lacing up tan rental skates, rink lights blurred behind her."),
         ]),
+        ("v2-mari-2", [
+            p("mari-mirror", f"{MARI}, alone, in a black band hoodie and a bow, in a bedroom full of posters. {mirror()} Danielle is not in this grid."),
+            p("mari-rink-skating", f"{MARI}, alone, skating at a roller rink under colored lights, laughing, arms out for balance."),
+            p("mari-locker", f"{MARI}, alone, at her school locker with a photo-booth strip taped inside the door, turning to grin at the camera."),
+            p("mari-porch-swing", f"{MARI}, alone, on a front porch swing on a summer evening with a portable CD player and headphones."),
+        ]),
         ("v2-family-1", [
             p("maple-house", "No people. A modest two-story house on a maple-lined street in a small Ohio town, late afternoon, the porch light on, a front door and a mailbox."),
             p("mom-scrubs", f"{LINDA}, at a kitchen table after a night shift in blue hospital scrubs, a coffee mug in both hands, a dark window behind her. Danielle is not in this photo."),
