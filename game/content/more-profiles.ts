@@ -1,0 +1,133 @@
+import type { Profile } from './types';
+
+const basic = { bg: '#fff', tile: '#fff', accent: '#003399', text: '#000', link: '#003399' };
+
+function page(p: Pick<Profile, 'id' | 'display' | 'headline' | 'about' | 'location'> & Partial<Profile>): Profile {
+  return {
+    mood: 'online',
+    music: 'a song the player can no longer find',
+    songAvailable: false,
+    layout: basic,
+    comments: p.comments ?? [],
+    photos: p.photos ?? [],
+    critical: false,
+    ...p,
+  };
+}
+
+/** Named people from the bible who are not already a full profile, plus the flavor cast. */
+export const MORE_PROFILES: Profile[] = [
+  page({
+    id: 'debkowalski',
+    display: 'Deb K.',
+    headline: 'porch light neighbor',
+    location: 'Maple Street',
+    about: 'Next door. She told an officer about a silver car at the end of the street after midnight. He said it was nothing. She wrote it on her page anyway, in Oct 2006, because nobody wrote it down at the station.',
+    comments: [{ id: 'deb1', authorId: 'danirawrrr', when: 'Oct 14, 2006', text: 'thx for the add mrs k. if anybody asks, the porch light was on a timer. that part is true.' }],
+    photos: [{ id: 'deb', art: 'll/maple-house', caption: 'the end of the street', camera: 'digicam', stamp: '10 14 06' }],
+    critical: true,
+  }),
+  page({
+    id: 'natefiore',
+    display: 'nate',
+    headline: 'leave the porchlight on',
+    location: 'Wren Lake, Ohio',
+    about: 'Vocals, The Lamplight Effect. In January 2007 he posts that Jared wrote one more song and will not say who it is for.',
+    comments: [{ id: 'n1', authorId: 'jaredhitsthings', when: 'Jan 2007', text: 'dont put my name on the new one. she can find it if she wants. im not a monster. ask her.' }],
+    photos: [{ id: 'n', art: 'll/lamplight-vfw-nate', caption: 'vfw', camera: 'digicam', stamp: '08 01 06' }],
+    critical: true,
+  }),
+  page({
+    id: 'scootackerman',
+    display: 'scoot',
+    headline: 'bass',
+    location: 'Wren Lake, Ohio',
+    about: 'Bass, The Lamplight Effect. The band broke up in 2008 after the thing with Jared. Scoot still will not say what the thing was. He was not in the car.',
+    photos: [{ id: 'sc', art: 'll/lamplight-bass', caption: 'bass', camera: 'digicam', stamp: '06 18 06' }],
+  }),
+  page({
+    id: 'skatelandwren',
+    display: 'Skateland',
+    headline: 'no moshing on the rink',
+    location: 'Wren Lake, Ohio',
+    about: 'All-ages on Fridays. The calendar in the office has Oct 13 circled in marker. Doors 7. Six bucks.',
+    photos: [{ id: 'sk', art: 'll/sadie-rink', caption: 'friday', camera: 'digicam', stamp: '10 13 06', quirks: ['motion-blur'] }],
+  }),
+  page({
+    id: 'surveykid06',
+    display: 'ashley does surveys',
+    headline: 'repost or ur a poser',
+    location: 'Wren Lake, Ohio',
+    about: 'Reposts every survey. One of them, "100 things about my best friend," includes a password her friend used for LiveDiary. Owen does not use it. He notices the habit. 2006 put secrets in public on purpose.',
+    comments: [{ id: 'sv', authorId: 'danirawrrr', when: 'Oct 8, 2006', text: 'thx for the add. i am not doing the survey. my answers are already too loud.' }],
+    photos: [{ id: 'sv', art: 'll/prop-sidekick', caption: 'her sidekick', camera: 'digicam', stamp: '10 08 06' }],
+  }),
+  page({
+    id: 'wrenlakeyouth',
+    display: 'Wren Lake Youth',
+    headline: 'prayer chain',
+    location: 'Wren Lake, Ohio',
+    about: 'A prayer chain from October 2006 asks the town to bring Danielle home. A later edit takes her name out and leaves the date. Nobody explains the edit.',
+    photos: [{ id: 'yg', art: 'll/maple-house', caption: 'the church lot', camera: 'digicam', stamp: '10 20 06' }],
+  }),
+  page({
+    id: 'gothleft',
+    display: 'raven',
+    headline: 'we broke up in the comments',
+    location: 'Wren Lake, Ohio',
+    about: 'One half of the couple who broke up in public. The comments are the whole argument. It has nothing to do with Dani except that the town watched all of it the same way.',
+    comments: [{ id: 'g1', authorId: 'gothright', when: 'Oct 2, 2006', text: 'u can have the belt. i want the cds. dont comment on her page about us.' }],
+    photos: [{ id: 'g', art: 'll/brynn-belt', caption: 'the belt in question', camera: 'digicam', stamp: '10 02 06' }],
+  }),
+  page({
+    id: 'gothright',
+    display: 'vesper',
+    headline: 'the cds are mine',
+    location: 'Wren Lake, Ohio',
+    about: 'The other half. Still online. Still mad about a burned CD-R.',
+    comments: [{ id: 'g2', authorId: 'gothleft', when: 'Oct 2, 2006', text: 'thx for the add and also we are done. this is the official post.' }],
+    photos: [{ id: 'g2', art: 'll/prop-belt', caption: 'not the same belt', camera: 'digicam', stamp: '10 02 06' }],
+  }),
+  page({
+    id: 'pixelwitchlayouts',
+    display: 'pixelwitch',
+    headline: 'layouts. i will know if u crop my credit.',
+    location: 'columbus',
+    about: 'Fought Tess in the comments over who drew Dani\'s star background. Apologized in November. The apology is longer than the fight, which is how you know it was 2006.',
+    comments: [
+      { id: 'pw1', authorId: 'tesslayouts', when: 'Oct 5, 2006', text: 'those stars are mine. take the credit off or i will comment on every picture.' },
+      { id: 'pw2', authorId: 'pixelwitchlayouts', when: 'Nov 2, 2006', text: 'ok i was wrong. dani drew the stars. i am sorry. i left the comment up so i have to look at it.' },
+    ],
+    photos: [{ id: 'pw', art: 'll/prop-skull-polish', caption: 'desk', camera: 'digicam', stamp: '10 05 06' }],
+  }),
+  page({
+    id: 'rawrqueen',
+    display: 'xXrawrqueenXx',
+    headline: 'pc4pc or dont bother',
+    location: 'the internet',
+    friendCount: 184220,
+    about: 'Invented. Famous on OurSpace the way a glitter gif was famous. Dani idolizes the angle, not the person. There is no case here. There is a lot of eyeliner.',
+    photos: [{ id: 'rq', art: 'll/rawrqueen-angle', caption: 'the angle', camera: 'digicam', stamp: '06 01 06', quirks: ['no-stamp'] }],
+    layout: { ...basic, style: 'html', theme: 'stars', contact: 'bat-heart' },
+  }),
+  page({
+    id: 'sceneking',
+    display: 'scene king',
+    headline: 'snakebites',
+    location: 'the internet',
+    friendCount: 90211,
+    about: 'Invented. The boy half of the famous pages. Not from Wren Lake. Not in the car.',
+    photos: [{ id: 'skn', art: 'll/sceneking-angle', caption: 'famous', camera: 'digicam', quirks: ['no-stamp'] }],
+    layout: { ...basic, style: 'html', theme: 'checker' },
+  }),
+  page({
+    id: 'glittergutz',
+    display: 'glitter gutz',
+    headline: 'bows',
+    location: 'the internet',
+    friendCount: 64002,
+    about: 'Invented. The third famous page. Dani has the bows in a prop photo and never says she copied them. She copied them.',
+    photos: [{ id: 'gg', art: 'll/glittergutz-angle', caption: 'bows', camera: 'digicam', quirks: ['no-stamp'] }],
+    layout: { ...basic, style: 'html', theme: 'leopard' },
+  }),
+];

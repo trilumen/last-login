@@ -1,0 +1,186 @@
+# Last Login: Gemini 2x2 grid prompts
+# Save each image as <grid_id>.png, then from the game folder run:
+# python3 ../joist/scripts/gemini_grid_helper.py --index art/prompts/last_login_grid_index.json --slice ~/Downloads/last-login-grids
+# Art is plain and clean. The game adds the digicam, Razr, webcam, disposable, and photobooth looks.
+
+================================================================================
+GRID: ll-dani-01  |  Aspect: 1:1  |  Save as: ll-dani-01.png  |  Dani
+  - top-left     -> [last-login] ll-dani-myspace-angle.jpg (1024x1024)
+  - top-right    -> [last-login] ll-dani-mirror.jpg (1024x1024)
+  - bottom-left  -> [last-login] ll-dani-stars-shoes.jpg (1024x1024)
+  - bottom-right -> [last-login] ll-dani-frosty.jpg (1024x1024)
+--------------------------------------------------------------------------------
+Create a square 1:1 image divided edge-to-edge into a clean 2x2 grid of four touching separate panels with clean plain edges. Frame every panel from a pulled-back medium distance so each complete subject fits comfortably inside its panel with generous breathing room and clear margin along all four panel edges.
+In the top-left panel: Danielle, a 16-year-old girl with straight dark hair, side-swept bangs, heavy black eyeliner, a black hoodie over a dark shirt with an abstract mark, and sharpie stars drawn on black canvas sneakers. She holds a small silver digicam high, a MySpace-angle selfie in a bedroom with christmas lights and band flyers whose marks are abstract. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
+In the top-right panel: Danielle, a 16-year-old girl with straight dark hair, side-swept bangs, heavy black eyeliner, a black hoodie over a dark shirt with an abstract mark, and sharpie stars drawn on black canvas sneakers. A mirror selfie in a bedroom, the digicam visible in the reflection, a studded belt, the mirror frame plain. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
+In the bottom-left panel: Danielle, a 16-year-old girl with straight dark hair, side-swept bangs, heavy black eyeliner, a black hoodie over a dark shirt with an abstract mark, and sharpie stars drawn on black canvas sneakers. Sitting on a bedroom floor drawing sharpie stars onto black canvas sneakers, the pen in her hand, carpet around her. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
+In the bottom-right panel: Danielle, a 16-year-old girl with straight dark hair, side-swept bangs, heavy black eyeliner, a black hoodie over a dark shirt with an abstract mark, and sharpie stars drawn on black canvas sneakers. Behind the counter of a small-town ice cream stand, a plain visor, a dipped cone, summer evening light. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
+
+================================================================================
+GRID: ll-dani-02  |  Aspect: 1:1  |  Save as: ll-dani-02.png  |  Dani
+  - top-left     -> [last-login] ll-dani-skateland.jpg (1024x1024)
+  - top-right    -> [last-login] ll-flyer-on-floor.jpg (1024x1024)
+  - bottom-left  -> [last-login] ll-dani-bass.jpg (1024x1024)
+  - bottom-right -> [last-login] ll-dani-desk.jpg (1024x1024)
+--------------------------------------------------------------------------------
+Create a square 1:1 image divided edge-to-edge into a clean 2x2 grid of four touching separate panels with clean plain edges. Frame every panel from a pulled-back medium distance so each complete subject fits comfortably inside its panel with generous breathing room and clear margin along all four panel edges.
+In the top-left panel: Danielle, a 16-year-old girl with straight dark hair, side-swept bangs, heavy black eyeliner, a black hoodie over a dark shirt with an abstract mark, and sharpie stars drawn on black canvas sneakers. Standing in the front row of an all-ages show at a roller rink, pulled back so her whole figure fits, overhead rink lights. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
+In the top-right panel: Danielle, a 16-year-old girl with straight dark hair, side-swept bangs, heavy black eyeliner, a black hoodie over a dark shirt with an abstract mark, and sharpie stars drawn on black canvas sneakers. A crooked sheet of paper covered in marker stars lying on bedroom carpet, the marks abstract, a silver digicam beside it. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
+In the bottom-left panel: Danielle, a 16-year-old girl with straight dark hair, side-swept bangs, heavy black eyeliner, a black hoodie over a dark shirt with an abstract mark, and sharpie stars drawn on black canvas sneakers. Sitting on a twin bed holding a bass guitar she holds the bass the way someone holds a prop, band posters with abstract marks behind her. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
+In the bottom-right panel: Danielle, a 16-year-old girl with straight dark hair, side-swept bangs, heavy black eyeliner, a black hoodie over a dark shirt with an abstract mark, and sharpie stars drawn on black canvas sneakers. At a cluttered desk coding a webpage on a beige CRT, the screen a wash of pink and black letters dissolved into pink and black color, sharpie caps everywhere. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
+
+================================================================================
+GRID: ll-pair-01  |  Aspect: 1:1  |  Save as: ll-pair-01.png  |  Dani and Owen
+  - top-left     -> [last-login] ll-photobooth-strip.jpg (1024x1024)
+  - top-right    -> [last-login] ll-dino-cake.jpg (1024x1024)
+  - bottom-left  -> [last-login] ll-costumes.jpg (1024x1024)
+  - bottom-right -> [last-login] ll-couch-book.jpg (1024x1024)
+--------------------------------------------------------------------------------
+Create a square 1:1 image divided edge-to-edge into a clean 2x2 grid of four touching separate panels with clean plain edges. Frame every panel from a pulled-back medium distance so each complete subject fits comfortably inside its panel with generous breathing room and clear margin along all four panel edges.
+In the top-left panel: A mall photo-booth strip of four frames lying on a corkboard. In every frame Danielle, a 16-year-old girl with straight dark hair, side-swept bangs, heavy black eyeliner, a black hoodie over a dark shirt with an abstract mark, and sharpie stars drawn on black canvas sneakers. and Owen, a 9-year-old boy with a round face, short brown hair, and a green dinosaur hoodie. lean together. The strip is the subject, with cork around it. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
+In the top-right panel: Danielle, a 16-year-old girl with straight dark hair, side-swept bangs, heavy black eyeliner, a black hoodie over a dark shirt with an abstract mark, and sharpie stars drawn on black canvas sneakers. and Owen, a 9-year-old boy with a round face, short brown hair, and a green dinosaur hoodie. at a kitchen table with a dinosaur-shaped cake and nine candles, flash, both of them squinting. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
+In the bottom-left panel: Danielle, a 16-year-old girl with straight dark hair, side-swept bangs, heavy black eyeliner, a black hoodie over a dark shirt with an abstract mark, and sharpie stars drawn on black canvas sneakers. in a homemade triceratops costume sewn from blankets beside Owen, a 9-year-old boy with a round face, short brown hair, and a green dinosaur hoodie. in a t-rex hoodie, living-room carpet. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
+In the bottom-right panel: Danielle, a 16-year-old girl with straight dark hair, side-swept bangs, heavy black eyeliner, a black hoodie over a dark shirt with an abstract mark, and sharpie stars drawn on black canvas sneakers. asleep on a couch with a paperback whose cover is a blank cream field, Owen, a 9-year-old boy with a round face, short brown hair, and a green dinosaur hoodie. curled at the other end. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
+
+================================================================================
+GRID: ll-owen-2026  |  Aspect: 1:1  |  Save as: ll-owen-2026.png  |  Owen 2026
+  - top-left     -> [last-login] ll-littlest-rex.jpg (1024x1024)
+  - top-right    -> [last-login] ll-porch-light.jpg (1024x1024)
+  - bottom-left  -> [last-login] ll-lunchbox.jpg (1024x1024)
+  - bottom-right -> [last-login] ll-owen-teacher.jpg (1024x1024)
+--------------------------------------------------------------------------------
+Create a square 1:1 image divided edge-to-edge into a clean 2x2 grid of four touching separate panels with clean plain edges. Frame every panel from a pulled-back medium distance so each complete subject fits comfortably inside its panel with generous breathing room and clear margin along all four panel edges.
+In the top-left panel: A classroom shelf in a science room, a picture book standing among plastic dinosaurs, the cover a field of sharpie stars. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
+In the top-right panel: A small Ohio house at night, one porch light on, a timer glow, the street quiet, a plain front door. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
+In the bottom-left panel: An open childhood closet, a metal dinosaur lunchbox on the floor among sneakers, a dead flip phone beside it. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
+In the bottom-right panel: Owen at 29, a quiet man with short brown hair in a plain button shirt, a middle-school science teacher, standing at a lab table covered in paper dinosaurs, fluorescent classroom light. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
+
+================================================================================
+GRID: ll-mari  |  Aspect: 1:1  |  Save as: ll-mari.png  |  Mari
+  - top-left     -> [last-login] ll-mari-peace.jpg (1024x1024)
+  - top-right    -> [last-login] ll-mari-backstage.jpg (1024x1024)
+  - bottom-left  -> [last-login] ll-mari-sleepover.jpg (1024x1024)
+  - bottom-right -> [last-login] ll-mari-rink.jpg (1024x1024)
+--------------------------------------------------------------------------------
+Create a square 1:1 image divided edge-to-edge into a clean 2x2 grid of four touching separate panels with clean plain edges. Frame every panel from a pulled-back medium distance so each complete subject fits comfortably inside its panel with generous breathing room and clear margin along all four panel edges.
+In the top-left panel: Mari, a 15-year-old girl with long dark hair, warm brown skin, and a nervous smile, in a bright top and a studded belt. making a peace sign at a sleepover, flash, a friend just out of frame, a bedroom floor of blankets. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
+In the top-right panel: Mari, a 15-year-old girl with long dark hair, warm brown skin, and a nervous smile, in a bright top and a studded belt. looking uncomfortable in a backstage hallway, a taller man's arm entering the frame, her smile tight, harsh flash. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
+In the bottom-left panel: Mari, a 15-year-old girl with long dark hair, warm brown skin, and a nervous smile, in a bright top and a studded belt. and Danielle, a 16-year-old girl with straight dark hair, side-swept bangs, heavy black eyeliner, a black hoodie over a dark shirt with an abstract mark, and sharpie stars drawn on black canvas sneakers. on a bedroom floor sharing a bag of candy, both making peace signs, christmas lights. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
+In the bottom-right panel: Mari, a 15-year-old girl with long dark hair, warm brown skin, and a nervous smile, in a bright top and a studded belt. at a roller rink in a bright top, holding a blank ticket stub, overhead lights. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
+
+================================================================================
+GRID: ll-jared  |  Aspect: 1:1  |  Save as: ll-jared.png  |  Jared
+  - top-left     -> [last-login] ll-jared-drums.jpg (1024x1024)
+  - top-right    -> [last-login] ll-jared-car.jpg (1024x1024)
+  - bottom-left  -> [last-login] ll-jared-curb.jpg (1024x1024)
+  - bottom-right -> [last-login] ll-jared-later.jpg (1024x1024)
+--------------------------------------------------------------------------------
+Create a square 1:1 image divided edge-to-edge into a clean 2x2 grid of four touching separate panels with clean plain edges. Frame every panel from a pulled-back medium distance so each complete subject fits comfortably inside its panel with generous breathing room and clear margin along all four panel edges.
+In the top-left panel: Jared, a 19-year-old with sandy hair and a soft face, in a plain dark t-shirt, a college drummer. behind a drum kit on a roller-rink stage, sticks raised, all-ages crowd soft behind him. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
+In the top-right panel: A silver early-2000s sedan in a driveway, a star drawn in window marker on the rear glass, only that star. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
+In the bottom-left panel: Jared, a 19-year-old with sandy hair and a soft face, in a plain dark t-shirt, a college drummer. sitting on a curb with a paper cup of coffee, night, a venue door behind him. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
+In the bottom-right panel: Jared, a 19-year-old with sandy hair and a soft face, in a plain dark t-shirt, a college drummer. at 39, a carpenter in a work shirt, sitting in a truck, Pittsburgh winter light, hands quiet. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
+
+================================================================================
+GRID: ll-cody  |  Aspect: 1:1  |  Save as: ll-cody.png  |  Cody
+  - top-left     -> [last-login] ll-cody-camcorder.jpg (1024x1024)
+  - top-right    -> [last-login] ll-cody-filming.jpg (1024x1024)
+  - bottom-left  -> [last-login] ll-cody-hall.jpg (1024x1024)
+  - bottom-right -> [last-login] ll-cody-later.jpg (1024x1024)
+--------------------------------------------------------------------------------
+Create a square 1:1 image divided edge-to-edge into a clean 2x2 grid of four touching separate panels with clean plain edges. Frame every panel from a pulled-back medium distance so each complete subject fits comfortably inside its panel with generous breathing room and clear margin along all four panel edges.
+In the top-left panel: Cody, a 17-year-old with black hair and a camcorder, a film kid in a yellow and black jacket in a plain yellow and black jacket. holding a camcorder pointed at the viewer, a slight grin, a basement behind him. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
+In the top-right panel: Cody, a 17-year-old with black hair and a camcorder, a film kid in a yellow and black jacket in a plain yellow and black jacket. filming a band from the floor of a roller rink, seen from the side, the camcorder's flip screen a blank glow. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
+In the bottom-left panel: Cody, a 17-year-old with black hair and a camcorder, a film kid in a yellow and black jacket in a plain yellow and black jacket. in a school hallway with a camera bag, fluorescent lights, a row of plain lockers. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
+In the bottom-right panel: Cody, a 17-year-old with black hair and a camcorder, a film kid in a yellow and black jacket in a plain yellow and black jacket. older, a wedding videographer in a plain suit, still holding a small camera, soft daylight. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
+
+================================================================================
+GRID: ll-brynn  |  Aspect: 1:1  |  Save as: ll-brynn.png  |  Brynn
+  - top-left     -> [last-login] ll-brynn-glamour.jpg (1024x1024)
+  - top-right    -> [last-login] ll-brynn-group.jpg (1024x1024)
+  - bottom-left  -> [last-login] ll-brynn-merch.jpg (1024x1024)
+  - bottom-right -> [last-login] ll-brynn-later.jpg (1024x1024)
+--------------------------------------------------------------------------------
+Create a square 1:1 image divided edge-to-edge into a clean 2x2 grid of four touching separate panels with clean plain edges. Frame every panel from a pulled-back medium distance so each complete subject fits comfortably inside its panel with generous breathing room and clear margin along all four panel edges.
+In the top-left panel: Brynn, a 16-year-old with teased black hair, heavy liner, and a red-and-black outfit, posing from a high angle. a glamour shot, camera above her, heavy liner, teased hair, a bedroom mirror. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
+In the top-right panel: A group of scene kids in a parking lot, one girl cropped hard at the edge so only her sleeve remains, Brynn, a 16-year-old with teased black hair, heavy liner, and a red-and-black outfit, posing from a high angle. centered. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
+In the bottom-left panel: Brynn, a 16-year-old with teased black hair, heavy liner, and a red-and-black outfit, posing from a high angle. at a merch table, arms crossed, red light, a blank shirt stack. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
+In the bottom-right panel: Brynn, a 16-year-old with teased black hair, heavy liner, and a red-and-black outfit, posing from a high angle. at 36, the same sharp liner softened, sitting at a kitchen table with a printed page turned face down. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
+
+================================================================================
+GRID: ll-wade  |  Aspect: 1:1  |  Save as: ll-wade.png  |  Wade
+  - top-left     -> [last-login] ll-wade-door.jpg (1024x1024)
+  - top-right    -> [last-login] ll-wade-merch.jpg (1024x1024)
+  - bottom-left  -> [last-login] ll-wade-school.jpg (1024x1024)
+  - bottom-right -> [last-login] ll-wade-truck.jpg (1024x1024)
+--------------------------------------------------------------------------------
+Create a square 1:1 image divided edge-to-edge into a clean 2x2 grid of four touching separate panels with clean plain edges. Frame every panel from a pulled-back medium distance so each complete subject fits comfortably inside its panel with generous breathing room and clear margin along all four panel edges.
+In the top-left panel: Wade, a 27-year-old man with short brown hair and a goatee, too old for the room, in a plain black t-shirt and a blank lanyard. grinning in the doorway of a roller rink, a cash box under one arm, a blank lanyard. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
+In the top-right panel: Wade, a 27-year-old man with short brown hair and a goatee, too old for the room, in a plain black t-shirt and a blank lanyard. behind a merch table of blank black shirts, a roller rink behind him. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
+In the bottom-left panel: Wade, a 27-year-old man with short brown hair and a goatee, too old for the room, in a plain black t-shirt and a blank lanyard. at 47 outside a small storefront music school, hands in pockets, a winter coat, the sign a blank board. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
+In the bottom-right panel: Wade, a 27-year-old man with short brown hair and a goatee, too old for the room, in a plain black t-shirt and a blank lanyard. in a pickup truck at night, dashboard glow, watching a house down the street. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
+
+================================================================================
+GRID: ll-bands  |  Aspect: 1:1  |  Save as: ll-bands.png  |  Bands
+  - top-left     -> [last-login] ll-lamplight-basement.jpg (1024x1024)
+  - top-right    -> [last-login] ll-cassette-red.jpg (1024x1024)
+  - bottom-left  -> [last-login] ll-sadie-rink.jpg (1024x1024)
+  - bottom-right -> [last-login] ll-flyer-oct13.jpg (1024x1024)
+--------------------------------------------------------------------------------
+Create a square 1:1 image divided edge-to-edge into a clean 2x2 grid of four touching separate panels with clean plain edges. Frame every panel from a pulled-back medium distance so each complete subject fits comfortably inside its panel with generous breathing room and clear margin along all four panel edges.
+In the top-left panel: Three young men in a wood-paneled basement with guitars and a drum kit, one singing, Christmas lights, blank walls. The Lamplight Effect. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
+In the top-right panel: A screamo band under a red basement bulb, singer mid-shout, drums behind, plain painted walls. Cassette Funeral. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
+In the bottom-left panel: Tasha, an 18-year-old singer with a choppy dark cut and a bright streak, holding a microphone on a roller-rink floor. and two bandmates on a roller-rink floor with guitars, all-ages crowd soft behind them. Sadie Hawkins Riot. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
+In the bottom-right panel: A crooked photocopied flyer on a bedroom floor, marker stars, the lettering dissolved into abstract marks, a sharpie beside it. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
+
+================================================================================
+GRID: ll-family  |  Aspect: 1:1  |  Save as: ll-family.png  |  Family
+  - top-left     -> [last-login] ll-christmas-2005.jpg (1024x1024)
+  - top-right    -> [last-login] ll-mom-scrubs.jpg (1024x1024)
+  - bottom-left  -> [last-login] ll-dad-grill.jpg (1024x1024)
+  - bottom-right -> [last-login] ll-maple-house.jpg (1024x1024)
+--------------------------------------------------------------------------------
+Create a square 1:1 image divided edge-to-edge into a clean 2x2 grid of four touching separate panels with clean plain edges. Frame every panel from a pulled-back medium distance so each complete subject fits comfortably inside its panel with generous breathing room and clear margin along all four panel edges.
+In the top-left panel: A 2005 Christmas living room, four people: Danielle, a 16-year-old girl with straight dark hair, side-swept bangs, heavy black eyeliner, a black hoodie over a dark shirt with an abstract mark, and sharpie stars drawn on black canvas sneakers. as a younger teen, Owen, a 9-year-old boy with a round face, short brown hair, and a green dinosaur hoodie. small, Linda, a woman in her mid-40s with tired kind eyes, brown hair pulled back, in hospital scrubs plain hospital scrubs., Gary, a broad man in his mid-40s with a mustache, in a plain flannel, a union electrician at a grill., a tree, the last photo with all of them. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
+In the top-right panel: Linda, a woman in her mid-40s with tired kind eyes, brown hair pulled back, in hospital scrubs plain hospital scrubs. in scrubs at a kitchen table after a night shift, a mug, the porch visible through a dark window. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
+In the bottom-left panel: Gary, a broad man in his mid-40s with a mustache, in a plain flannel, a union electrician at a grill. at a backyard grill, summer, a paper plate, a chain-link fence. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
+In the bottom-right panel: The Mercer house on Maple, a modest two-story, porch light, late afternoon, a plain front door. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
+
+================================================================================
+GRID: ll-jo  |  Aspect: 1:1  |  Save as: ll-jo.png  |  Jo, face unseen
+  - top-left     -> [last-login] ll-jo-forearm.jpg (1024x1024)
+  - top-right    -> [last-login] ll-jo-pluto-dog.jpg (1024x1024)
+  - bottom-left  -> [last-login] ll-jo-drawing.jpg (1024x1024)
+  - bottom-right -> [last-login] ll-jo-porch.jpg (1024x1024)
+--------------------------------------------------------------------------------
+Create a square 1:1 image divided edge-to-edge into a clean 2x2 grid of four touching separate panels with clean plain edges. Frame every panel from a pulled-back medium distance so each complete subject fits comfortably inside its panel with generous breathing room and clear margin along all four panel edges.
+In the top-left panel: A woman's forearm on a drawing table, sharpie stars tattooed down the skin, a pen in the other hand, her face out of frame. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
+In the top-right panel: A three-legged dog asleep under a drawing table, a Duluth apartment window, gray light. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
+In the bottom-left panel: Hands inking a picture book page of a small dinosaur, the page's words out of focus, only the drawing sharp. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
+In the bottom-right panel: A porch in northern light, a lunchbox on the step, a woman's boots, her face out of frame. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
+
+================================================================================
+GRID: ll-final  |  Aspect: 1:1  |  Save as: ll-final.png  |  The reunion
+  - top-left     -> [last-login] ll-final-flash.jpg (1024x1024)
+  - top-right    -> [last-login] ll-dad-doorway.jpg (1024x1024)
+  - bottom-left  -> [last-login] ll-gas-lunchbox.jpg (1024x1024)
+  - bottom-right -> [last-login] ll-reunion-dog.jpg (1024x1024)
+--------------------------------------------------------------------------------
+Create a square 1:1 image divided edge-to-edge into a clean 2x2 grid of four touching separate panels with clean plain edges. Frame every panel from a pulled-back medium distance so each complete subject fits comfortably inside its panel with generous breathing room and clear margin along all four panel edges.
+In the top-left panel: Danielle at 37, gray in her bangs, sharpie stars tattooed down one forearm, holding a plain dinosaur lunchbox. and Owen at 29, a quiet man with short brown hair in a plain button shirt, a middle-school science teacher. squinting into a harsh flash in a teenager's bedroom, a silver digicam held high, both of them laughing. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
+In the top-right panel: Gary at 66, gray and softer, a winter coat still on, standing half in a bedroom doorway, hands in pockets, slightly soft from flash. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
+In the bottom-left panel: A gas-station dinosaur lunchbox on a car seat, Minnesota plates out of focus, morning. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
+In the bottom-right panel: A three-legged dog climbing out of a car with Minnesota plates in a driveway at dusk, the porch light already on. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
+
+================================================================================
+GRID: ll-props  |  Aspect: 1:1  |  Save as: ll-props.png  |  Props
+  - top-left     -> [last-login] ll-family-computer.jpg (1024x1024)
+  - top-right    -> [last-login] ll-bojangles.jpg (1024x1024)
+  - bottom-left  -> [last-login] ll-nano.jpg (1024x1024)
+  - bottom-right -> [last-login] ll-owen-dino-hoodie.jpg (1024x1024)
+--------------------------------------------------------------------------------
+Create a square 1:1 image divided edge-to-edge into a clean 2x2 grid of four touching separate panels with clean plain edges. Frame every panel from a pulled-back medium distance so each complete subject fits comfortably inside its panel with generous breathing room and clear margin along all four panel edges.
+In the top-left panel: A beige early-2000s desktop tower and CRT on a desk in a teenager's room, dust on the plastic, christmas lights, the CRT a wash of color. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
+In the top-right panel: A hamster drawn in a childish paint program on a CRT, a halo of pixels, the screen the subject. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
+In the bottom-left panel: An iPod nano, second generation, silver, on a desk with a sharpie-labeled cable whose words are abstract marks. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.
+In the bottom-right panel: Owen, a 9-year-old boy with a round face, short brown hair, and a green dinosaur hoodie. in the green dinosaur hoodie alone, a school portrait energy, plain backdrop. A plain clean color photograph with natural skin, ordinary mid-2000s clothes and rooms, soft grain, blank unlabeled surfaces, and breathing room around the subject.

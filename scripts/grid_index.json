@@ -1,0 +1,1382 @@
+[
+  {
+    "grid_id": "grid-mari-1",
+    "aspect": "1:1",
+    "slots": {
+      "top-left": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/mari-sleepover.jpg",
+        "filename": "mari-sleepover.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "Mari, a 15-year-old girl with long dark hair and warm brown skin and Danielle, a 16-year-old girl with pale skin, jet-black side-swept bangs covering one eye, a single hot-pink streak, and heavy black eyeliner sit on a bedroom floor at a sleepover, both making peace signs, christmas lights, camera flash. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
+      },
+      "top-right": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/mari-backstage.jpg",
+        "filename": "mari-backstage.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "Mari, a 15-year-old girl with long dark hair and warm brown skin is in a backstage hallway, smile tight, a taller man's arm entering the frame, harsh flash. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
+      },
+      "bottom-left": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/mari-peace.jpg",
+        "filename": "mari-peace.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "Mari, a 15-year-old girl with long dark hair and warm brown skin is alone making a peace sign in a bedroom, flash, blankets on the floor. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
+      },
+      "bottom-right": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/mari-mall.jpg",
+        "filename": "mari-mall.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "Mari, a 15-year-old girl with long dark hair and warm brown skin is in a mall corridor holding a Panic! at the Disco ticket stub, bright overhead lights. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
+      }
+    }
+  },
+  {
+    "grid_id": "grid-selfie-1",
+    "aspect": "1:1",
+    "slots": {
+      "top-left": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/dani-high-angle.jpg",
+        "filename": "dani-high-angle.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "Danielle, a 16-year-old girl with pale skin, jet-black side-swept bangs covering one eye, a single hot-pink streak, and heavy black eyeliner, wearing a To Write Love on Her Arms shirt, snakebites, a studded belt. The photo is taken by the camera in her own outstretched hand, held far above her head and angled down at her. We see exactly what her camera sees: her face and shoulders from high above, eyes looking up into the lens through her bangs, her arm reaching up out of the top corner of the frame. The camera itself is not visible. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
+      },
+      "top-right": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/mari-high-angle.jpg",
+        "filename": "mari-high-angle.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "Mari, a 15-year-old girl with long dark hair and warm brown skin, a bow in her hair, checkered Converse, holding a silver Razr a silver Razr in her other hand. The photo is taken by the camera in her own outstretched hand, held far above her head and angled down at her. We see exactly what her camera sees: her face and shoulders from high above, eyes looking up into the lens through her hair, her arm reaching up out of the top corner of the frame. The camera itself is not visible. The photo is taken by the camera in her own outstretched hand, held far above her head and angled down at her. We see exactly what her camera sees: her face and shoulders from high above, eyes looking up into the lens through her hair, her arm reaching up out of the top corner of the frame. The camera itself is not visible. The photo is taken by the camera in her own outstretched hand, held far above her head and angled down at her. We see exactly what her camera sees: her face and shoulders from high above, eyes looking up into the lens through her hair, her arm reaching up out of the top corner of the frame. The camera itself is not visible. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
+      },
+      "bottom-left": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/brynn-coontails.jpg",
+        "filename": "brynn-coontails.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "Brynn, a 16-year-old with teased black hair and heavy liner, a teased crown, raccoon-striped coontails, snakebites, and a hot-pink bow. The photo is taken by the camera in her own outstretched hand, held far above her head and angled down at her. We see exactly what her camera sees: her face and shoulders from high above, eyes looking up into the lens through her hair, her arm reaching up out of the top corner of the frame. The camera itself is not visible. The photo is taken by the camera in her own outstretched hand, held far above her head and angled down at her. We see exactly what her camera sees: her face and shoulders from high above, eyes looking up into the lens through her hair, her arm reaching up out of the top corner of the frame. The camera itself is not visible. The photo is taken by the camera in her own outstretched hand, held far above her head and angled down at her. We see exactly what her camera sees: her face and shoulders from high above, eyes looking up into the lens through her hair, her arm reaching up out of the top corner of the frame. The camera itself is not visible. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
+      },
+      "bottom-right": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/prop-bows.jpg",
+        "filename": "prop-bows.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "A close shot of hair bows, a coontail of black and blonde stripes, and a skull-shaped nail polish bottle on a checkerboard floor. Frame this panel from a pulled-back medium distance so the complete subject fits inside the panel with breathing room along all four edges. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
+      }
+    }
+  },
+  {
+    "grid_id": "grid-dani-1",
+    "aspect": "1:1",
+    "slots": {
+      "top-left": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/dani-myspace-angle.jpg",
+        "filename": "dani-myspace-angle.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "Danielle, a 16-year-old girl with pale skin, jet-black side-swept bangs covering one eye, a single hot-pink streak, and heavy black eyeliner. Christmas lights behind her, Hawthorne Heights and Sadie Hawkins Riot flyers on the wall. The photo is taken by the camera in her own outstretched hand, held far above her head and angled down at her. We see exactly what her camera sees: her face and shoulders from high above, eyes looking up into the lens through her bangs, her arm reaching up out of the top corner of the frame. The camera itself is not visible. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
+      },
+      "top-right": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/dani-mirror-belt.jpg",
+        "filename": "dani-mirror-belt.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "Danielle, a 16-year-old girl with pale skin, jet-black side-swept bangs covering one eye, a single hot-pink streak, and heavy black eyeliner. A mirror selfie in a bedroom, the silver digicam visible in the reflection, a studded belt, a mirror frame. This is a mirror selfie. The camera is visible only in the reflection. Her face is in the mirror, looking into the lens. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
+      },
+      "bottom-left": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/dani-frosty-barn.jpg",
+        "filename": "dani-frosty-barn.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "Danielle, a 16-year-old girl with pale skin, jet-black side-swept bangs covering one eye, a single hot-pink streak, and heavy black eyeliner. Behind the counter of a small-town ice cream stand at dusk, a visor, a dipped cone in hand. Frame this panel from a pulled-back medium distance so the complete subject fits inside the panel with breathing room along all four edges. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
+      },
+      "bottom-right": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/dani-bedroom-bed.jpg",
+        "filename": "dani-bedroom-bed.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "Danielle, a 16-year-old girl with pale skin, jet-black side-swept bangs covering one eye, a single hot-pink streak, and heavy black eyeliner. She sits on a twin bed in a cluttered bedroom, a bass guitar resting beside her, Senses Fail and The Lamplight Effect posters on the wall. Frame this panel from a pulled-back medium distance so the complete subject fits inside the panel with breathing room along all four edges. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
+      }
+    }
+  },
+  {
+    "grid_id": "grid-dani-2",
+    "aspect": "1:1",
+    "slots": {
+      "top-left": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/dani-converse-stars.jpg",
+        "filename": "dani-converse-stars.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "Danielle, a 16-year-old girl with pale skin, jet-black side-swept bangs covering one eye, a single hot-pink streak, and heavy black eyeliner. She sits on bedroom carpet drawing onto black canvas sneakers, the pen in her hand. There are small hand-drawn black ink stars on the white rubber toe caps of her canvas sneakers. The stars are on the shoes, never on skin. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
+      },
+      "top-right": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/dani-skateland-front-row.jpg",
+        "filename": "dani-skateland-front-row.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "Danielle, a 16-year-old girl with pale skin, jet-black side-swept bangs covering one eye, a single hot-pink streak, and heavy black eyeliner. She stands in the front row of an all-ages show inside a roller rink, overhead lights, the whole figure in frame. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
+      },
+      "bottom-left": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/dani-floor-flyer.jpg",
+        "filename": "dani-floor-flyer.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "A crooked sheet of paper covered in small hand-drawn black ink stars lying on bedroom carpet,, a silver digicam beside it, black canvas sneakers at the edge of the frame. There are small hand-drawn black ink stars on the white rubber toe caps of her canvas sneakers. The stars are on the shoes, never on skin. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
+      },
+      "bottom-right": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/dani-desk-crt.jpg",
+        "filename": "dani-desk-crt.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "Danielle, a 16-year-old girl with pale skin, jet-black side-swept bangs covering one eye, a single hot-pink streak, and heavy black eyeliner. At a cluttered desk facing a beige CRT, the screen a wash of pink and black color, marker caps scattered on the desk. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
+      }
+    }
+  },
+  {
+    "grid_id": "grid-dani-3",
+    "aspect": "1:1",
+    "slots": {
+      "top-left": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/dani-owen-photobooth.jpg",
+        "filename": "dani-owen-photobooth.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "A mall photo-booth strip of four frames lies on a corkboard. In the frames, Danielle, a 16-year-old girl with pale skin, jet-black side-swept bangs covering one eye, a single hot-pink streak, and heavy black eyeliner and Owen, a skinny 9-year-old boy with messy light-brown hair lean together. The strip is the subject, with cork around it. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
+      },
+      "top-right": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/owen-9th-birthday.jpg",
+        "filename": "owen-9th-birthday.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "Danielle, a 16-year-old girl with pale skin, jet-black side-swept bangs covering one eye, a single hot-pink streak, and heavy black eyeliner and Owen, a skinny 9-year-old boy with messy light-brown hair sit at a kitchen table with a dinosaur-shaped cake and nine candles. Direct flash, both squinting and laughing. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
+      },
+      "bottom-left": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/dani-owen-dino-costumes.jpg",
+        "filename": "dani-owen-dino-costumes.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "Danielle, a 16-year-old girl with pale skin, jet-black side-swept bangs covering one eye, a single hot-pink streak, and heavy black eyeliner wears a homemade triceratops costume sewn from blankets beside Owen, a skinny 9-year-old boy with messy light-brown hair in a t-rex hoodie, on the living-room carpet at Halloween. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
+      },
+      "bottom-right": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/dani-asleep-couch.jpg",
+        "filename": "dani-asleep-couch.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "Danielle, a 16-year-old girl with pale skin, jet-black side-swept bangs covering one eye, a single hot-pink streak, and heavy black eyeliner is asleep on a couch with a paperback. Owen, a skinny 9-year-old boy with messy light-brown hair is curled at the other end. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
+      }
+    }
+  },
+  {
+    "grid_id": "grid-family-1",
+    "aspect": "1:1",
+    "slots": {
+      "top-left": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/christmas-2005.jpg",
+        "filename": "christmas-2005.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "A 2005 Christmas living room, the last photo with all four. Danielle, a 16-year-old girl with pale skin, jet-black side-swept bangs covering one eye, a single hot-pink streak, and heavy black eyeliner, a younger teen, wears a Hawthorne Heights hoodie. Owen, a skinny 9-year-old boy with messy light-brown hair is small. He wears a green dinosaur hoodie. Linda, a woman in her mid-40s with tired kind eyes and brown hair pulled back wears hospital scrubs. Gary, a broad man in his mid-40s with a mustache wears a flannel shirt. They stand beside a tree. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
+      },
+      "top-right": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/mom-scrubs.jpg",
+        "filename": "mom-scrubs.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "Linda, a woman in her mid-40s with tired kind eyes and brown hair pulled back is at a kitchen table after a night shift, a mug, a dark window. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
+      },
+      "bottom-left": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/dad-grill.jpg",
+        "filename": "dad-grill.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "Gary, a broad man in his mid-40s with a mustache is at a backyard grill in summer, a paper plate, a chain-link fence. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
+      },
+      "bottom-right": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/maple-house.jpg",
+        "filename": "maple-house.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "The Mercer house, a modest two-story on a maple-lined street, porch light, late afternoon, a front door. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
+      }
+    }
+  },
+  {
+    "grid_id": "grid-owen-kid",
+    "aspect": "1:1",
+    "slots": {
+      "top-left": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/owen-dino-hoodie.jpg",
+        "filename": "owen-dino-hoodie.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "Owen, a skinny 9-year-old boy with messy light-brown hair faces the camera in a school-portrait setup, the green dinosaur hoodie filling the frame. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
+      },
+      "top-right": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/owen-creek-path.jpg",
+        "filename": "owen-creek-path.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "Owen, a skinny 9-year-old boy with messy light-brown hair walks a leafy creek path after school, backpack, late afternoon light. He wears a green dinosaur hoodie. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
+      },
+      "bottom-left": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/owen-drawing-teeth.jpg",
+        "filename": "owen-drawing-teeth.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "Owen, a skinny 9-year-old boy with messy light-brown hair is at a kitchen table drawing dinosaur teeth on notebook paper, crayon in hand, the paper a field of shapes. He wears a green dinosaur hoodie. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
+      },
+      "bottom-right": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/owen-costume-tail.jpg",
+        "filename": "owen-costume-tail.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "Owen, a skinny 9-year-old boy with messy light-brown hair shows the tail of a homemade t-rex hoodie, standing in a living room. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
+      }
+    }
+  },
+  {
+    "grid_id": "grid-owen-2026",
+    "aspect": "1:1",
+    "slots": {
+      "top-left": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/littlest-rex.jpg",
+        "filename": "littlest-rex.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "A classroom shelf in a science room, plastic dinosaurs, and a picture book with small hand-drawn black ink stars on the cover. The stars are on the cover, never on skin. An ordinary realistic phone photo from 2026."
+      },
+      "top-right": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/porch-light.jpg",
+        "filename": "porch-light.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "A small Ohio house at night, one porch light glowing, a quiet street, a front door. An ordinary realistic phone photo from 2026."
+      },
+      "bottom-left": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/lunchbox-closet.jpg",
+        "filename": "lunchbox-closet.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "An open childhood closet, a metal dinosaur lunchbox on the floor among sneakers, a dark flip phone beside it. An ordinary realistic phone photo from 2026."
+      },
+      "bottom-right": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/owen-teacher.jpg",
+        "filename": "owen-teacher.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "Owen at 29, a quiet man with messy light-brown hair, a middle-school science teacher stands at a lab table covered in paper dinosaurs, fluorescent classroom light. An ordinary realistic phone photo from 2026."
+      }
+    }
+  },
+  {
+    "grid_id": "grid-jared-1",
+    "aspect": "1:1",
+    "slots": {
+      "top-left": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/jared-drums.jpg",
+        "filename": "jared-drums.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "Jared, a 19-year-old with sandy hair, a college drummer is behind a drum kit on a roller-rink stage, sticks raised, an all-ages crowd soft behind him. He wears an Underoath t-shirt. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
+      },
+      "top-right": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/jared-car.jpg",
+        "filename": "jared-car.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "A silver early-2000s sedan in a driveway at night, a star drawn in window marker on the rear glass. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
+      },
+      "bottom-left": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/jared-curb.jpg",
+        "filename": "jared-curb.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "Jared, a 19-year-old with sandy hair, a college drummer sits on a curb with a paper cup, a venue door behind him, night. He wears an Underoath t-shirt. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
+      },
+      "bottom-right": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/jared-van.jpg",
+        "filename": "jared-van.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "Jared, a 19-year-old with sandy hair, a college drummer loads a drum into the back of a van covered in The Lamplight Effect and Underoath stickers outside a roller rink. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
+      }
+    }
+  },
+  {
+    "grid_id": "grid-cody-1",
+    "aspect": "1:1",
+    "slots": {
+      "top-left": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/cody-camcorder.jpg",
+        "filename": "cody-camcorder.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "Cody, a 17-year-old with black hair and a camcorder holds a camcorder pointed at the viewer, a slight grin, a basement behind him. He wears a yellow and black jacket with Chiodos and Scary Kids Scaring Kids stickers. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
+      },
+      "top-right": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/cody-filming.jpg",
+        "filename": "cody-filming.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "Cody, a 17-year-old with black hair and a camcorder films a band from the floor of a roller rink, seen from the side, the camcorder flip screen a glow. He wears a yellow and black jacket with Chiodos and Scary Kids Scaring Kids stickers. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
+      },
+      "bottom-left": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/cody-hall.jpg",
+        "filename": "cody-hall.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "Cody, a 17-year-old with black hair and a camcorder is in a school hallway with a camera bag, fluorescent lights, a row of plain lockers. He wears a yellow and black jacket with Chiodos and Scary Kids Scaring Kids stickers. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
+      },
+      "bottom-right": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/cody-tape.jpg",
+        "filename": "cody-tape.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "Cody, a 17-year-old with black hair and a camcorder labels a miniDV tape with a black marker, a show date, a desk lamp. He wears a yellow and black jacket with Chiodos and Scary Kids Scaring Kids stickers. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
+      }
+    }
+  },
+  {
+    "grid_id": "grid-brynn-1",
+    "aspect": "1:1",
+    "slots": {
+      "top-left": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/brynn-glamour.jpg",
+        "filename": "brynn-glamour.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "Brynn, a 16-year-old with teased black hair and heavy liner is in a high-angle glamour shot, teased hair, heavy liner, a bedroom mirror behind her. This is a mirror selfie. The camera is visible only in the reflection. Her face is in the mirror, looking into the lens. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
+      },
+      "top-right": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/brynn-group.jpg",
+        "filename": "brynn-group.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "A group of scene kids in a parking lot, Brynn, a 16-year-old with teased black hair and heavy liner, centered, another girl cropped at the edge of the frame so only a sleeve remains. Frame this panel from a pulled-back medium distance so the complete subject fits inside the panel with breathing room along all four edges. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
+      },
+      "bottom-left": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/brynn-liner.jpg",
+        "filename": "brynn-liner.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "Brynn, a 16-year-old with teased black hair and heavy liner applies eyeliner in a bathroom mirror, the compact in frame, harsh bulb light. This is a mirror selfie. The camera is visible only in the reflection. Her face is in the mirror, looking into the lens. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
+      },
+      "bottom-right": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/brynn-belt.jpg",
+        "filename": "brynn-belt.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "Brynn, a 16-year-old with teased black hair and heavy liner stands with a studded belt and an Escape the Fate shirt, mall atrium behind her. Frame this panel from a pulled-back medium distance so the complete subject fits inside the panel with breathing room along all four edges. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
+      }
+    }
+  },
+  {
+    "grid_id": "grid-wade-1",
+    "aspect": "1:1",
+    "slots": {
+      "top-left": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/wade-door.jpg",
+        "filename": "wade-door.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "Wade, a 27-year-old man with short brown hair and a goatee, older than the kids around him grins in the doorway of a roller rink, a cash box under one arm, a Wren Lake Shows lanyard. He wears a Cassette Funeral t-shirt and a Wren Lake Shows lanyard. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
+      },
+      "top-right": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/wade-merch.jpg",
+        "filename": "wade-merch.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "Wade, a 27-year-old man with short brown hair and a goatee, older than the kids around him is behind a merch table stacked with Cassette Funeral and Sadie Hawkins Riot shirts, roller rink lights behind him. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
+      },
+      "bottom-left": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/wade-lanyard.jpg",
+        "filename": "wade-lanyard.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "Wade, a 27-year-old man with short brown hair and a goatee, older than the kids around him close, the blank lanyard and a grin, a doorway behind him. He wears a Cassette Funeral t-shirt and a Wren Lake Shows lanyard. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
+      },
+      "bottom-right": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/wade-rink.jpg",
+        "filename": "wade-rink.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "Wade, a 27-year-old man with short brown hair and a goatee, older than the kids around him stands at the edge of a roller rink during soundcheck, arms folded, older than the kids. He wears a Cassette Funeral t-shirt and a Wren Lake Shows lanyard. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
+      }
+    }
+  },
+  {
+    "grid_id": "grid-kelsey-1",
+    "aspect": "1:1",
+    "slots": {
+      "top-left": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/kelsey-visor.jpg",
+        "filename": "kelsey-visor.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "Kelsey, an 18-year-old with a ponytail is behind an ice cream stand counter, visor, summer evening. She wears a Matchbook Romance t-shirt under an ice-cream visor. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
+      },
+      "top-right": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/kelsey-cone.jpg",
+        "filename": "kelsey-cone.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "Kelsey, an 18-year-old with a ponytail holds two dipped cones toward the camera, the stand window behind her. She wears a Matchbook Romance t-shirt under an ice-cream visor. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
+      },
+      "bottom-left": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/kelsey-closing.jpg",
+        "filename": "kelsey-closing.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "Kelsey, an 18-year-old with a ponytail wipes the counter of a small ice cream stand at dusk. She wears a Matchbook Romance t-shirt under an ice-cream visor. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
+      },
+      "bottom-right": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/kelsey-apron.jpg",
+        "filename": "kelsey-apron.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "Kelsey, an 18-year-old with a ponytail ties an apron over a Lovehatehero tee, fluorescent light inside the stand. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
+      }
+    }
+  },
+  {
+    "grid_id": "grid-sadie-1",
+    "aspect": "1:1",
+    "slots": {
+      "top-left": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/sadie-rink.jpg",
+        "filename": "sadie-rink.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "Tasha, an 18-year-old singer with a choppy dark cut and a bright streak and two bandmates with guitars on a roller-rink floor, an all-ages crowd soft behind them. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
+      },
+      "top-right": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/sadie-mic.jpg",
+        "filename": "sadie-mic.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "Tasha, an 18-year-old singer with a choppy dark cut and a bright streak is alone at a microphone on the rink floor, overhead lights. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
+      },
+      "bottom-left": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/sadie-guitar.jpg",
+        "filename": "sadie-guitar.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "Tasha, an 18-year-old singer with a choppy dark cut and a bright streak holds a guitar at soundcheck, roller rink boards behind her. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
+      },
+      "bottom-right": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/sadie-smile.jpg",
+        "filename": "sadie-smile.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "Tasha, an 18-year-old singer with a choppy dark cut and a bright streak laughs between songs, choppy hair, a bright streak, rink lights. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
+      }
+    }
+  },
+  {
+    "grid_id": "grid-sadie-2",
+    "aspect": "1:1",
+    "slots": {
+      "top-left": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/sadie-basement.jpg",
+        "filename": "sadie-basement.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "Tasha and Sadie Hawkins Riot in a wood basement, Silverstein tee, same faces as the rink grid. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
+      },
+      "top-right": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/sadie-vfw.jpg",
+        "filename": "sadie-vfw.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "The same band on a VFW stage, Matchbook Romance sticker on the guitar, solid backdrop. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
+      },
+      "bottom-left": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/sadie-press.jpg",
+        "filename": "sadie-press.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "Posed press photo, Tasha's choppy cut and bright streak, studded belt. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
+      },
+      "bottom-right": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/sadie-press-smile.jpg",
+        "filename": "sadie-press-smile.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "Tasha laughing between songs in that press set, Lovehatehero hoodie on a bandmate. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
+      }
+    }
+  },
+  {
+    "grid_id": "grid-selfie-2",
+    "aspect": "1:1",
+    "slots": {
+      "top-left": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/tasha-high-angle.jpg",
+        "filename": "tasha-high-angle.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "Tasha, 18, choppy dark hair with one bright streak, heavy liner, a studded belt. The photo is taken by the camera in her own outstretched hand, held far above her head and angled down at her. We see exactly what her camera sees: her face and shoulders from high above, eyes looking up into the lens through her hair, her arm reaching up out of the top corner of the frame. The camera itself is not visible. The photo is taken by the camera in her own outstretched hand, held far above her head and angled down at her. We see exactly what her camera sees: her face and shoulders from high above, eyes looking up into the lens through her hair, her arm reaching up out of the top corner of the frame. The camera itself is not visible. The photo is taken by the camera in her own outstretched hand, held far above her head and angled down at her. We see exactly what her camera sees: her face and shoulders from high above, eyes looking up into the lens through her hair, her arm reaching up out of the top corner of the frame. The camera itself is not visible. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
+      },
+      "top-right": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/kelsey-high-angle.jpg",
+        "filename": "kelsey-high-angle.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "Kelsey, 18, ponytail, an ice-cream visor pushed back, a scene tee under it. The photo is taken by the camera in her own outstretched hand, held far above her head and angled down at her. We see exactly what her camera sees: her face and shoulders from high above, eyes looking up into the lens through her hair, her arm reaching up out of the top corner of the frame. The camera itself is not visible. The photo is taken by the camera in her own outstretched hand, held far above her head and angled down at her. We see exactly what her camera sees: her face and shoulders from high above, eyes looking up into the lens through her hair, her arm reaching up out of the top corner of the frame. The camera itself is not visible. The photo is taken by the camera in her own outstretched hand, held far above her head and angled down at her. We see exactly what her camera sees: her face and shoulders from high above, eyes looking up into the lens through her hair, her arm reaching up out of the top corner of the frame. The camera itself is not visible. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
+      },
+      "bottom-left": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/prop-belt.jpg",
+        "filename": "prop-belt.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "A studded belt on low-rise jeans, a To Write Love on Her Arms shirt hem, christmas lights. Frame this panel from a pulled-back medium distance so the complete subject fits inside the panel with breathing room along all four edges. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
+      },
+      "bottom-right": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/prop-converse.jpg",
+        "filename": "prop-converse.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "Black canvas Converse on bedroom carpet, next to a pair of checkered slip-ons. There are small hand-drawn black ink stars on the white rubber toe caps of her canvas sneakers. The stars are on the shoes, never on skin. Frame this panel from a pulled-back medium distance so the complete subject fits inside the panel with breathing room along all four edges. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
+      }
+    }
+  },
+  {
+    "grid_id": "grid-lamplight-1",
+    "aspect": "1:1",
+    "slots": {
+      "top-left": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/lamplight-basement.jpg",
+        "filename": "lamplight-basement.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "Three young men in a wood-paneled basement with guitars and a drum kit, one singing, christmas lights, walls with Underoath and Saosin posters. The same three faces in every panel of this grid. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
+      },
+      "top-right": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/lamplight-drums.jpg",
+        "filename": "lamplight-drums.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "The drummer of that same basement band, sticks up, wood paneling, christmas lights. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
+      },
+      "bottom-left": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/lamplight-guitar.jpg",
+        "filename": "lamplight-guitar.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "The guitarist of that same basement band singing into a microphone, wood paneling. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
+      },
+      "bottom-right": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/lamplight-bass.jpg",
+        "filename": "lamplight-bass.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "The bassist of that same basement band, wood paneling, an amp stickered with Saosin. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
+      }
+    }
+  },
+  {
+    "grid_id": "grid-lamplight-2",
+    "aspect": "1:1",
+    "slots": {
+      "top-left": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/lamplight-vfw.jpg",
+        "filename": "lamplight-vfw.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "The same three Lamplight faces on a VFW hall stage, Underoath and Saosin shirts, a solid-color backdrop. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
+      },
+      "top-right": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/lamplight-vfw-nate.jpg",
+        "filename": "lamplight-vfw-nate.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "Nate singing at that VFW show, Emery tee, the same face as the basement grid. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
+      },
+      "bottom-left": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/lamplight-press.jpg",
+        "filename": "lamplight-press.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "Posed press photo of the three in a hallway, The Lamplight Effect stickers on the guitar, no readable banner. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
+      },
+      "bottom-right": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/lamplight-press-jared.jpg",
+        "filename": "lamplight-press-jared.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "Jared from that press set behind a kit, Underoath tee, sticks up. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
+      }
+    }
+  },
+  {
+    "grid_id": "grid-cassette-1",
+    "aspect": "1:1",
+    "slots": {
+      "top-left": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/cassette-red.jpg",
+        "filename": "cassette-red.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "A screamo band under a red basement bulb, singer mid-shout, drums behind, walls wheatpasted with show flyers. The same four faces in every panel of this grid. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
+      },
+      "top-right": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/cassette-singer.jpg",
+        "filename": "cassette-singer.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "The singer of that red-lit band, mouth open, red bulb, wall with a Drop Dead, Gorgeous poster. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
+      },
+      "bottom-left": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/cassette-drums.jpg",
+        "filename": "cassette-drums.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "The drummer of that red-lit band, red bulb, cymbals. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
+      },
+      "bottom-right": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/cassette-crowd.jpg",
+        "filename": "cassette-crowd.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "The same band seen from the back of a small basement, red light, a few kids in front. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
+      }
+    }
+  },
+  {
+    "grid_id": "grid-cassette-2",
+    "aspect": "1:1",
+    "slots": {
+      "top-left": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/cassette-vfw.jpg",
+        "filename": "cassette-vfw.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "The same Cassette Funeral faces on a VFW stage under red light, early Bring Me the Horizon ands. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
+      },
+      "top-right": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/cassette-vfw-singer.jpg",
+        "filename": "cassette-vfw-singer.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "Their singer mid-shout at that show, Escape the Fate tee. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
+      },
+      "bottom-left": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/cassette-press.jpg",
+        "filename": "cassette-press.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "Posed press photo of the four against a red wall, Alesana and Drop Dead, Gorgeous shirts. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
+      },
+      "bottom-right": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/cassette-press-wide.jpg",
+        "filename": "cassette-press-wide.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "The same four standing in a row, solid backdrop, CD stack at their feet. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
+      }
+    }
+  },
+  {
+    "grid_id": "grid-tom-1",
+    "aspect": "1:1",
+    "slots": {
+      "top-left": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/tom-shoulder.jpg",
+        "filename": "tom-shoulder.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "Tom, a friendly clean-cut 30-year-old man with short dark hair, clean-shaven, a plain white t-shirt, an ordinary non-scene look, the founder of a website, looking back over his shoulder at the camera and smiling. A whiteboard is behind him. An ordinary realistic digital photo from 2006."
+      },
+      "top-right": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/tom-whiteboard.jpg",
+        "filename": "tom-whiteboard.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "Tom, a friendly clean-cut 30-year-old man with short dark hair, clean-shaven, a plain white t-shirt, an ordinary non-scene look, the founder of a website, standing in front of a whiteboard, one hand lifted in a small wave, still smiling. An ordinary realistic digital photo from 2006."
+      },
+      "bottom-left": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/tom-smile.jpg",
+        "filename": "tom-smile.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "Tom, a friendly clean-cut 30-year-old man with short dark hair, clean-shaven, a plain white t-shirt, an ordinary non-scene look, the founder of a website, smiling at the camera. A whiteboard is soft behind him. His face fills the frame. An ordinary realistic digital photo from 2006."
+      },
+      "bottom-right": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/tom-desk.jpg",
+        "filename": "tom-desk.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "Tom, a friendly clean-cut 30-year-old man with short dark hair, clean-shaven, a plain white t-shirt, an ordinary non-scene look, the founder of a website, sitting at a plain office desk and smiling, a computer monitor turned away. An ordinary realistic digital photo from 2006."
+      }
+    }
+  },
+  {
+    "grid_id": "grid-famous-1",
+    "aspect": "1:1",
+    "slots": {
+      "top-left": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/rawrqueen-angle.jpg",
+        "filename": "rawrqueen-angle.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "An invented 17-year-old scene queen, not a real person, with hot-pink and black coontails, a bow, heavy liner, and snakebites. Hawthorne Heights hoodie. The photo is taken by the camera in her own outstretched hand, held far above her head and angled down at her. We see exactly what her camera sees: her face and shoulders from high above, eyes looking up into the lens through her hair, her arm reaching up out of the top corner of the frame. The camera itself is not visible. The photo is taken by the camera in her own outstretched hand, held far above her head and angled down at her. We see exactly what her camera sees: her face and shoulders from high above, eyes looking up into the lens through her hair, her arm reaching up out of the top corner of the frame. The camera itself is not visible. The photo is taken by the camera in her own outstretched hand, held far above her head and angled down at her. We see exactly what her camera sees: her face and shoulders from high above, eyes looking up into the lens through her hair, her arm reaching up out of the top corner of the frame. The camera itself is not visible. A polished soft-focus glamour photograph, bright and saturated, like a famous 2006 profile picture."
+      },
+      "top-right": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/rawrqueen-mirror.jpg",
+        "filename": "rawrqueen-mirror.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "An invented 17-year-old scene queen, not a real person, with hot-pink and black coontails, a bow, heavy liner, and snakebites in a mirror, silver digicam visible, From First to Last tee, studded belt, Senses Fail poster behind her. This is a mirror selfie. The camera is visible only in the reflection. Her face is in the mirror, looking into the lens. A polished soft-focus glamour photograph, bright and saturated, like a famous 2006 profile picture."
+      },
+      "bottom-left": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/rawrqueen-pose.jpg",
+        "filename": "rawrqueen-pose.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "An invented 17-year-old scene queen, not a real person, with hot-pink and black coontails, a bow, heavy liner, and snakebites posed three-quarter, teased crown, To Write Love on Her Arms shirt, soft glam light. Frame this panel from a pulled-back medium distance so the complete subject fits inside the panel with breathing room along all four edges. A polished soft-focus glamour photograph, bright and saturated, like a famous 2006 profile picture."
+      },
+      "bottom-right": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/rawrqueen-full.jpg",
+        "filename": "rawrqueen-full.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "An invented 17-year-old scene queen, not a real person, with hot-pink and black coontails, a bow, heavy liner, and snakebites full length in a bedroom, CD stack of The Lamplight Effect and Sadie Hawkins Riot, checkered Converse. Frame this panel from a pulled-back medium distance so the complete subject fits inside the panel with breathing room along all four edges. A polished soft-focus glamour photograph, bright and saturated, like a famous 2006 profile picture."
+      }
+    }
+  },
+  {
+    "grid_id": "grid-famous-2",
+    "aspect": "1:1",
+    "slots": {
+      "top-left": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/sceneking-angle.jpg",
+        "filename": "sceneking-angle.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "An invented 18-year-old scene boy, not a real person, with blond hair, a blue streak, eyeliner, and snakebites. A Fall Out Boy shirt, From Under the Cork Tree era. The photo is taken by the camera in his own outstretched hand, held far above her head and angled down at her. We see exactly what his camera sees: his face and shoulders from high above, eyes looking up into the lens through his bangs, his arm reaching up out of the top corner of the frame. The camera itself is not visible. The photo is taken by the camera in his own outstretched hand, held far above her head and angled down at her. We see exactly what his camera sees: his face and shoulders from high above, eyes looking up into the lens through his hair, his arm reaching up out of the top corner of the frame. The camera itself is not visible. The photo is taken by the camera in his own outstretched hand, held far above her head and angled down at her. We see exactly what his camera sees: his face and shoulders from high above, eyes looking up into the lens through his hair, his arm reaching up out of the top corner of the frame. The camera itself is not visible. The photo is taken by the camera in his own outstretched hand, held far above her head and angled down at her. We see exactly what his camera sees: his face and shoulders from high above, eyes looking up into the lens through his hair, his arm reaching up out of the top corner of the frame. The camera itself is not visible. A polished soft-focus glamour photograph, bright and saturated, like a famous 2006 profile picture."
+      },
+      "top-right": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/sceneking-mirror.jpg",
+        "filename": "sceneking-mirror.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "An invented 18-year-old scene boy, not a real person, with blond hair, a blue streak, eyeliner, and snakebites in a mirror with a Razr, Panic! at the Disco tee, The Academy Is poster. Frame this panel from a pulled-back medium distance so the complete subject fits inside the panel with breathing room along all four edges. A polished soft-focus glamour photograph, bright and saturated, like a famous 2006 profile picture."
+      },
+      "bottom-left": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/sceneking-pose.jpg",
+        "filename": "sceneking-pose.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "An invented 18-year-old scene boy, not a real person, with blond hair, a blue streak, eyeliner, and snakebites posed, teased hair, Gym Class Heroes hoodie, studded belt. Frame this panel from a pulled-back medium distance so the complete subject fits inside the panel with breathing room along all four edges. A polished soft-focus glamour photograph, bright and saturated, like a famous 2006 profile picture."
+      },
+      "bottom-right": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/sceneking-full.jpg",
+        "filename": "sceneking-full.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "An invented 18-year-old scene boy, not a real person, with blond hair, a blue streak, eyeliner, and snakebites full length outside a venue, Hit the Lights flyer on the door, Sidekick in his hand. Frame this panel from a pulled-back medium distance so the complete subject fits inside the panel with breathing room along all four edges. A polished soft-focus glamour photograph, bright and saturated, like a famous 2006 profile picture."
+      }
+    }
+  },
+  {
+    "grid_id": "grid-famous-3",
+    "aspect": "1:1",
+    "slots": {
+      "top-left": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/glittergutz-angle.jpg",
+        "filename": "glittergutz-angle.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "An invented 16-year-old, not a real person, with raccoon-stripe extensions, a side bow, heavy liner, and snakebites. Alesana tee. The photo is taken by the camera in her own outstretched hand, held far above her head and angled down at her. We see exactly what her camera sees: her face and shoulders from high above, eyes looking up into the lens through her hair, her arm reaching up out of the top corner of the frame. The camera itself is not visible. The photo is taken by the camera in her own outstretched hand, held far above her head and angled down at her. We see exactly what her camera sees: her face and shoulders from high above, eyes looking up into the lens through her hair, her arm reaching up out of the top corner of the frame. The camera itself is not visible. The photo is taken by the camera in her own outstretched hand, held far above her head and angled down at her. We see exactly what her camera sees: her face and shoulders from high above, eyes looking up into the lens through her hair, her arm reaching up out of the top corner of the frame. The camera itself is not visible. A polished soft-focus glamour photograph, bright and saturated, like a famous 2006 profile picture."
+      },
+      "top-right": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/glittergutz-mirror.jpg",
+        "filename": "glittergutz-mirror.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "An invented 16-year-old, not a real person, with raccoon-stripe extensions, a side bow, heavy liner, and snakebites in a mirror, digicam in frame, Drop Dead, Gorgeous hoodie. This is a mirror selfie. The camera is visible only in the reflection. Her face is in the mirror, looking into the lens. A polished soft-focus glamour photograph, bright and saturated, like a famous 2006 profile picture."
+      },
+      "bottom-left": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/glittergutz-pose.jpg",
+        "filename": "glittergutz-pose.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "An invented 16-year-old, not a real person, with raccoon-stripe extensions, a side bow, heavy liner, and snakebites posed, Escape the Fate shirt, teased crown, soft glam light. Frame this panel from a pulled-back medium distance so the complete subject fits inside the panel with breathing room along all four edges. A polished soft-focus glamour photograph, bright and saturated, like a famous 2006 profile picture."
+      },
+      "bottom-right": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/glittergutz-full.jpg",
+        "filename": "glittergutz-full.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "An invented 16-year-old, not a real person, with raccoon-stripe extensions, a side bow, heavy liner, and snakebites full length, early Bring Me the Horizon poster, skull-shaped nail polish on the desk, plain black canvas sneakers. Frame this panel from a pulled-back medium distance so the complete subject fits inside the panel with breathing room along all four edges. A polished soft-focus glamour photograph, bright and saturated, like a famous 2006 profile picture."
+      }
+    }
+  },
+  {
+    "grid_id": "grid-props-1",
+    "aspect": "1:1",
+    "slots": {
+      "top-left": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/prop-sidekick.jpg",
+        "filename": "prop-sidekick.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "A T-Mobile Sidekick slider phone, open, on a stickered desk. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
+      },
+      "top-right": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/prop-razr.jpg",
+        "filename": "prop-razr.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "A Motorola Razr flip phone, closed, silver, next to a studded belt. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
+      },
+      "bottom-left": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/prop-nano.jpg",
+        "filename": "prop-nano.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "A silver second-generation iPod nano and white earbuds. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
+      },
+      "bottom-right": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/prop-skull-polish.jpg",
+        "filename": "prop-skull-polish.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "A skull-shaped bottle of black nail polish beside checkered Converse. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
+      }
+    }
+  },
+  {
+    "grid_id": "grid-room-1",
+    "aspect": "1:1",
+    "slots": {
+      "top-left": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/dani-desktop-wallpaper.jpg",
+        "filename": "dani-desktop-wallpaper.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "A teenager's bedroom wall used as a desktop photo: christmas lights, a corkboard of photo-booth strips, Sadie Hawkins Riot and The Lamplight Effect flyers, black canvas sneakers on the floor. Wide enough to fill a screen. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
+      },
+      "top-right": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/family-computer.jpg",
+        "filename": "family-computer.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "A beige early-2000s desktop tower and CRT on a desk in a teenager's room, dust on the plastic, christmas lights, the screen a wash of color. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
+      },
+      "bottom-left": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/bojangles.jpg",
+        "filename": "bojangles.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "A CRT showing a child's paint drawing of a hamster with a little halo, the screen the subject, a bedroom around it. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
+      },
+      "bottom-right": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/nano.jpg",
+        "filename": "nano.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "A silver second-generation iPod nano on a desk beside a labeled headphone cable,, christmas lights. An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
+      }
+    }
+  },
+  {
+    "grid_id": "grid-jo-1",
+    "aspect": "1:1",
+    "slots": {
+      "top-left": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/jo-forearm.jpg",
+        "filename": "jo-forearm.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "A woman's forearm on a drawing table. An ordinary realistic phone photo from 2026."
+      },
+      "top-right": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/jo-pluto-dog.jpg",
+        "filename": "jo-pluto-dog.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "A three-legged dog asleep under a drawing table, a northern apartment window, gray light. An ordinary realistic phone photo from 2026."
+      },
+      "bottom-left": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/jo-drawing.jpg",
+        "filename": "jo-drawing.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "Hands inking a picture-book page of a small dinosaur, the page's letters soft, the drawing sharp, the artist's face outside the frame. An ordinary realistic phone photo from 2026."
+      },
+      "bottom-right": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/jo-porch.jpg",
+        "filename": "jo-porch.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "A porch in northern light, a dinosaur lunchbox on the step, a woman's boots, her face outside the frame. An ordinary realistic phone photo from 2026."
+      }
+    }
+  },
+  {
+    "grid_id": "grid-gfx-1",
+    "aspect": "1:1",
+    "slots": {
+      "top-left": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/logo-lamplight.jpg",
+        "filename": "logo-lamplight.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "A textless lighthouse beam over a dark porch, paint and collage, a mark for a band logo"
+      },
+      "top-right": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/logo-cassette.jpg",
+        "filename": "logo-cassette.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "A textless broken cassette tape in red and black, a mark for a band logo"
+      },
+      "bottom-left": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/logo-sadie.jpg",
+        "filename": "logo-sadie.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "A textless sun with, a mark for a band logo"
+      },
+      "bottom-right": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/logo-wrenlake.jpg",
+        "filename": "logo-wrenlake.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "A textless roller skate and a single star, a mark for a show promoter"
+      }
+    }
+  },
+  {
+    "grid_id": "grid-gfx-2",
+    "aspect": "1:1",
+    "slots": {
+      "top-left": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/cover-porchlight.jpg",
+        "filename": "cover-porchlight.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "A textless album cover painting of one porch light at night"
+      },
+      "top-right": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/cover-summer.jpg",
+        "filename": "cover-summer.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "A textless album cover of a sunburned summer field"
+      },
+      "bottom-left": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/cover-condensation.jpg",
+        "filename": "cover-condensation.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "A textless album cover of a window fogged with condensation"
+      },
+      "bottom-right": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/cover-xoxo.jpg",
+        "filename": "cover-xoxo.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "A textless album cover of a match and a heart, collage"
+      }
+    }
+  },
+  {
+    "grid_id": "grid-gfx-3",
+    "aspect": "1:1",
+    "slots": {
+      "top-left": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/flyer-oct13-bg.jpg",
+        "filename": "flyer-oct13-bg.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "A textless xerox collage of stars and a roller rink, the background of a show flyer"
+      },
+      "top-right": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/poster-lamplight-bg.jpg",
+        "filename": "poster-lamplight-bg.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "A textless basement-show illustration, christmas lights and a drum kit, poster art"
+      },
+      "bottom-left": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/poster-cassette-bg.jpg",
+        "filename": "poster-cassette-bg.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "A textless red-light poster illustration of a screaming shape and a cassette"
+      },
+      "bottom-right": {
+        "repo": "last-login",
+        "output_path": "/Users/trose/Developer/last-login/art/gemini-in/ticket-warped-bg.jpg",
+        "filename": "ticket-warped-bg.jpg",
+        "aspect": "1:1",
+        "width": 1024,
+        "height": 1024,
+        "tag": "GEMINI_PRO_ONLY",
+        "prompt": "A textless lawn-ticket texture, summer, perforated edge, no printing"
+      }
+    }
+  }
+]
