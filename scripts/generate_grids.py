@@ -25,7 +25,8 @@ RULES = [
     "Each of the four photos is its own separate moment with its own background.",
     "Keep every face in the middle of its photo with clear space above the head and below the chin, because the top and bottom of each photo get trimmed.",
     "Everyone is fully dressed in everyday clothes. These are ordinary snapshots that friends and family took.",
-    "Band names: a word in quote marks is printed exactly as written, letter for letter, only on the item that photo names. Never mix words from two band names. At most one readable band name per photo. Every other shirt, poster or sticker has no readable words.",
+    "Band names: every name in quote marks is printed exactly as written, letter for letter, and only on the one item it is attached to (that person's shirt, that poster, that sticker). Never mix words from two band names, and never move a name to another item.",
+    "Rooms, crowds and friends should look real: other posters, flyers and band shirts are welcome. If any of them shows readable words, use only one of these band names, spelled exactly: \"MY CHEMICAL ROMANCE\", \"THE USED\", \"BRAND NEW\", \"SAOSIN\", \"SILVERSTEIN\". Otherwise keep the lettering too small or far away to read. Never invent a band name.",
     "A selfie is never a photo of someone holding up a camera. It is the view from the camera itself, so no camera or phone appears in it. Only a mirror selfie shows the camera, and only in the mirror.",
     "Plain image only: no date stamp, no red-eye, no vignette, no film grain, no frame or border. The game adds those itself.",
     "No captions, names or the grid id inside the image.",
@@ -108,7 +109,7 @@ DANI_CHAT = {
     "cast": [DANI, OWEN, MARI, LINDA, GARY],
     "grids": [
         ("v2-dani-1", [
-            p("dani-myspace-angle", f"{DANI}, in a black zip hoodie with silver sharpie stars on the sleeves. Christmas lights on the wall behind her and band flyers taped up. A small smirk, eyes up at the lens. {selfie()}"),
+            p("dani-myspace-angle", f"{DANI}, in a black zip hoodie with silver sharpie stars on the sleeves. Christmas lights on the wall behind her, and band flyers taped up, the biggest one reading \"HAWTHORNE HEIGHTS\". A small smirk, eyes up at the lens. {selfie()}"),
             p("dani-mirror-belt", f"{DANI}, in a Taking Back Sunday t-shirt, black skinny jeans and a white studded belt, standing in her cluttered bedroom. {mirror()}"),
             p("dani-desk-crt", f"{DANI}, sitting at a cluttered desk in front of a beige CRT computer whose screen glows pink and black, marker caps scattered around, turning to look back at the camera over her shoulder."),
             p("dani-bedroom-bed", f"{DANI}, sitting cross-legged on her twin bed tuning a black bass guitar, a poster printed with \"SENSES FAIL\" and a corkboard of photo-booth strips on the wall behind her."),
@@ -133,7 +134,7 @@ DANI_CHAT = {
         ]),
         ("v2-dani-4", [
             p("mari-sleepover", f"A sleepover on a bedroom floor with sleeping bags and christmas lights. {DANI_SHORT} and {MARI} sit side by side making peace signs, flash photo."),
-            p("christmas-2005", f"A living room on Christmas morning 2005 in front of a decorated tree, the last photo with all four of them on a couch, smiling at the camera: {DANI_SHORT}, a year younger, in a black hoodie; {OWEN}, at 8, holding a toy dinosaur; {LINDA}; and {GARY}."),
+            p("christmas-2005", f"A living room on Christmas morning 2005 in front of a decorated tree, the last photo with all four of them on a couch, smiling at the camera: {DANI_SHORT}, a year younger, in a Hawthorne Heights hoodie; {OWEN}, at 8, holding a toy dinosaur; {LINDA}; and {GARY}."),
             p("dani-floor-flyer", "No people. A hand-drawn show flyer lying crooked on bedroom carpet: black ink stars, a roller skate and a doodled lighthouse, with the lettering just soft scribbles you cannot read. A small silver digital camera beside it and the toes of black Converse at the edge of the frame."),
             p("dani-mall-fountain", f"{DANI_SHORT} and {MARI} sitting on the edge of a mall fountain, both holding orange smoothies, a Hot Topic storefront blurred behind them."),
         ]),
@@ -162,7 +163,7 @@ SIDE_CHATS = [
     {"name": "Brynn", "cast": [BRYNN], "grids": [("v2-brynn-1", [
         p("brynn-coontails", f"{BRYNN}. {selfie()}"),
         p("brynn-glamour", f"{BRYNN}, in a bathroom with harsh bulb lights, fixing her teased hair with one hand. {mirror()}"),
-        p("brynn-group", f"{BRYNN} in the middle of three friends in a roller-rink parking lot at night, flash photo. Her friends are a short boy in a striped hoodie, a girl with a blond bob, and a tall boy with a black fringe."),
+        p("brynn-group", f"{BRYNN} in the middle of three friends in a roller-rink parking lot at night, flash photo. Her friends are a short boy in a striped hoodie, a girl with a blond bob in a t-shirt reading \"MY CHEMICAL ROMANCE\", and a tall boy with a black fringe in a t-shirt reading \"THE USED\"."),
         p("brynn-belt", f"{BRYNN}, standing in a mall atrium in an Escape the Fate t-shirt and a wide white studded belt, hand on her hip."),
     ])]},
     {"name": "Kelsey", "cast": [KELSEY], "grids": [("v2-kelsey-1", [
@@ -181,13 +182,13 @@ SIDE_CHATS = [
             p("jared-car", "No people. A silver early-2000s sedan parked in a driveway at night under one streetlight, a star drawn in white window marker on the rear glass."),
         ]),
         ("v2-lamplight-1", [
-            p("lamplight-basement", f"The whole band playing in a wood-paneled basement with christmas lights and a poster printed with \"UNDEROATH\": {NATE} singing, {SCOOT} on bass and {JARED} on drums."),
+            p("lamplight-basement", f"The whole band playing in a wood-paneled basement with christmas lights, a poster on the left wall reading \"UNDEROATH\" and a poster on the right wall reading \"SAOSIN\": {NATE} singing, {SCOOT} on bass and {JARED} on drums."),
             p("lamplight-drums", "Jared behind his drum kit in the wood-paneled basement, sticks up, christmas lights."),
             p("lamplight-guitar", "Nate singing into a microphone with his guitar in the wood-paneled basement."),
             p("lamplight-bass", "Scoot playing bass next to an amp with a sticker printed with \"SAOSIN\" in the wood-paneled basement."),
         ]),
         ("v2-lamplight-2", [
-            p("lamplight-vfw", "Nate, Scoot and Jared on a small VFW hall stage in plain dark t-shirts, a plain solid-color curtain behind them."),
+            p("lamplight-vfw", "Nate, Scoot and Jared on a small VFW hall stage, a plain solid-color curtain behind them. Nate's t-shirt reads \"UNDEROATH\" and Scoot's t-shirt reads \"SAOSIN\"."),
             p("lamplight-vfw-nate", "Nate singing at that VFW show in an Emery t-shirt, eyes shut."),
             p("lamplight-press", "A posed band photo of Nate, Scoot and Jared in a school hallway, arms crossed, trying to look serious."),
             p("lamplight-press-jared", "Jared from the same posed set, sitting on a stool with drumsticks crossed, in an Underoath t-shirt."),
@@ -216,7 +217,7 @@ SIDE_CHATS = [
         ]),
         ("v2-sadie-2", [
             p("sadie-basement", "Tasha, Marcus and Devon playing in a wood-paneled basement, Tasha in a Silverstein t-shirt."),
-            p("sadie-vfw", "The same three on a small VFW hall stage, stickers on Marcus's guitar, a plain curtain behind them."),
+            p("sadie-vfw", "The same three on a small VFW hall stage, a sticker reading \"MATCHBOOK ROMANCE\" on Marcus's guitar, a plain curtain behind them."),
             p("sadie-press", "A posed band photo of Tasha, Marcus and Devon against a brick wall, Tasha in a studded belt."),
             p("tasha-high-angle", f"Tasha alone, heavy liner and a studded belt. {selfie()}"),
         ]),
@@ -231,9 +232,9 @@ SIDE_CHATS = [
             p("cassette-crowd", "The band seen from the back of the small red-lit basement, a few kids standing in front of them."),
         ]),
         ("v2-cassette-2", [
-            p("cassette-vfw", "The same four on a small VFW hall stage under red light, the singer in an Alesana t-shirt."),
+            p("cassette-vfw", "The same four on a small VFW hall stage under red light. The singer's t-shirt reads \"ALESANA\" and the guitarist's t-shirt reads \"BRING ME THE HORIZON\"."),
             p("cassette-vfw-singer", "The singer mid-scream at that VFW show in an Escape the Fate t-shirt."),
-            p("cassette-press", "A posed band photo of all four against a red-painted wall, in plain black t-shirts."),
+            p("cassette-press", "A posed band photo of all four against a red-painted wall. The singer's t-shirt reads \"ALESANA\", the drummer's t-shirt reads \"DROP DEAD, GORGEOUS\", and the other two wear plain black."),
             p("cassette-press-wide", "All four standing in a row in front of a plain gray backdrop, a stack of CDs at their feet."),
         ]),
     ]},
@@ -242,13 +243,13 @@ SIDE_CHATS = [
      "grids": [
         ("v2-famous-1", [
             p("rawrqueen-angle", f"Rawrqueen, in a Hawthorne Heights hoodie, eyes wide at the lens. {selfie()}"),
-            p("rawrqueen-mirror", f"Rawrqueen, in a From First to Last t-shirt and a studded belt, posters behind her. {mirror()}"),
+            p("rawrqueen-mirror", f"Rawrqueen, in a From First to Last t-shirt and a studded belt, a poster behind her reading \"SENSES FAIL\". {mirror()}"),
             p("rawrqueen-pose", "Rawrqueen, posed three-quarter in a To Write Love on Her Arms shirt, soft lamp light."),
             p("rawrqueen-full", "Rawrqueen, full length in her bedroom in checkered Converse, a tower of CDs beside her."),
         ]),
         ("v2-famous-2", [
             p("sceneking-angle", f"Sceneking, in a Fall Out Boy t-shirt. {selfie('his')}"),
-            p("sceneking-mirror", f"Sceneking, in a Panic! at the Disco t-shirt, posters behind him. {mirror('his')}"),
+            p("sceneking-mirror", f"Sceneking, in a Panic! at the Disco t-shirt, a poster behind him reading \"THE ACADEMY IS...\". {mirror('his')}"),
             p("sceneking-pose", "Sceneking, posed in a Gym Class Heroes hoodie and a studded belt, one hand in his hair."),
             p("sceneking-full", "Sceneking, full length outside a club at night holding a Sidekick phone, show flyers on the door behind him."),
         ]),
@@ -287,7 +288,7 @@ SIDE_CHATS = [
      "intro": ["No people in this chat. These are photos of things."],
      "grids": [
         ("v2-room-1", [
-            p("dani-desktop-wallpaper", "A teenager's bedroom wall: christmas lights, a corkboard of photo-booth strips, band flyers with no readable words, black canvas sneakers on the floor. Shot straight on."),
+            p("dani-desktop-wallpaper", "A teenager's bedroom wall: christmas lights, a corkboard of photo-booth strips, two band flyers, one reading \"SADIE HAWKINS RIOT\" and one reading \"THE LAMPLIGHT EFFECT\", black canvas sneakers on the floor. Shot straight on."),
             p("bojangles", "A beige CRT monitor in a bedroom showing a child's paint-program drawing of a hamster with a little halo. The screen is the subject."),
             p("family-computer", "A beige early-2000s desktop tower and CRT on a desk, dust on the plastic, christmas lights, the screen glowing with color."),
             p("lunchbox-closet", "An open childhood closet, a metal dinosaur lunchbox on the floor among old sneakers, a dark flip phone beside it.", PHONE),

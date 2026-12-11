@@ -33,11 +33,12 @@ Rules for every photo in this chat:
 - Each of the four photos is its own separate moment with its own background.
 - Keep every face in the middle of its photo with clear space above the head and below the chin, because the top and bottom of each photo get trimmed.
 - Everyone is fully dressed in everyday clothes. These are ordinary snapshots that friends and family took.
-- Band names: a word in quote marks is printed exactly as written, letter for letter, only on the item that photo names. Never mix words from two band names. At most one readable band name per photo. Every other shirt, poster or sticker has no readable words.
+- Band names: every name in quote marks is printed exactly as written, letter for letter, and only on the one item it is attached to (that person's shirt, that poster, that sticker). Never mix words from two band names, and never move a name to another item.
+- Rooms, crowds and friends should look real: other posters, flyers and band shirts are welcome. If any of them shows readable words, use only one of these band names, spelled exactly: "MY CHEMICAL ROMANCE", "THE USED", "BRAND NEW", "SAOSIN", "SILVERSTEIN". Otherwise keep the lettering too small or far away to read. Never invent a band name.
 - A selfie is never a photo of someone holding up a camera. It is the view from the camera itself, so no camera or phone appears in it. Only a mirror selfie shows the camera, and only in the mirror.
 - Plain image only: no date stamp, no red-eye, no vignette, no film grain, no frame or border. The game adds those itself.
 - No captions, names or the grid id inside the image.
-Top-left: A high-angle selfie, seen from the camera's own point of view. The camera is far above her head in her own outstretched hand, pointing straight down at her face, so she looks up into the lens with her chin tucked and eyes wide, her face big in the middle of the photo and her shoulders and the room falling away below. The photo is what the camera sees, not a photo of someone taking a selfie: there is no camera, phone or hand holding a camera anywhere in the photo. Danielle (Dani), a 16-year-old girl with pale skin, a round face, light freckles across her nose, jet-black hair with long side-swept bangs over her left eye and one hot-pink streak, and heavy black eyeliner, in a black zip hoodie with silver sharpie stars on the sleeves. Christmas lights on the wall behind her and band flyers taped up. A small smirk, eyes up at the lens. An ordinary realistic snapshot taken in 2006 on a cheap compact digital camera, plain clean image quality.
+Top-left: A high-angle selfie, seen from the camera's own point of view. The camera is far above her head in her own outstretched hand, pointing straight down at her face, so she looks up into the lens with her chin tucked and eyes wide, her face big in the middle of the photo and her shoulders and the room falling away below. The photo is what the camera sees, not a photo of someone taking a selfie: there is no camera, phone or hand holding a camera anywhere in the photo. Danielle (Dani), a 16-year-old girl with pale skin, a round face, light freckles across her nose, jet-black hair with long side-swept bangs over her left eye and one hot-pink streak, and heavy black eyeliner, in a black zip hoodie with silver sharpie stars on the sleeves. Christmas lights on the wall behind her, and band flyers taped up, the biggest one reading "HAWTHORNE HEIGHTS". A small smirk, eyes up at the lens. An ordinary realistic snapshot taken in 2006 on a cheap compact digital camera, plain clean image quality.
 Top-right: Danielle (Dani), a 16-year-old girl with pale skin, a round face, light freckles across her nose, jet-black hair with long side-swept bangs over her left eye and one hot-pink streak, and heavy black eyeliner, in a t-shirt printed with "TAKING BACK SUNDAY", black skinny jeans and a white studded belt, standing in her cluttered bedroom. This is a mirror selfie: she faces the mirror and the small silver camera shows only in the reflection, held at chest height so it does not cover her face. An ordinary realistic snapshot taken in 2006 on a cheap compact digital camera, plain clean image quality.
 Bottom-left: Danielle (Dani), a 16-year-old girl with pale skin, a round face, light freckles across her nose, jet-black hair with long side-swept bangs over her left eye and one hot-pink streak, and heavy black eyeliner, sitting at a cluttered desk in front of a beige CRT computer whose screen glows pink and black, marker caps scattered around, turning to look back at the camera over her shoulder. An ordinary realistic snapshot taken in 2006 on a cheap compact digital camera, plain clean image quality.
 Bottom-right: Danielle (Dani), a 16-year-old girl with pale skin, a round face, light freckles across her nose, jet-black hair with long side-swept bangs over her left eye and one hot-pink streak, and heavy black eyeliner, sitting cross-legged on her twin bed tuning a black bass guitar, a poster printed with "SENSES FAIL" and a corkboard of photo-booth strips on the wall behind her. An ordinary realistic snapshot taken in 2006 on a cheap compact digital camera, plain clean image quality.
@@ -70,7 +71,7 @@ Bottom-right: Owen (Danielle's little brother, a skinny 9-year-old boy with mess
 Make one square 1:1 image split edge to edge into a 2x2 grid of four separate touching photos. Write **v2-dani-4** in bold in the chat right above the image.
 Same rules and the same people as earlier in this chat. Everyone looks exactly like they did in the earlier grids.
 Top-left: A sleepover on a bedroom floor with sleeping bags and christmas lights. Danielle (the same girl as in the earlier grids) and Mari (Danielle's best friend, a 15-year-old girl with warm brown skin, long dark wavy hair, a big pink hair bow, braces on her teeth and a bright yellow top. She looks nothing like Danielle: no bangs, no pink streak, no eyeliner) sit side by side making peace signs, flash photo. An ordinary realistic snapshot taken in 2006 on a cheap compact digital camera, plain clean image quality.
-Top-right: A living room on Christmas morning 2005 in front of a decorated tree, the last photo with all four of them on a couch, smiling at the camera: Danielle (the same girl as in the earlier grids), a year younger, in a black hoodie; Owen (Danielle's little brother, a skinny 9-year-old boy with messy light-brown hair and a gap in his front teeth), at 8, holding a toy dinosaur; Linda, their mom, a tired kind woman in her mid-40s with brown hair pulled back in a clip; and Gary, their dad, a broad man in his mid-40s with a thick brown mustache and a ball cap. An ordinary realistic snapshot taken in 2006 on a cheap compact digital camera, plain clean image quality.
+Top-right: A living room on Christmas morning 2005 in front of a decorated tree, the last photo with all four of them on a couch, smiling at the camera: Danielle (the same girl as in the earlier grids), a year younger, in a hoodie printed with "HAWTHORNE HEIGHTS"; Owen (Danielle's little brother, a skinny 9-year-old boy with messy light-brown hair and a gap in his front teeth), at 8, holding a toy dinosaur; Linda, their mom, a tired kind woman in her mid-40s with brown hair pulled back in a clip; and Gary, their dad, a broad man in his mid-40s with a thick brown mustache and a ball cap. An ordinary realistic snapshot taken in 2006 on a cheap compact digital camera, plain clean image quality.
 Bottom-left: No people. A hand-drawn show flyer lying crooked on bedroom carpet: black ink stars, a roller skate and a doodled lighthouse, with the lettering just soft scribbles you cannot read. A small silver digital camera beside it and the toes of black Converse at the edge of the frame. An ordinary realistic snapshot taken in 2006 on a cheap compact digital camera, plain clean image quality.
 Bottom-right: Danielle (the same girl as in the earlier grids) and Mari (Danielle's best friend, a 15-year-old girl with warm brown skin, long dark wavy hair, a big pink hair bow, braces on her teeth and a bright yellow top. She looks nothing like Danielle: no bangs, no pink streak, no eyeliner) sitting on the edge of a mall fountain, both holding orange smoothies, a Hot Topic storefront blurred behind them. An ordinary realistic snapshot taken in 2006 on a cheap compact digital camera, plain clean image quality.
 
@@ -112,13 +113,14 @@ Rules for every photo in this chat:
 - Each of the four photos is its own separate moment with its own background.
 - Keep every face in the middle of its photo with clear space above the head and below the chin, because the top and bottom of each photo get trimmed.
 - Everyone is fully dressed in everyday clothes. These are ordinary snapshots that friends and family took.
-- Band names: a word in quote marks is printed exactly as written, letter for letter, only on the item that photo names. Never mix words from two band names. At most one readable band name per photo. Every other shirt, poster or sticker has no readable words.
+- Band names: every name in quote marks is printed exactly as written, letter for letter, and only on the one item it is attached to (that person's shirt, that poster, that sticker). Never mix words from two band names, and never move a name to another item.
+- Rooms, crowds and friends should look real: other posters, flyers and band shirts are welcome. If any of them shows readable words, use only one of these band names, spelled exactly: "MY CHEMICAL ROMANCE", "THE USED", "BRAND NEW", "SAOSIN", "SILVERSTEIN". Otherwise keep the lettering too small or far away to read. Never invent a band name.
 - A selfie is never a photo of someone holding up a camera. It is the view from the camera itself, so no camera or phone appears in it. Only a mirror selfie shows the camera, and only in the mirror.
 - Plain image only: no date stamp, no red-eye, no vignette, no film grain, no frame or border. The game adds those itself.
 - No captions, names or the grid id inside the image.
 Top-left: A high-angle selfie, seen from the camera's own point of view. The camera is far above her head in her own outstretched hand, pointing straight down at her face, so she looks up into the lens with her chin tucked and eyes wide, her face big in the middle of the photo and her shoulders and the room falling away below. The photo is what the camera sees, not a photo of someone taking a selfie: there is no camera, phone or hand holding a camera anywhere in the photo. Brynn, a 16-year-old girl with olive skin, a long narrow face, dark brown eyes, teased black hair with a big crown, blonde-and-black raccoon-striped coontail extensions, two snakebite lip rings and a hot-pink bow. An ordinary realistic snapshot taken in 2006 on a cheap compact digital camera, plain clean image quality.
 Top-right: Brynn, a 16-year-old girl with olive skin, a long narrow face, dark brown eyes, teased black hair with a big crown, blonde-and-black raccoon-striped coontail extensions, two snakebite lip rings and a hot-pink bow, in a bathroom with harsh bulb lights, fixing her teased hair with one hand. This is a mirror selfie: she faces the mirror and the small silver camera shows only in the reflection, held at chest height so it does not cover her face. An ordinary realistic snapshot taken in 2006 on a cheap compact digital camera, plain clean image quality.
-Bottom-left: Brynn, a 16-year-old girl with olive skin, a long narrow face, dark brown eyes, teased black hair with a big crown, blonde-and-black raccoon-striped coontail extensions, two snakebite lip rings and a hot-pink bow in the middle of three friends in a roller-rink parking lot at night, flash photo. Her friends are a short boy in a striped hoodie, a girl with a blond bob, and a tall boy with a black fringe. An ordinary realistic snapshot taken in 2006 on a cheap compact digital camera, plain clean image quality.
+Bottom-left: Brynn, a 16-year-old girl with olive skin, a long narrow face, dark brown eyes, teased black hair with a big crown, blonde-and-black raccoon-striped coontail extensions, two snakebite lip rings and a hot-pink bow in the middle of three friends in a roller-rink parking lot at night, flash photo. Her friends are a short boy in a striped hoodie, a girl with a blond bob in a t-shirt reading "MY CHEMICAL ROMANCE", and a tall boy with a black fringe in a t-shirt reading "THE USED". An ordinary realistic snapshot taken in 2006 on a cheap compact digital camera, plain clean image quality.
 Bottom-right: Brynn, a 16-year-old girl with olive skin, a long narrow face, dark brown eyes, teased black hair with a big crown, blonde-and-black raccoon-striped coontail extensions, two snakebite lip rings and a hot-pink bow, standing in a mall atrium in a t-shirt printed with "ESCAPE THE FATE" and a wide white studded belt, hand on her hip. An ordinary realistic snapshot taken in 2006 on a cheap compact digital camera, plain clean image quality.
 
 ################################################################################
@@ -135,7 +137,8 @@ Rules for every photo in this chat:
 - Each of the four photos is its own separate moment with its own background.
 - Keep every face in the middle of its photo with clear space above the head and below the chin, because the top and bottom of each photo get trimmed.
 - Everyone is fully dressed in everyday clothes. These are ordinary snapshots that friends and family took.
-- Band names: a word in quote marks is printed exactly as written, letter for letter, only on the item that photo names. Never mix words from two band names. At most one readable band name per photo. Every other shirt, poster or sticker has no readable words.
+- Band names: every name in quote marks is printed exactly as written, letter for letter, and only on the one item it is attached to (that person's shirt, that poster, that sticker). Never mix words from two band names, and never move a name to another item.
+- Rooms, crowds and friends should look real: other posters, flyers and band shirts are welcome. If any of them shows readable words, use only one of these band names, spelled exactly: "MY CHEMICAL ROMANCE", "THE USED", "BRAND NEW", "SAOSIN", "SILVERSTEIN". Otherwise keep the lettering too small or far away to read. Never invent a band name.
 - A selfie is never a photo of someone holding up a camera. It is the view from the camera itself, so no camera or phone appears in it. Only a mirror selfie shows the camera, and only in the mirror.
 - Plain image only: no date stamp, no red-eye, no vignette, no film grain, no frame or border. The game adds those itself.
 - No captions, names or the grid id inside the image.
@@ -160,7 +163,8 @@ Rules for every photo in this chat:
 - Each of the four photos is its own separate moment with its own background.
 - Keep every face in the middle of its photo with clear space above the head and below the chin, because the top and bottom of each photo get trimmed.
 - Everyone is fully dressed in everyday clothes. These are ordinary snapshots that friends and family took.
-- Band names: a word in quote marks is printed exactly as written, letter for letter, only on the item that photo names. Never mix words from two band names. At most one readable band name per photo. Every other shirt, poster or sticker has no readable words.
+- Band names: every name in quote marks is printed exactly as written, letter for letter, and only on the one item it is attached to (that person's shirt, that poster, that sticker). Never mix words from two band names, and never move a name to another item.
+- Rooms, crowds and friends should look real: other posters, flyers and band shirts are welcome. If any of them shows readable words, use only one of these band names, spelled exactly: "MY CHEMICAL ROMANCE", "THE USED", "BRAND NEW", "SAOSIN", "SILVERSTEIN". Otherwise keep the lettering too small or far away to read. Never invent a band name.
 - A selfie is never a photo of someone holding up a camera. It is the view from the camera itself, so no camera or phone appears in it. Only a mirror selfie shows the camera, and only in the mirror.
 - Plain image only: no date stamp, no red-eye, no vignette, no film grain, no frame or border. The game adds those itself.
 - No captions, names or the grid id inside the image.
@@ -172,7 +176,7 @@ Bottom-right: No people. A silver early-2000s sedan parked in a driveway at nigh
 ----- v2-lamplight-1: message 2 of 3 in this chat. Save as v2-lamplight-1.png -----
 Make one square 1:1 image split edge to edge into a 2x2 grid of four separate touching photos. Write **v2-lamplight-1** in bold in the chat right above the image.
 Same rules and the same people as earlier in this chat. Everyone looks exactly like they did in the earlier grids.
-Top-left: The whole band playing in a wood-paneled basement with christmas lights and a poster printed with "UNDEROATH": Nate, a 19-year-old singer and guitarist with dark curly hair and thick black-framed glasses singing, Scoot, an 18-year-old bassist, stocky, with a shaved head and a wide grin on bass and Jared, a lanky 19-year-old drummer with shaggy sandy-blond hair, light stubble and a small silver hoop in one ear on drums. An ordinary realistic snapshot taken in 2006 on a cheap compact digital camera, plain clean image quality.
+Top-left: The whole band playing in a wood-paneled basement with christmas lights, a poster on the left wall reading "UNDEROATH" and a poster on the right wall reading "SAOSIN": Nate, a 19-year-old singer and guitarist with dark curly hair and thick black-framed glasses singing, Scoot, an 18-year-old bassist, stocky, with a shaved head and a wide grin on bass and Jared, a lanky 19-year-old drummer with shaggy sandy-blond hair, light stubble and a small silver hoop in one ear on drums. An ordinary realistic snapshot taken in 2006 on a cheap compact digital camera, plain clean image quality.
 Top-right: Jared behind his drum kit in the wood-paneled basement, sticks up, christmas lights. An ordinary realistic snapshot taken in 2006 on a cheap compact digital camera, plain clean image quality.
 Bottom-left: Nate singing into a microphone with his guitar in the wood-paneled basement. An ordinary realistic snapshot taken in 2006 on a cheap compact digital camera, plain clean image quality.
 Bottom-right: Scoot playing bass next to an amp with a sticker printed with "SAOSIN" in the wood-paneled basement. An ordinary realistic snapshot taken in 2006 on a cheap compact digital camera, plain clean image quality.
@@ -180,7 +184,7 @@ Bottom-right: Scoot playing bass next to an amp with a sticker printed with "SAO
 ----- v2-lamplight-2: message 3 of 3 in this chat. Save as v2-lamplight-2.png -----
 Make one square 1:1 image split edge to edge into a 2x2 grid of four separate touching photos. Write **v2-lamplight-2** in bold in the chat right above the image.
 Same rules and the same people as earlier in this chat. Everyone looks exactly like they did in the earlier grids.
-Top-left: Nate, Scoot and Jared on a small VFW hall stage in plain dark t-shirts, a plain solid-color curtain behind them. An ordinary realistic snapshot taken in 2006 on a cheap compact digital camera, plain clean image quality.
+Top-left: Nate, Scoot and Jared on a small VFW hall stage, a plain solid-color curtain behind them. Nate's t-shirt reads "UNDEROATH" and Scoot's t-shirt reads "SAOSIN". An ordinary realistic snapshot taken in 2006 on a cheap compact digital camera, plain clean image quality.
 Top-right: Nate singing at that VFW show in a t-shirt printed with "EMERY", eyes shut. An ordinary realistic snapshot taken in 2006 on a cheap compact digital camera, plain clean image quality.
 Bottom-left: A posed band photo of Nate, Scoot and Jared in a school hallway, arms crossed, trying to look serious. An ordinary realistic snapshot taken in 2006 on a cheap compact digital camera, plain clean image quality.
 Bottom-right: Jared from the same posed set, sitting on a stool with drumsticks crossed, in a t-shirt printed with "UNDEROATH". An ordinary realistic snapshot taken in 2006 on a cheap compact digital camera, plain clean image quality.
@@ -199,7 +203,8 @@ Rules for every photo in this chat:
 - Each of the four photos is its own separate moment with its own background.
 - Keep every face in the middle of its photo with clear space above the head and below the chin, because the top and bottom of each photo get trimmed.
 - Everyone is fully dressed in everyday clothes. These are ordinary snapshots that friends and family took.
-- Band names: a word in quote marks is printed exactly as written, letter for letter, only on the item that photo names. Never mix words from two band names. At most one readable band name per photo. Every other shirt, poster or sticker has no readable words.
+- Band names: every name in quote marks is printed exactly as written, letter for letter, and only on the one item it is attached to (that person's shirt, that poster, that sticker). Never mix words from two band names, and never move a name to another item.
+- Rooms, crowds and friends should look real: other posters, flyers and band shirts are welcome. If any of them shows readable words, use only one of these band names, spelled exactly: "MY CHEMICAL ROMANCE", "THE USED", "BRAND NEW", "SAOSIN", "SILVERSTEIN". Otherwise keep the lettering too small or far away to read. Never invent a band name.
 - A selfie is never a photo of someone holding up a camera. It is the view from the camera itself, so no camera or phone appears in it. Only a mirror selfie shows the camera, and only in the mirror.
 - Plain image only: no date stamp, no red-eye, no vignette, no film grain, no frame or border. The game adds those itself.
 - No captions, names or the grid id inside the image.
@@ -222,7 +227,8 @@ Rules for every photo in this chat:
 - Each of the four photos is its own separate moment with its own background.
 - Keep every face in the middle of its photo with clear space above the head and below the chin, because the top and bottom of each photo get trimmed.
 - Everyone is fully dressed in everyday clothes. These are ordinary snapshots that friends and family took.
-- Band names: a word in quote marks is printed exactly as written, letter for letter, only on the item that photo names. Never mix words from two band names. At most one readable band name per photo. Every other shirt, poster or sticker has no readable words.
+- Band names: every name in quote marks is printed exactly as written, letter for letter, and only on the one item it is attached to (that person's shirt, that poster, that sticker). Never mix words from two band names, and never move a name to another item.
+- Rooms, crowds and friends should look real: other posters, flyers and band shirts are welcome. If any of them shows readable words, use only one of these band names, spelled exactly: "MY CHEMICAL ROMANCE", "THE USED", "BRAND NEW", "SAOSIN", "SILVERSTEIN". Otherwise keep the lettering too small or far away to read. Never invent a band name.
 - A selfie is never a photo of someone holding up a camera. It is the view from the camera itself, so no camera or phone appears in it. Only a mirror selfie shows the camera, and only in the mirror.
 - Plain image only: no date stamp, no red-eye, no vignette, no film grain, no frame or border. The game adds those itself.
 - No captions, names or the grid id inside the image.
@@ -246,7 +252,8 @@ Rules for every photo in this chat:
 - Each of the four photos is its own separate moment with its own background.
 - Keep every face in the middle of its photo with clear space above the head and below the chin, because the top and bottom of each photo get trimmed.
 - Everyone is fully dressed in everyday clothes. These are ordinary snapshots that friends and family took.
-- Band names: a word in quote marks is printed exactly as written, letter for letter, only on the item that photo names. Never mix words from two band names. At most one readable band name per photo. Every other shirt, poster or sticker has no readable words.
+- Band names: every name in quote marks is printed exactly as written, letter for letter, and only on the one item it is attached to (that person's shirt, that poster, that sticker). Never mix words from two band names, and never move a name to another item.
+- Rooms, crowds and friends should look real: other posters, flyers and band shirts are welcome. If any of them shows readable words, use only one of these band names, spelled exactly: "MY CHEMICAL ROMANCE", "THE USED", "BRAND NEW", "SAOSIN", "SILVERSTEIN". Otherwise keep the lettering too small or far away to read. Never invent a band name.
 - A selfie is never a photo of someone holding up a camera. It is the view from the camera itself, so no camera or phone appears in it. Only a mirror selfie shows the camera, and only in the mirror.
 - Plain image only: no date stamp, no red-eye, no vignette, no film grain, no frame or border. The game adds those itself.
 - No captions, names or the grid id inside the image.
@@ -259,7 +266,7 @@ Bottom-right: Tasha laughing between songs, rink lights behind her. An ordinary 
 Make one square 1:1 image split edge to edge into a 2x2 grid of four separate touching photos. Write **v2-sadie-2** in bold in the chat right above the image.
 Same rules and the same people as earlier in this chat. Everyone looks exactly like they did in the earlier grids.
 Top-left: Tasha, Marcus and Devon playing in a wood-paneled basement, Tasha in a t-shirt printed with "SILVERSTEIN". An ordinary realistic snapshot taken in 2006 on a cheap compact digital camera, plain clean image quality.
-Top-right: The same three on a small VFW hall stage, stickers on Marcus's guitar, a plain curtain behind them. An ordinary realistic snapshot taken in 2006 on a cheap compact digital camera, plain clean image quality.
+Top-right: The same three on a small VFW hall stage, a sticker reading "MATCHBOOK ROMANCE" on Marcus's guitar, a plain curtain behind them. An ordinary realistic snapshot taken in 2006 on a cheap compact digital camera, plain clean image quality.
 Bottom-left: A posed band photo of Tasha, Marcus and Devon against a brick wall, Tasha in a studded belt. An ordinary realistic snapshot taken in 2006 on a cheap compact digital camera, plain clean image quality.
 Bottom-right: A high-angle selfie, seen from the camera's own point of view. The camera is far above her head in her own outstretched hand, pointing straight down at her face, so she looks up into the lens with her chin tucked and eyes wide, her face big in the middle of the photo and her shoulders and the room falling away below. The photo is what the camera sees, not a photo of someone taking a selfie: there is no camera, phone or hand holding a camera anywhere in the photo. Tasha alone, heavy liner and a studded belt. An ordinary realistic snapshot taken in 2006 on a cheap compact digital camera, plain clean image quality.
 
@@ -277,7 +284,8 @@ Rules for every photo in this chat:
 - Each of the four photos is its own separate moment with its own background.
 - Keep every face in the middle of its photo with clear space above the head and below the chin, because the top and bottom of each photo get trimmed.
 - Everyone is fully dressed in everyday clothes. These are ordinary snapshots that friends and family took.
-- Band names: a word in quote marks is printed exactly as written, letter for letter, only on the item that photo names. Never mix words from two band names. At most one readable band name per photo. Every other shirt, poster or sticker has no readable words.
+- Band names: every name in quote marks is printed exactly as written, letter for letter, and only on the one item it is attached to (that person's shirt, that poster, that sticker). Never mix words from two band names, and never move a name to another item.
+- Rooms, crowds and friends should look real: other posters, flyers and band shirts are welcome. If any of them shows readable words, use only one of these band names, spelled exactly: "MY CHEMICAL ROMANCE", "THE USED", "BRAND NEW", "SAOSIN", "SILVERSTEIN". Otherwise keep the lettering too small or far away to read. Never invent a band name.
 - A selfie is never a photo of someone holding up a camera. It is the view from the camera itself, so no camera or phone appears in it. Only a mirror selfie shows the camera, and only in the mirror.
 - Plain image only: no date stamp, no red-eye, no vignette, no film grain, no frame or border. The game adds those itself.
 - No captions, names or the grid id inside the image.
@@ -289,9 +297,9 @@ Bottom-right: The band seen from the back of the small red-lit basement, a few k
 ----- v2-cassette-2: message 2 of 2 in this chat. Save as v2-cassette-2.png -----
 Make one square 1:1 image split edge to edge into a 2x2 grid of four separate touching photos. Write **v2-cassette-2** in bold in the chat right above the image.
 Same rules and the same people as earlier in this chat. Everyone looks exactly like they did in the earlier grids.
-Top-left: The same four on a small VFW hall stage under red light, the singer in a t-shirt printed with "ALESANA". An ordinary realistic snapshot taken in 2006 on a cheap compact digital camera, plain clean image quality.
+Top-left: The same four on a small VFW hall stage under red light. The singer's t-shirt reads "ALESANA" and the guitarist's t-shirt reads "BRING ME THE HORIZON". An ordinary realistic snapshot taken in 2006 on a cheap compact digital camera, plain clean image quality.
 Top-right: The singer mid-scream at that VFW show in a t-shirt printed with "ESCAPE THE FATE". An ordinary realistic snapshot taken in 2006 on a cheap compact digital camera, plain clean image quality.
-Bottom-left: A posed band photo of all four against a red-painted wall, in plain black t-shirts. An ordinary realistic snapshot taken in 2006 on a cheap compact digital camera, plain clean image quality.
+Bottom-left: A posed band photo of all four against a red-painted wall. The singer's t-shirt reads "ALESANA", the drummer's t-shirt reads "DROP DEAD, GORGEOUS", and the other two wear plain black. An ordinary realistic snapshot taken in 2006 on a cheap compact digital camera, plain clean image quality.
 Bottom-right: All four standing in a row in front of a plain gray backdrop, a stack of CDs at their feet. An ordinary realistic snapshot taken in 2006 on a cheap compact digital camera, plain clean image quality.
 
 ################################################################################
@@ -309,12 +317,13 @@ Rules for every photo in this chat:
 - Each of the four photos is its own separate moment with its own background.
 - Keep every face in the middle of its photo with clear space above the head and below the chin, because the top and bottom of each photo get trimmed.
 - Everyone is fully dressed in everyday clothes. These are ordinary snapshots that friends and family took.
-- Band names: a word in quote marks is printed exactly as written, letter for letter, only on the item that photo names. Never mix words from two band names. At most one readable band name per photo. Every other shirt, poster or sticker has no readable words.
+- Band names: every name in quote marks is printed exactly as written, letter for letter, and only on the one item it is attached to (that person's shirt, that poster, that sticker). Never mix words from two band names, and never move a name to another item.
+- Rooms, crowds and friends should look real: other posters, flyers and band shirts are welcome. If any of them shows readable words, use only one of these band names, spelled exactly: "MY CHEMICAL ROMANCE", "THE USED", "BRAND NEW", "SAOSIN", "SILVERSTEIN". Otherwise keep the lettering too small or far away to read. Never invent a band name.
 - A selfie is never a photo of someone holding up a camera. It is the view from the camera itself, so no camera or phone appears in it. Only a mirror selfie shows the camera, and only in the mirror.
 - Plain image only: no date stamp, no red-eye, no vignette, no film grain, no frame or border. The game adds those itself.
 - No captions, names or the grid id inside the image.
 Top-left: A high-angle selfie, seen from the camera's own point of view. The camera is far above her head in her own outstretched hand, pointing straight down at her face, so she looks up into the lens with her chin tucked and eyes wide, her face big in the middle of the photo and her shoulders and the room falling away below. The photo is what the camera sees, not a photo of someone taking a selfie: there is no camera, phone or hand holding a camera anywhere in the photo. Rawrqueen, in a hoodie printed with "HAWTHORNE HEIGHTS", eyes wide at the lens. An ordinary realistic snapshot taken in 2006 on a cheap compact digital camera, plain clean image quality.
-Top-right: Rawrqueen, in a t-shirt printed with "FROM FIRST TO LAST" and a studded belt, posters behind her. This is a mirror selfie: she faces the mirror and the small silver camera shows only in the reflection, held at chest height so it does not cover her face. An ordinary realistic snapshot taken in 2006 on a cheap compact digital camera, plain clean image quality.
+Top-right: Rawrqueen, in a t-shirt printed with "FROM FIRST TO LAST" and a studded belt, a poster behind her reading "SENSES FAIL". This is a mirror selfie: she faces the mirror and the small silver camera shows only in the reflection, held at chest height so it does not cover her face. An ordinary realistic snapshot taken in 2006 on a cheap compact digital camera, plain clean image quality.
 Bottom-left: Rawrqueen, posed three-quarter in a shirt printed with "TO WRITE LOVE ON HER ARMS", soft lamp light. An ordinary realistic snapshot taken in 2006 on a cheap compact digital camera, plain clean image quality.
 Bottom-right: Rawrqueen, full length in her bedroom in checkered Converse, a tower of CDs beside her. An ordinary realistic snapshot taken in 2006 on a cheap compact digital camera, plain clean image quality.
 
@@ -322,7 +331,7 @@ Bottom-right: Rawrqueen, full length in her bedroom in checkered Converse, a tow
 Make one square 1:1 image split edge to edge into a 2x2 grid of four separate touching photos. Write **v2-famous-2** in bold in the chat right above the image.
 Same rules and the same people as earlier in this chat. Everyone looks exactly like they did in the earlier grids.
 Top-left: A high-angle selfie, seen from the camera's own point of view. The camera is far above his head in his own outstretched hand, pointing straight down at his face, so he looks up into the lens with his chin tucked and eyes wide, his face big in the middle of the photo and his shoulders and the room falling away below. The photo is what the camera sees, not a photo of someone taking a selfie: there is no camera, phone or hand holding a camera anywhere in the photo. Sceneking, in a t-shirt printed with "FALL OUT BOY". An ordinary realistic snapshot taken in 2006 on a cheap compact digital camera, plain clean image quality.
-Top-right: Sceneking, in a t-shirt printed with "PANIC! AT THE DISCO", posters behind him. This is a mirror selfie: he faces the mirror and the small silver camera shows only in the reflection, held at chest height so it does not cover his face. An ordinary realistic snapshot taken in 2006 on a cheap compact digital camera, plain clean image quality.
+Top-right: Sceneking, in a t-shirt printed with "PANIC! AT THE DISCO", a poster behind him reading "THE ACADEMY IS...". This is a mirror selfie: he faces the mirror and the small silver camera shows only in the reflection, held at chest height so it does not cover his face. An ordinary realistic snapshot taken in 2006 on a cheap compact digital camera, plain clean image quality.
 Bottom-left: Sceneking, posed in a hoodie printed with "GYM CLASS HEROES" and a studded belt, one hand in his hair. An ordinary realistic snapshot taken in 2006 on a cheap compact digital camera, plain clean image quality.
 Bottom-right: Sceneking, full length outside a club at night holding a Sidekick phone, show flyers on the door behind him. An ordinary realistic snapshot taken in 2006 on a cheap compact digital camera, plain clean image quality.
 
@@ -340,7 +349,8 @@ Rules for every photo in this chat:
 - Each of the four photos is its own separate moment with its own background.
 - Keep every face in the middle of its photo with clear space above the head and below the chin, because the top and bottom of each photo get trimmed.
 - Everyone is fully dressed in everyday clothes. These are ordinary snapshots that friends and family took.
-- Band names: a word in quote marks is printed exactly as written, letter for letter, only on the item that photo names. Never mix words from two band names. At most one readable band name per photo. Every other shirt, poster or sticker has no readable words.
+- Band names: every name in quote marks is printed exactly as written, letter for letter, and only on the one item it is attached to (that person's shirt, that poster, that sticker). Never mix words from two band names, and never move a name to another item.
+- Rooms, crowds and friends should look real: other posters, flyers and band shirts are welcome. If any of them shows readable words, use only one of these band names, spelled exactly: "MY CHEMICAL ROMANCE", "THE USED", "BRAND NEW", "SAOSIN", "SILVERSTEIN". Otherwise keep the lettering too small or far away to read. Never invent a band name.
 - A selfie is never a photo of someone holding up a camera. It is the view from the camera itself, so no camera or phone appears in it. Only a mirror selfie shows the camera, and only in the mirror.
 - Plain image only: no date stamp, no red-eye, no vignette, no film grain, no frame or border. The game adds those itself.
 - No captions, names or the grid id inside the image.
@@ -363,7 +373,8 @@ Rules for every photo in this chat:
 - Each of the four photos is its own separate moment with its own background.
 - Keep every face in the middle of its photo with clear space above the head and below the chin, because the top and bottom of each photo get trimmed.
 - Everyone is fully dressed in everyday clothes. These are ordinary snapshots that friends and family took.
-- Band names: a word in quote marks is printed exactly as written, letter for letter, only on the item that photo names. Never mix words from two band names. At most one readable band name per photo. Every other shirt, poster or sticker has no readable words.
+- Band names: every name in quote marks is printed exactly as written, letter for letter, and only on the one item it is attached to (that person's shirt, that poster, that sticker). Never mix words from two band names, and never move a name to another item.
+- Rooms, crowds and friends should look real: other posters, flyers and band shirts are welcome. If any of them shows readable words, use only one of these band names, spelled exactly: "MY CHEMICAL ROMANCE", "THE USED", "BRAND NEW", "SAOSIN", "SILVERSTEIN". Otherwise keep the lettering too small or far away to read. Never invent a band name.
 - A selfie is never a photo of someone holding up a camera. It is the view from the camera itself, so no camera or phone appears in it. Only a mirror selfie shows the camera, and only in the mirror.
 - Plain image only: no date stamp, no red-eye, no vignette, no film grain, no frame or border. The game adds those itself.
 - No captions, names or the grid id inside the image.
@@ -386,7 +397,8 @@ Rules for every photo in this chat:
 - Each of the four photos is its own separate moment with its own background.
 - Keep every face in the middle of its photo with clear space above the head and below the chin, because the top and bottom of each photo get trimmed.
 - Everyone is fully dressed in everyday clothes. These are ordinary snapshots that friends and family took.
-- Band names: a word in quote marks is printed exactly as written, letter for letter, only on the item that photo names. Never mix words from two band names. At most one readable band name per photo. Every other shirt, poster or sticker has no readable words.
+- Band names: every name in quote marks is printed exactly as written, letter for letter, and only on the one item it is attached to (that person's shirt, that poster, that sticker). Never mix words from two band names, and never move a name to another item.
+- Rooms, crowds and friends should look real: other posters, flyers and band shirts are welcome. If any of them shows readable words, use only one of these band names, spelled exactly: "MY CHEMICAL ROMANCE", "THE USED", "BRAND NEW", "SAOSIN", "SILVERSTEIN". Otherwise keep the lettering too small or far away to read. Never invent a band name.
 - A selfie is never a photo of someone holding up a camera. It is the view from the camera itself, so no camera or phone appears in it. Only a mirror selfie shows the camera, and only in the mirror.
 - Plain image only: no date stamp, no red-eye, no vignette, no film grain, no frame or border. The game adds those itself.
 - No captions, names or the grid id inside the image.
@@ -407,7 +419,8 @@ Rules for every photo in this chat:
 - Each of the four photos is its own separate moment with its own background.
 - Keep every face in the middle of its photo with clear space above the head and below the chin, because the top and bottom of each photo get trimmed.
 - Everyone is fully dressed in everyday clothes. These are ordinary snapshots that friends and family took.
-- Band names: a word in quote marks is printed exactly as written, letter for letter, only on the item that photo names. Never mix words from two band names. At most one readable band name per photo. Every other shirt, poster or sticker has no readable words.
+- Band names: every name in quote marks is printed exactly as written, letter for letter, and only on the one item it is attached to (that person's shirt, that poster, that sticker). Never mix words from two band names, and never move a name to another item.
+- Rooms, crowds and friends should look real: other posters, flyers and band shirts are welcome. If any of them shows readable words, use only one of these band names, spelled exactly: "MY CHEMICAL ROMANCE", "THE USED", "BRAND NEW", "SAOSIN", "SILVERSTEIN". Otherwise keep the lettering too small or far away to read. Never invent a band name.
 - A selfie is never a photo of someone holding up a camera. It is the view from the camera itself, so no camera or phone appears in it. Only a mirror selfie shows the camera, and only in the mirror.
 - Plain image only: no date stamp, no red-eye, no vignette, no film grain, no frame or border. The game adds those itself.
 - No captions, names or the grid id inside the image.
@@ -428,11 +441,12 @@ Rules for every photo in this chat:
 - Each of the four photos is its own separate moment with its own background.
 - Keep every face in the middle of its photo with clear space above the head and below the chin, because the top and bottom of each photo get trimmed.
 - Everyone is fully dressed in everyday clothes. These are ordinary snapshots that friends and family took.
-- Band names: a word in quote marks is printed exactly as written, letter for letter, only on the item that photo names. Never mix words from two band names. At most one readable band name per photo. Every other shirt, poster or sticker has no readable words.
+- Band names: every name in quote marks is printed exactly as written, letter for letter, and only on the one item it is attached to (that person's shirt, that poster, that sticker). Never mix words from two band names, and never move a name to another item.
+- Rooms, crowds and friends should look real: other posters, flyers and band shirts are welcome. If any of them shows readable words, use only one of these band names, spelled exactly: "MY CHEMICAL ROMANCE", "THE USED", "BRAND NEW", "SAOSIN", "SILVERSTEIN". Otherwise keep the lettering too small or far away to read. Never invent a band name.
 - A selfie is never a photo of someone holding up a camera. It is the view from the camera itself, so no camera or phone appears in it. Only a mirror selfie shows the camera, and only in the mirror.
 - Plain image only: no date stamp, no red-eye, no vignette, no film grain, no frame or border. The game adds those itself.
 - No captions, names or the grid id inside the image.
-Top-left: A teenager's bedroom wall: christmas lights, a corkboard of photo-booth strips, band flyers with no readable words, black canvas sneakers on the floor. Shot straight on. An ordinary realistic snapshot taken in 2006 on a cheap compact digital camera, plain clean image quality.
+Top-left: A teenager's bedroom wall: christmas lights, a corkboard of photo-booth strips, two band flyers, one reading "SADIE HAWKINS RIOT" and one reading "THE LAMPLIGHT EFFECT", black canvas sneakers on the floor. Shot straight on. An ordinary realistic snapshot taken in 2006 on a cheap compact digital camera, plain clean image quality.
 Top-right: A beige CRT monitor in a bedroom showing a child's paint-program drawing of a hamster with a little halo. The screen is the subject. An ordinary realistic snapshot taken in 2006 on a cheap compact digital camera, plain clean image quality.
 Bottom-left: A beige early-2000s desktop tower and CRT on a desk, dust on the plastic, christmas lights, the screen glowing with color. An ordinary realistic snapshot taken in 2006 on a cheap compact digital camera, plain clean image quality.
 Bottom-right: An open childhood closet, a metal dinosaur lunchbox on the floor among old sneakers, a dark flip phone beside it. An ordinary realistic phone photo taken in 2026, plain clean image quality.
@@ -465,7 +479,8 @@ Rules for every photo in this chat:
 - Each of the four photos is its own separate moment with its own background.
 - Keep every face in the middle of its photo with clear space above the head and below the chin, because the top and bottom of each photo get trimmed.
 - Everyone is fully dressed in everyday clothes. These are ordinary snapshots that friends and family took.
-- Band names: a word in quote marks is printed exactly as written, letter for letter, only on the item that photo names. Never mix words from two band names. At most one readable band name per photo. Every other shirt, poster or sticker has no readable words.
+- Band names: every name in quote marks is printed exactly as written, letter for letter, and only on the one item it is attached to (that person's shirt, that poster, that sticker). Never mix words from two band names, and never move a name to another item.
+- Rooms, crowds and friends should look real: other posters, flyers and band shirts are welcome. If any of them shows readable words, use only one of these band names, spelled exactly: "MY CHEMICAL ROMANCE", "THE USED", "BRAND NEW", "SAOSIN", "SILVERSTEIN". Otherwise keep the lettering too small or far away to read. Never invent a band name.
 - A selfie is never a photo of someone holding up a camera. It is the view from the camera itself, so no camera or phone appears in it. Only a mirror selfie shows the camera, and only in the mirror.
 - Plain image only: no date stamp, no red-eye, no vignette, no film grain, no frame or border. The game adds those itself.
 - No captions, names or the grid id inside the image.
@@ -508,7 +523,8 @@ Rules for every photo in this chat:
 - Each of the four photos is its own separate moment with its own background.
 - Keep every face in the middle of its photo with clear space above the head and below the chin, because the top and bottom of each photo get trimmed.
 - Everyone is fully dressed in everyday clothes. These are ordinary snapshots that friends and family took.
-- Band names: a word in quote marks is printed exactly as written, letter for letter, only on the item that photo names. Never mix words from two band names. At most one readable band name per photo. Every other shirt, poster or sticker has no readable words.
+- Band names: every name in quote marks is printed exactly as written, letter for letter, and only on the one item it is attached to (that person's shirt, that poster, that sticker). Never mix words from two band names, and never move a name to another item.
+- Rooms, crowds and friends should look real: other posters, flyers and band shirts are welcome. If any of them shows readable words, use only one of these band names, spelled exactly: "MY CHEMICAL ROMANCE", "THE USED", "BRAND NEW", "SAOSIN", "SILVERSTEIN". Otherwise keep the lettering too small or far away to read. Never invent a band name.
 - A selfie is never a photo of someone holding up a camera. It is the view from the camera itself, so no camera or phone appears in it. Only a mirror selfie shows the camera, and only in the mirror.
 - Plain image only: no date stamp, no red-eye, no vignette, no film grain, no frame or border. The game adds those itself.
 - No captions, names or the grid id inside the image.
@@ -559,7 +575,8 @@ Rules for every photo in this chat:
 - Each of the four photos is its own separate moment with its own background.
 - Keep every face in the middle of its photo with clear space above the head and below the chin, because the top and bottom of each photo get trimmed.
 - Everyone is fully dressed in everyday clothes. These are ordinary snapshots that friends and family took.
-- Band names: a word in quote marks is printed exactly as written, letter for letter, only on the item that photo names. Never mix words from two band names. At most one readable band name per photo. Every other shirt, poster or sticker has no readable words.
+- Band names: every name in quote marks is printed exactly as written, letter for letter, and only on the one item it is attached to (that person's shirt, that poster, that sticker). Never mix words from two band names, and never move a name to another item.
+- Rooms, crowds and friends should look real: other posters, flyers and band shirts are welcome. If any of them shows readable words, use only one of these band names, spelled exactly: "MY CHEMICAL ROMANCE", "THE USED", "BRAND NEW", "SAOSIN", "SILVERSTEIN". Otherwise keep the lettering too small or far away to read. Never invent a band name.
 - A selfie is never a photo of someone holding up a camera. It is the view from the camera itself, so no camera or phone appears in it. Only a mirror selfie shows the camera, and only in the mirror.
 - Plain image only: no date stamp, no red-eye, no vignette, no film grain, no frame or border. The game adds those itself.
 - No captions, names or the grid id inside the image.
@@ -610,7 +627,8 @@ Rules for every photo in this chat:
 - Each of the four photos is its own separate moment with its own background.
 - Keep every face in the middle of its photo with clear space above the head and below the chin, because the top and bottom of each photo get trimmed.
 - Everyone is fully dressed in everyday clothes. These are ordinary snapshots that friends and family took.
-- Band names: a word in quote marks is printed exactly as written, letter for letter, only on the item that photo names. Never mix words from two band names. At most one readable band name per photo. Every other shirt, poster or sticker has no readable words.
+- Band names: every name in quote marks is printed exactly as written, letter for letter, and only on the one item it is attached to (that person's shirt, that poster, that sticker). Never mix words from two band names, and never move a name to another item.
+- Rooms, crowds and friends should look real: other posters, flyers and band shirts are welcome. If any of them shows readable words, use only one of these band names, spelled exactly: "MY CHEMICAL ROMANCE", "THE USED", "BRAND NEW", "SAOSIN", "SILVERSTEIN". Otherwise keep the lettering too small or far away to read. Never invent a band name.
 - A selfie is never a photo of someone holding up a camera. It is the view from the camera itself, so no camera or phone appears in it. Only a mirror selfie shows the camera, and only in the mirror.
 - Plain image only: no date stamp, no red-eye, no vignette, no film grain, no frame or border. The game adds those itself.
 - No captions, names or the grid id inside the image.
@@ -661,7 +679,8 @@ Rules for every photo in this chat:
 - Each of the four photos is its own separate moment with its own background.
 - Keep every face in the middle of its photo with clear space above the head and below the chin, because the top and bottom of each photo get trimmed.
 - Everyone is fully dressed in everyday clothes. These are ordinary snapshots that friends and family took.
-- Band names: a word in quote marks is printed exactly as written, letter for letter, only on the item that photo names. Never mix words from two band names. At most one readable band name per photo. Every other shirt, poster or sticker has no readable words.
+- Band names: every name in quote marks is printed exactly as written, letter for letter, and only on the one item it is attached to (that person's shirt, that poster, that sticker). Never mix words from two band names, and never move a name to another item.
+- Rooms, crowds and friends should look real: other posters, flyers and band shirts are welcome. If any of them shows readable words, use only one of these band names, spelled exactly: "MY CHEMICAL ROMANCE", "THE USED", "BRAND NEW", "SAOSIN", "SILVERSTEIN". Otherwise keep the lettering too small or far away to read. Never invent a band name.
 - A selfie is never a photo of someone holding up a camera. It is the view from the camera itself, so no camera or phone appears in it. Only a mirror selfie shows the camera, and only in the mirror.
 - Plain image only: no date stamp, no red-eye, no vignette, no film grain, no frame or border. The game adds those itself.
 - No captions, names or the grid id inside the image.
@@ -712,7 +731,8 @@ Rules for every photo in this chat:
 - Each of the four photos is its own separate moment with its own background.
 - Keep every face in the middle of its photo with clear space above the head and below the chin, because the top and bottom of each photo get trimmed.
 - Everyone is fully dressed in everyday clothes. These are ordinary snapshots that friends and family took.
-- Band names: a word in quote marks is printed exactly as written, letter for letter, only on the item that photo names. Never mix words from two band names. At most one readable band name per photo. Every other shirt, poster or sticker has no readable words.
+- Band names: every name in quote marks is printed exactly as written, letter for letter, and only on the one item it is attached to (that person's shirt, that poster, that sticker). Never mix words from two band names, and never move a name to another item.
+- Rooms, crowds and friends should look real: other posters, flyers and band shirts are welcome. If any of them shows readable words, use only one of these band names, spelled exactly: "MY CHEMICAL ROMANCE", "THE USED", "BRAND NEW", "SAOSIN", "SILVERSTEIN". Otherwise keep the lettering too small or far away to read. Never invent a band name.
 - A selfie is never a photo of someone holding up a camera. It is the view from the camera itself, so no camera or phone appears in it. Only a mirror selfie shows the camera, and only in the mirror.
 - Plain image only: no date stamp, no red-eye, no vignette, no film grain, no frame or border. The game adds those itself.
 - No captions, names or the grid id inside the image.
@@ -763,7 +783,8 @@ Rules for every photo in this chat:
 - Each of the four photos is its own separate moment with its own background.
 - Keep every face in the middle of its photo with clear space above the head and below the chin, because the top and bottom of each photo get trimmed.
 - Everyone is fully dressed in everyday clothes. These are ordinary snapshots that friends and family took.
-- Band names: a word in quote marks is printed exactly as written, letter for letter, only on the item that photo names. Never mix words from two band names. At most one readable band name per photo. Every other shirt, poster or sticker has no readable words.
+- Band names: every name in quote marks is printed exactly as written, letter for letter, and only on the one item it is attached to (that person's shirt, that poster, that sticker). Never mix words from two band names, and never move a name to another item.
+- Rooms, crowds and friends should look real: other posters, flyers and band shirts are welcome. If any of them shows readable words, use only one of these band names, spelled exactly: "MY CHEMICAL ROMANCE", "THE USED", "BRAND NEW", "SAOSIN", "SILVERSTEIN". Otherwise keep the lettering too small or far away to read. Never invent a band name.
 - A selfie is never a photo of someone holding up a camera. It is the view from the camera itself, so no camera or phone appears in it. Only a mirror selfie shows the camera, and only in the mirror.
 - Plain image only: no date stamp, no red-eye, no vignette, no film grain, no frame or border. The game adds those itself.
 - No captions, names or the grid id inside the image.
@@ -814,7 +835,8 @@ Rules for every photo in this chat:
 - Each of the four photos is its own separate moment with its own background.
 - Keep every face in the middle of its photo with clear space above the head and below the chin, because the top and bottom of each photo get trimmed.
 - Everyone is fully dressed in everyday clothes. These are ordinary snapshots that friends and family took.
-- Band names: a word in quote marks is printed exactly as written, letter for letter, only on the item that photo names. Never mix words from two band names. At most one readable band name per photo. Every other shirt, poster or sticker has no readable words.
+- Band names: every name in quote marks is printed exactly as written, letter for letter, and only on the one item it is attached to (that person's shirt, that poster, that sticker). Never mix words from two band names, and never move a name to another item.
+- Rooms, crowds and friends should look real: other posters, flyers and band shirts are welcome. If any of them shows readable words, use only one of these band names, spelled exactly: "MY CHEMICAL ROMANCE", "THE USED", "BRAND NEW", "SAOSIN", "SILVERSTEIN". Otherwise keep the lettering too small or far away to read. Never invent a band name.
 - A selfie is never a photo of someone holding up a camera. It is the view from the camera itself, so no camera or phone appears in it. Only a mirror selfie shows the camera, and only in the mirror.
 - Plain image only: no date stamp, no red-eye, no vignette, no film grain, no frame or border. The game adds those itself.
 - No captions, names or the grid id inside the image.
@@ -865,7 +887,8 @@ Rules for every photo in this chat:
 - Each of the four photos is its own separate moment with its own background.
 - Keep every face in the middle of its photo with clear space above the head and below the chin, because the top and bottom of each photo get trimmed.
 - Everyone is fully dressed in everyday clothes. These are ordinary snapshots that friends and family took.
-- Band names: a word in quote marks is printed exactly as written, letter for letter, only on the item that photo names. Never mix words from two band names. At most one readable band name per photo. Every other shirt, poster or sticker has no readable words.
+- Band names: every name in quote marks is printed exactly as written, letter for letter, and only on the one item it is attached to (that person's shirt, that poster, that sticker). Never mix words from two band names, and never move a name to another item.
+- Rooms, crowds and friends should look real: other posters, flyers and band shirts are welcome. If any of them shows readable words, use only one of these band names, spelled exactly: "MY CHEMICAL ROMANCE", "THE USED", "BRAND NEW", "SAOSIN", "SILVERSTEIN". Otherwise keep the lettering too small or far away to read. Never invent a band name.
 - A selfie is never a photo of someone holding up a camera. It is the view from the camera itself, so no camera or phone appears in it. Only a mirror selfie shows the camera, and only in the mirror.
 - Plain image only: no date stamp, no red-eye, no vignette, no film grain, no frame or border. The game adds those itself.
 - No captions, names or the grid id inside the image.
@@ -916,7 +939,8 @@ Rules for every photo in this chat:
 - Each of the four photos is its own separate moment with its own background.
 - Keep every face in the middle of its photo with clear space above the head and below the chin, because the top and bottom of each photo get trimmed.
 - Everyone is fully dressed in everyday clothes. These are ordinary snapshots that friends and family took.
-- Band names: a word in quote marks is printed exactly as written, letter for letter, only on the item that photo names. Never mix words from two band names. At most one readable band name per photo. Every other shirt, poster or sticker has no readable words.
+- Band names: every name in quote marks is printed exactly as written, letter for letter, and only on the one item it is attached to (that person's shirt, that poster, that sticker). Never mix words from two band names, and never move a name to another item.
+- Rooms, crowds and friends should look real: other posters, flyers and band shirts are welcome. If any of them shows readable words, use only one of these band names, spelled exactly: "MY CHEMICAL ROMANCE", "THE USED", "BRAND NEW", "SAOSIN", "SILVERSTEIN". Otherwise keep the lettering too small or far away to read. Never invent a band name.
 - A selfie is never a photo of someone holding up a camera. It is the view from the camera itself, so no camera or phone appears in it. Only a mirror selfie shows the camera, and only in the mirror.
 - Plain image only: no date stamp, no red-eye, no vignette, no film grain, no frame or border. The game adds those itself.
 - No captions, names or the grid id inside the image.
@@ -968,7 +992,8 @@ Rules for every photo in this chat:
 - Each of the four photos is its own separate moment with its own background.
 - Keep every face in the middle of its photo with clear space above the head and below the chin, because the top and bottom of each photo get trimmed.
 - Everyone is fully dressed in everyday clothes. These are ordinary snapshots that friends and family took.
-- Band names: a word in quote marks is printed exactly as written, letter for letter, only on the item that photo names. Never mix words from two band names. At most one readable band name per photo. Every other shirt, poster or sticker has no readable words.
+- Band names: every name in quote marks is printed exactly as written, letter for letter, and only on the one item it is attached to (that person's shirt, that poster, that sticker). Never mix words from two band names, and never move a name to another item.
+- Rooms, crowds and friends should look real: other posters, flyers and band shirts are welcome. If any of them shows readable words, use only one of these band names, spelled exactly: "MY CHEMICAL ROMANCE", "THE USED", "BRAND NEW", "SAOSIN", "SILVERSTEIN". Otherwise keep the lettering too small or far away to read. Never invent a band name.
 - A selfie is never a photo of someone holding up a camera. It is the view from the camera itself, so no camera or phone appears in it. Only a mirror selfie shows the camera, and only in the mirror.
 - Plain image only: no date stamp, no red-eye, no vignette, no film grain, no frame or border. The game adds those itself.
 - No captions, names or the grid id inside the image.
