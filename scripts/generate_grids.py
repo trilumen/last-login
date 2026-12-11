@@ -1,705 +1,592 @@
 #!/usr/bin/env python3
-"""Regenerate scripts/grid_prompts.txt and the prompt text in scripts/grid_index.json.
+"""Write the Gemini 2x2 grid prompts for Last Login.
 
-Face lines are canonical. Merch is named only in the panel where it appears, two items at most.
-Run from the last-login folder: python3 scripts/generate_grids.py
+Outputs:
+  scripts/grid_prompts.txt   messages to paste into Gemini, one chat at a time
+  scripts/grid_index.json    slice index for ../joist/scripts/gemini_grid_helper.py
+  art/ASSET_MANIFEST.md      every picture, its grid, and whether the game shows it yet
+
+Edit the data below and rerun:  python3 scripts/generate_grids.py
 """
-
-from __future__ import annotations
-
 import json
+import os
 import re
-from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[1]
-PROMPTS = ROOT / "scripts" / "grid_prompts.txt"
-INDEX = ROOT / "scripts" / "grid_index.json"
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+MAC_OUT = "/Users/trose/Developer/last-login/art/gemini-in"
+GRID_FOLDER = "~/Downloads/ll-grids-v2"
+SIZE = 1024
 
-DANI = (
-    "Danielle, a 16-year-old girl with pale skin, jet-black side-swept bangs covering one eye, "
-    "a single hot-pink streak, and heavy black eyeliner"
-)
-OWEN = "Owen, a skinny 9-year-old boy with messy light-brown hair"
-OWEN29 = "Owen at 29, a quiet man with messy light-brown hair, a middle-school science teacher"
-MARI = "Mari, a 15-year-old girl with long dark hair and warm brown skin"
-JARED = "Jared, a 19-year-old with sandy hair, a college drummer"
-CODY = "Cody, a 17-year-old with black hair and a camcorder"
-BRYNN = "Brynn, a 16-year-old with teased black hair and heavy liner"
-WADE = "Wade, a 27-year-old man with short brown hair and a goatee, older than the kids around him"
-KELSEY = "Kelsey, an 18-year-old with a ponytail"
-TASHA = "Tasha, an 18-year-old singer with a choppy dark cut and a bright streak"
-LINDA = "Linda, a woman in her mid-40s with tired kind eyes and brown hair pulled back"
-GARY = "Gary, a broad man in his mid-40s with a mustache"
-QUEEN = (
-    "An invented 17-year-old scene queen, not a real person, with hot-pink and black coontails, "
-    "a bow, heavy liner, and snakebites"
-)
-KING = (
-    "An invented 18-year-old scene boy, not a real person, with blond hair, a blue streak, "
-    "eyeliner, and snakebites"
-)
-GUTZ = (
-    "An invented 16-year-old, not a real person, with raccoon-stripe extensions, a side bow, "
-    "heavy liner, and snakebites"
-)
+SNAP = "An ordinary realistic snapshot taken in 2006 on a cheap compact digital camera, plain clean image quality."
+PHONE = "An ordinary realistic phone photo taken in 2026, plain clean image quality."
+GFX = "Flat artwork filling the whole panel, no lettering of any kind."
 
-# Longest old phrases first.
-IDENTITIES = [
-    (
-        "Danielle, a 16-year-old girl with straight dark hair, side-swept bangs, heavy black eyeliner, a black hoodie, and sharpie stars drawn on black canvas sneakers",
-        DANI,
-    ),
-    (
-        "Danielle, 16, straight dark hair, side-swept bangs, heavy black eyeliner, a To Write Love on Her Arms shirt, sharpie stars on black Converse.",
-        DANI + ", wearing a To Write Love on Her Arms shirt.",
-    ),
-    (
-        "Owen, a 9-year-old boy with a round face, short brown hair, and a green dinosaur hoodie",
-        OWEN,
-    ),
-    (
-        "Owen at 29, a quiet man with short brown hair in a button shirt, a middle-school science teacher",
-        OWEN29,
-    ),
-    (
-        "Mari, a 15-year-old girl with long dark hair, warm brown skin, and a bright top",
-        MARI,
-    ),
-    ("Mari, 15, long dark hair, warm brown skin, a bow, a bright scene tee, checkered Converse.", MARI + ", a bow in her hair, checkered Converse, holding a silver Razr."),
-    (
-        "Jared, a 19-year-old with sandy hair in an Underoath t-shirt, a college drummer",
-        JARED,
-    ),
-    (
-        "Cody, a 17-year-old with black hair, a camcorder, and a yellow and black jacket patched with Chiodos and Scary Kids Scaring Kids stickers",
-        CODY,
-    ),
-    (
-        "Brynn, a 16-year-old with teased black hair, heavy liner, and a red and black outfit",
-        BRYNN,
-    ),
-    ("Brynn, 16, teased crown, raccoon-striped coontail extensions, heavy liner, snakebites, a hot-pink bow.", BRYNN + ", a teased crown, raccoon-striped coontails, snakebites, and a hot-pink bow."),
-    (
-        "Wade, a 27-year-old man with short brown hair and a goatee, in a Cassette Funeral t-shirt and a Wren Lake Shows lanyard, older than the kids around him",
-        WADE,
-    ),
-    (
-        "Kelsey, an 18-year-old with a ponytail and an ice-cream visor over a Matchbook Romance tee",
-        KELSEY,
-    ),
-    ("Kelsey, 18, ponytail, an ice-cream visor pushed back, a scene tee under it, a high-angle selfie with a Sidekick in frame.", KELSEY + " takes an extreme high-angle selfie, ice-cream visor pushed back, a Sidekick in frame."),
-    (
-        "Tasha, an 18-year-old singer with a choppy dark cut and a bright streak, holding a microphone",
-        TASHA,
-    ),
-    ("Tasha, 18, choppy dark hair with one bright streak, heavy liner, a studded belt, holding a digicam far above her face and looking up through her bangs.", TASHA + " holds a digicam far above her face and looks up through her bangs. She wears a studded belt."),
-    (
-        "Linda, a woman in her mid-40s with tired kind eyes and brown hair pulled back, in hospital scrubs",
-        LINDA,
-    ),
-    (
-        "Gary, a broad man in his mid-40s with a mustache, in a flannel shirt",
-        GARY,
-    ),
-    (
-        "An invented 17-year-old scene queen, not a real person, with hot-pink and black coontails, a bow, heavy liner, and snakebites",
-        QUEEN,
-    ),
-    (
-        "An invented 18-year-old scene boy, not a real person, blond hair with a blue streak, eyeliner, snakebites",
-        KING,
-    ),
-    (
-        "An invented 16-year-old, not a real person, raccoon-stripe extensions, a side bow, heavy liner, snakebites",
-        GUTZ,
-    ),
-]
-
-GERUNDS = {
-    "facing": "faces",
-    "walking": "walks",
-    "sitting": "sits",
-    "standing": "stands",
-    "holding": "holds",
-    "filming": "films",
-    "showing": "shows",
-    "applying": "applies",
-    "grinning": "grins",
-    "loading": "loads",
-    "labeling": "labels",
-    "tying": "ties",
-    "wiping": "wipes",
-    "making": "makes",
-    "drawing": "draws",
-    "singing": "sings",
-    "laughing": "laughs",
-}
-
-STYLE_2006 = "An ordinary realistic photo a teenager really took in 2006 on a cheap compact camera, with plain clean image quality."
-STYLE_2026 = "An ordinary realistic phone photo from 2026."
-STYLE_GLAM = "A polished soft-focus glamour photograph, bright and saturated, like a famous 2006 profile picture."
-STYLE_TOM = "An ordinary realistic digital photo from 2006."
-TOM = (
-    "Tom, a friendly clean-cut 30-year-old man with short dark hair, clean-shaven, "
-    "a plain white t-shirt, an ordinary non-scene look, the founder of a website"
-)
-SELFIE_POV = (
-    "The photo is taken by the camera in her own outstretched hand, held far above her head and angled down at her. "
-    "We see exactly what her camera sees: her face and shoulders from high above, eyes looking up into the lens through her bangs, "
-    "her arm reaching up out of the top corner of the frame. The camera itself is not visible."
-)
-MIRROR_POV = (
-    "This is a mirror selfie. The camera is visible only in the reflection. "
-    "Her face is in the mirror, looking into the lens."
-)
-FRAME_PULL = (
-    "Frame this panel from a pulled-back medium distance so the complete subject fits inside the panel "
-    "with breathing room along all four edges."
-)
-SHIRT_RULE = (
-    "Any band shirt not named in a panel is plain black or a scene band from this list: "
-    "Hawthorne Heights, Senses Fail, Underoath, Taking Back Sunday."
-)
-BOILER = "The band names are printed on the shirts, hoodies, posters, flyers, stickers, and CD cases in the scene."
-OLD_STYLE = "A clean color photograph with natural skin, soft grain, and breathing room around the subject."
-GLAM_OLD = (
-    "A bright, saturated, soft-focus glamour photograph. Hair is teased or straightened with vivid color blocks. "
-    "Do not burn a caption, a watermark, or the grid id into the image. Shirt prints are part of the scene."
-)
-
-YEAR_2026 = {"grid-owen-2026", "grid-jo-1"}
-GLAM_GRIDS = {"grid-famous-1", "grid-famous-2", "grid-famous-3"}
-GFX = {"grid-gfx-1", "grid-gfx-2", "grid-gfx-3"}
-
-# Grids whose faces already have a file Tom can attach.
-REFS = {
-    "dani": "art/gemini-in/dani-myspace-angle.jpg",
-    "owen": "art/gemini-in/owen-9th-birthday.jpg",
-}
-CAST = {
-    "grid-dani-1": ["dani"],
-    "grid-dani-2": ["dani"],
-    "grid-dani-3": ["dani", "owen"],
-    "grid-owen-kid": ["owen"],
-    "grid-mari-1": ["dani"],
-    "grid-family-1": ["dani", "owen"],
-    "grid-selfie-1": ["dani"],
-    "grid-room-1": ["dani"],
-}
-
-# Who is actually in the panels. Dani's photo is attached only to her batches.
-BATCHES = [
-    {
-        "grids": ["grid-mari-1", "grid-selfie-1", "grid-dani-1", "grid-dani-2"],
-        "attach": ["art/gemini-in/dani-myspace-angle.jpg"],
-        "extra": "Use the attached photo only for panels that name Danielle. Mari and Brynn are different girls. Do not give them Danielle's face.",
-        "dani": True,
-    },
-    {
-        "grids": ["grid-dani-3", "grid-family-1"],
-        "attach": ["art/gemini-in/dani-myspace-angle.jpg", "art/gemini-in/owen-9th-birthday.jpg"],
-        "extra": "The first file is Danielle. The second file is Owen at 9. Do not swap their faces.",
-        "dani": True,
-    },
-    {
-        "grids": ["grid-owen-kid"],
-        "attach": ["art/gemini-in/owen-9th-birthday.jpg"],
-        "extra": "That photo is Owen at 9.",
-        "dani": False,
-    },
-    {
-        "grids": ["grid-owen-2026"],
-        "attach": [],
-        "extra": "Owen in the lab panel is 29. Do not draw him as a child.",
-        "dani": False,
-    },
-    {
-        "grids": ["grid-jared-1", "grid-cody-1", "grid-brynn-1", "grid-wade-1", "grid-kelsey-1"],
-        "attach": [],
-        "extra": "",
-        "dani": False,
-    },
-    {
-        "grids": ["grid-sadie-1", "grid-sadie-2", "grid-selfie-2"],
-        "attach": [],
-        "extra": "Tasha and Kelsey are different girls from each other.",
-        "dani": False,
-    },
-    {
-        "grids": ["grid-lamplight-1", "grid-lamplight-2", "grid-cassette-1", "grid-cassette-2"],
-        "attach": [],
-        "extra": "These are bands. Do not add a teenage girl with black bangs and a pink streak.",
-        "dani": False,
-    },
-    {
-        "grids": ["grid-tom-1"],
-        "attach": [],
-        "extra": "Tom is a clean-cut 30-year-old in a plain white t-shirt. He is not a scene kid.",
-        "dani": False,
-    },
-    {
-        "grids": ["grid-famous-1", "grid-famous-2", "grid-famous-3"],
-        "attach": [],
-        "extra": "These are fictional famous accounts. They are not Danielle.",
-        "dani": False,
-    },
-    {
-        "grids": ["grid-props-1", "grid-room-1", "grid-jo-1"],
-        "attach": [],
-        "extra": "",
-        "dani": False,
-    },
-    {
-        "grids": ["grid-gfx-1", "grid-gfx-2", "grid-gfx-3"],
-        "attach": [],
-        "extra": "These three grids are textless. The game draws the names.",
-        "dani": False,
-    },
-]
-ORDER = [gid for batch in BATCHES for gid in batch["grids"]]
-DANI_GRIDS = {gid for batch in BATCHES if batch["dani"] for gid in batch["grids"]}
-SHOE_FILES = {"dani-converse-stars.jpg", "dani-floor-flyer.jpg", "prop-converse.jpg"}
-SHOE_STARS = "small hand-drawn black ink stars on the white rubber toe caps of her canvas sneakers"
-
-NAMES = [
-    "Hawthorne Heights",
-    "Senses Fail",
-    "From First to Last",
-    "Silverstein",
-    "Taking Back Sunday",
-    "Brand New",
-    "To Write Love on Her Arms",
-    "The Lamplight Effect",
-    "Sadie Hawkins Riot",
-    "Cute Is What We Aim For",
-    "The Academy Is...",
-    "Panic! at the Disco",
-    "Fall Out Boy",
-    "Gym Class Heroes",
-    "Hit the Lights",
-    "Underoath",
-    "Saosin",
-    "Emery",
-    "Chiodos",
-    "Scary Kids Scaring Kids",
-    "A Skylit Drive",
-    "Dance Gavin Dance",
-    "Escape the Fate",
-    "Drop Dead, Gorgeous",
-    "Alesana",
-    "The Devil Wears Prada",
-    "Bring Me the Horizon",
-    "Matchbook Romance",
-    "Lovehatehero",
-    "Bless the Fall",
-    "Cassette Funeral",
-    "Wren Lake Shows",
+RULES = [
+    "Each of the four photos is its own separate moment with its own background.",
+    "Keep every face in the middle of its photo with clear space above the head and below the chin, because the top and bottom of each photo get trimmed.",
+    "Everyone is fully dressed in everyday clothes. These are ordinary snapshots that friends and family took.",
+    "Real band shirts and posters are fine where a photo names them.",
+    "Plain image only: no date stamp, no red-eye, no vignette, no film grain, no frame or border. The game adds those itself.",
+    "No captions, names or the grid id inside the image.",
 ]
 
 
-def strip_closers(text: str) -> str:
-    for bit in (BOILER, OLD_STYLE, GLAM_OLD, STYLE_2006, STYLE_2026, STYLE_GLAM, STYLE_TOM, SELFIE_POV, MIRROR_POV, FRAME_PULL):
-        text = text.replace(bit, "")
-    text = re.sub(r"A textless graphic:.*?later\.", "", text)
-    text = re.sub(r"\s+", " ", text).strip(" .")
-    return text
+def selfie(pron="her"):
+    return (f"This is a selfie: we see exactly what the camera in {pron} own outstretched hand sees, held above {pron} head "
+            f"and angled down. The camera and the arm holding it are not in the photo.")
 
 
-def apply_identities(text: str) -> str:
-    for old, new in IDENTITIES:
-        text = text.replace(old, new)
-    return text
+def mirror(pron="her"):
+    they = "she" if pron == "her" else "he"
+    return (f"This is a mirror selfie: {they} faces the mirror and the small silver camera shows only in the reflection, "
+            f"held at chest height so it does not cover {pron} face.")
 
 
-def join_fragments(text: str) -> str:
-    def gerund_sentence(m: re.Match) -> str:
-        word = m.group(1)
-        rest = m.group(2)
-        if word.lower() in GERUNDS:
-            verb = GERUNDS[word.lower()]
-            if word[0].isupper():
-                verb = verb[0].upper() + verb[1:]
-            return ". " + ("She " if word[0].isupper() else "") + verb + rest
-        return m.group(0)
+# ---------------------------------------------------------------------------
+# Cast. Each chat's first message lists the people in it so faces stay fixed.
+# ---------------------------------------------------------------------------
+DANI = ("Danielle (Dani), a 16-year-old girl with pale skin, a round face, light freckles across her nose, "
+        "jet-black hair with long side-swept bangs over her left eye and one hot-pink streak, and heavy black eyeliner")
+DANI_SHORT = "Danielle (the same girl as in the earlier grids)"
+OWEN = "Owen (Danielle's little brother, a skinny 9-year-old boy with messy light-brown hair and a gap in his front teeth)"
+MARI = ("Mari (Danielle's best friend, a 15-year-old girl with warm brown skin, long dark wavy hair, a big pink hair bow, "
+        "braces on her teeth and a bright yellow top. She looks nothing like Danielle: no bangs, no pink streak, no eyeliner)")
+LINDA = "Linda, their mom, a tired kind woman in her mid-40s with brown hair pulled back in a clip"
+GARY = "Gary, their dad, a broad man in his mid-40s with a thick brown mustache and a ball cap"
 
-    text = re.sub(r"\. (Sitting|Standing|Holding|Walking|Facing|Applying|Grinning|Loading)(\b.*)", gerund_sentence, text)
-
-    def lower_join(m: re.Match) -> str:
-        word, rest = m.group(1), m.group(2)
-        if word in GERUNDS:
-            return " " + GERUNDS[word] + rest
-        if word in {"in", "at", "behind", "asleep", "alone"}:
-            return " is " + word + rest
-        if word == "and":
-            return " and" + rest
-        if word == "centered":
-            return ", centered" + rest
-        return m.group(0)
-
-    for _ in range(4):
-        nxt = re.sub(r"\. ([a-z]+)(.*)", lower_join, text, count=1)
-        if nxt == text:
-            break
-        text = nxt
-    text = text.replace(
-        " and Owen, a skinny 9-year-old boy with messy light-brown hair is ",
-        " and Owen, a skinny 9-year-old boy with messy light-brown hair are ",
-    )
-    text = text.replace("  ", " ")
-    if text and text[-1] not in ".!?":
-        text += "."
-    return text
+BRYNN = ("Brynn, a 16-year-old girl with olive skin, a long narrow face, dark brown eyes, teased black hair with a big crown, "
+         "blonde-and-black raccoon-striped coontail extensions, two snakebite lip rings and a hot-pink bow")
+KELSEY = "Kelsey, a tall sporty 18-year-old girl with tan skin, a high blonde ponytail and a sunburned nose"
+JARED = "Jared, a lanky 19-year-old drummer with shaggy sandy-blond hair, light stubble and a small silver hoop in one ear"
+NATE = "Nate, a 19-year-old singer and guitarist with dark curly hair and thick black-framed glasses"
+SCOOT = "Scoot, an 18-year-old bassist, stocky, with a shaved head and a wide grin"
+CODY = ("Cody, a thin 17-year-old boy with straight black hair to his chin, always carrying a camcorder, in a yellow and black "
+        "jacket covered in Chiodos and Scary Kids Scaring Kids stickers")
+WADE = "Wade, a 27-year-old man with short brown hair, a neat goatee and a black lanyard, noticeably older than the kids around him"
+TASHA = "Tasha, an 18-year-old singer with deep brown skin, a choppy dark pixie cut with one electric-blue streak and a small nose stud"
+SADIE_BAND = ("Tasha's two bandmates: Marcus, a tall guitarist with long red hair and freckles, and Devon, a short guitarist "
+              "with bleached spiky hair")
+CASSETTE = ("Cassette Funeral, four 19-year-old guys in a screamo band: the singer with a long black fringe and a thin face, "
+            "a heavyset drummer with a buzz cut, a guitarist in a red beanie, and a bassist with a blond swoop and gauged ears")
+RAWRQUEEN = ("Rawrqueen, an invented 19-year-old scene girl, not a real person: hot-pink and black coontails, "
+             "a teased crown, a big black bow, heavy liner and snakebites")
+SCENEKING = ("Sceneking, an invented 19-year-old scene boy, not a real person: swoopy platinum-blond hair with one blue streak, "
+             "eyeliner and a lip ring")
+GLITTERGUTZ = ("Glittergutz, an invented 18-year-old scene girl, not a real person: bright red teased hair with white "
+               "raccoon-stripe extensions, a glittery green side bow, heavy liner and gauged ears")
+TOM = ("Tom, the friendly 32-year-old founder of a small social website, an invented person who does not look like any real "
+       "person: short dark hair, clean-shaven, a plain white t-shirt, an ordinary non-scene look")
 
 
-def cap_merch(text: str) -> str:
-    found = []
-    for name in NAMES:
-        if name in text:
-            found.append(name)
-    # Keep the first two in reading order.
-    positions = sorted(((text.find(n), n) for n in found), key=lambda x: x[0])
-    drop = [n for _, n in positions[2:]]
-    for name in drop:
-        text = re.sub(rf",?\s*(a |an |the )?{re.escape(name)}( tee| t-shirt| shirt| hoodie| poster| flyers| flyer| stickers| sticker| CD stack)?", "", text, count=1)
-    text = re.sub(r"\s{2,}", " ", text)
-    text = re.sub(r" ,", ",", text)
-    text = re.sub(r"\s+\.", ".", text)
-    return text
+def p(key, text, style=SNAP):
+    return {"key": key, "text": text, "style": style}
 
 
-def clothing_clause(original_had: str, canon: str, scene: str) -> str:
-    """Put the outfit that used to live in the identity into the scene, once."""
-    if canon == OWEN and "dinosaur hoodie" not in scene and "t-rex hoodie" not in scene:
-        return " He wears a green dinosaur hoodie."
-    if canon == CODY and "Chiodos" not in scene:
-        return " He wears a yellow and black jacket with Chiodos and Scary Kids Scaring Kids stickers."
-    if canon == JARED and "Underoath" not in scene:
-        return " He wears an Underoath t-shirt."
-    if canon == WADE and "Cassette Funeral" not in scene:
-        return " He wears a Cassette Funeral t-shirt and a Wren Lake Shows lanyard."
-    if canon == KELSEY and "Matchbook Romance" not in scene and "Lovehatehero" not in scene:
-        return " She wears a Matchbook Romance t-shirt under an ice-cream visor."
-    if "Lovehatehero" in original_had and "Lovehatehero" not in scene:
-        return " She ties an apron over a Lovehatehero t-shirt."
-    return ""
-
-
-PANEL_FIXES = {
-    "dinosaur-shaped cake": f"{DANI} and {OWEN} sit at a kitchen table with a dinosaur-shaped cake and nine candles. Direct flash, both squinting and laughing.",
-    "homemade triceratops": f"{DANI} wears a homemade triceratops costume sewn from blankets beside {OWEN} in a t-rex hoodie, on the living-room carpet at Halloween.",
-    "asleep on a couch": f"{DANI} is asleep on a couch with a paperback. {OWEN} is curled at the other end.",
-    "2005 Christmas living room": f"A 2005 Christmas living room, the last photo with all four. {DANI}, a younger teen, wears a Hawthorne Heights hoodie. {OWEN} is small. He wears a green dinosaur hoodie. {LINDA} wears hospital scrubs. {GARY} wears a flannel shirt. They stand beside a tree.",
-    "mall photo-booth strip": f"A mall photo-booth strip of four frames lies on a corkboard. In the frames, {DANI} and {OWEN} lean together. The strip is the subject, with cork around it.",
-    "bedroom floor at a sleepover": f"{MARI} and {DANI} sit on a bedroom floor at a sleepover, both making peace signs, christmas lights, camera flash.",
+# ---------------------------------------------------------------------------
+# Chat 1: every photo with Danielle, plus Owen, Mari and the parents, so they
+# all stay the same. No reference photo is attached; the chat itself is the
+# reference, because Gemini sees its own earlier grids.
+# ---------------------------------------------------------------------------
+DANI_CHAT = {
+    "name": "Dani and her family",
+    "intro": [
+        "This whole chat is about one girl, Danielle, and her family. Use the same face, hair and build for Danielle in every grid in this chat.",
+        "Anyone else in a grid is a different person who looks clearly different from her. Never give another person Danielle's face, bangs, pink streak or eyeliner.",
+        "Never add Danielle to a photo that does not name her.",
+    ],
+    "cast": [DANI, OWEN, MARI, LINDA, GARY],
+    "grids": [
+        ("v2-dani-1", [
+            p("dani-myspace-angle", f"{DANI}, in a black zip hoodie with silver sharpie stars on the sleeves. Christmas lights on the wall behind her and Hawthorne Heights and Sadie Hawkins Riot flyers taped up. A small smirk, eyes up at the lens. {selfie()}"),
+            p("dani-mirror-belt", f"{DANI}, in a Taking Back Sunday t-shirt, black skinny jeans and a white studded belt, standing in her cluttered bedroom. {mirror()}"),
+            p("dani-desk-crt", f"{DANI}, sitting at a cluttered desk in front of a beige CRT computer whose screen glows pink and black, marker caps scattered around, turning to look back at the camera over her shoulder."),
+            p("dani-bedroom-bed", f"{DANI}, sitting cross-legged on her twin bed tuning a black bass guitar, a Senses Fail poster and a corkboard of photo-booth strips on the wall behind her."),
+        ]),
+        ("v2-dani-2", [
+            p("dani-high-angle", f"{DANI_SHORT}, in a To Write Love on Her Arms t-shirt and a studded belt, lip rings in. {selfie()}"),
+            p("dani-converse-stars", f"{DANI_SHORT}, sitting on bedroom carpet with one black Converse sneaker in her lap, drawing small black ink stars onto its white rubber toe cap with a pen. The stars are on the shoe, never on skin."),
+            p("dani-frosty-barn", f"{DANI_SHORT}, behind the counter of a small-town walk-up ice cream stand at dusk, wearing a paper visor over her bangs, holding out a chocolate-dipped cone."),
+            p("dani-skateland-front-row", f"{DANI_SHORT}, in an Underoath t-shirt, standing in the front row of an all-ages show inside a roller rink, colored rink lights overhead, her whole body in frame."),
+        ]),
+        ("v2-dani-3", [
+            p("dani-owen-photobooth", f"A mall photo-booth strip of four small frames pinned to a corkboard. In every frame {DANI_SHORT} and {OWEN} squeeze into the booth making silly faces. The strip is the subject of the photo."),
+            p("owen-9th-birthday", f"{OWEN}, in a green dinosaur hoodie, blowing out nine candles on a homemade dinosaur-shaped cake at a kitchen table, {DANI_SHORT} leaning in beside him laughing."),
+            p("dani-owen-dino-costumes", f"Halloween in a living room. {DANI_SHORT} wears a homemade triceratops costume sewn from old blankets, and {OWEN} wears a green t-rex hoodie with felt spikes. Both roar at the camera."),
+            p("dani-asleep-couch", f"{DANI_SHORT}, asleep on a plaid couch with a paperback open on her chest, and {OWEN} curled up at the other end of the couch holding a plastic dinosaur. A lamp is on."),
+        ]),
+        ("v2-owen-1", [
+            p("owen-dino-hoodie", f"{OWEN}, alone, facing the camera against a plain blue school-portrait backdrop, wearing his green dinosaur hoodie with felt spikes on the hood, a big gap-toothed smile. Danielle is not in this grid."),
+            p("owen-creek-path", f"{OWEN}, in his green dinosaur hoodie with a backpack, walking a leafy creek path after school in late afternoon light."),
+            p("owen-drawing-teeth", f"{OWEN}, in his green dinosaur hoodie, at a kitchen table drawing rows of dinosaur teeth on notebook paper with a crayon."),
+            p("owen-costume-tail", f"{OWEN}, in a living room, turning around to show off the stuffed felt tail of his homemade t-rex hoodie, looking back at the camera."),
+        ]),
+        ("v2-dani-4", [
+            p("mari-sleepover", f"A sleepover on a bedroom floor with sleeping bags and christmas lights. {DANI_SHORT} and {MARI} sit side by side making peace signs, flash photo."),
+            p("christmas-2005", f"A living room on Christmas morning 2005 in front of a decorated tree, the last photo with all four of them on a couch, smiling at the camera: {DANI_SHORT}, a year younger, in a Hawthorne Heights hoodie; {OWEN}, at 8, holding a toy dinosaur; {LINDA}; and {GARY}."),
+            p("dani-floor-flyer", "No people. A hand-drawn show flyer lying crooked on bedroom carpet: black ink stars, a roller skate and a doodled lighthouse, with the lettering just soft scribbles you cannot read. A small silver digital camera beside it and the toes of black Converse at the edge of the frame."),
+            p("dani-mall-fountain", f"{DANI_SHORT} and {MARI} sitting on the edge of a mall fountain, both holding orange smoothies, a Hot Topic storefront blurred behind them."),
+        ]),
+        ("v2-mari-1", [
+            p("mari-high-angle", f"{MARI}, alone, with checkered Converse and a silver Razr flip phone in her other hand. {selfie()} Danielle is not in this grid."),
+            p("mari-backstage", f"{MARI}, alone, in a bright hallway behind the stage at a roller rink, holding up a laminated all-ages show pass and smiling, a few band members carrying amps far down the hallway behind her."),
+            p("mari-peace", f"{MARI}, alone, sitting on a bedroom floor among sleeping bags, making a peace sign, flash photo."),
+            p("mari-mall", f"{MARI}, alone, in a mall corridor holding up a Panic! at the Disco ticket stub and grinning, bright overhead lights."),
+        ]),
+        ("v2-dani-5", [
+            p("dani-warped-lawn", f"{DANI_SHORT}, on a sunny festival lawn in summer, sunburned shoulders, a paper wristband, a Fall Out Boy t-shirt, tents and crowds behind her."),
+            p("dani-walk-to-school", f"{DANI_SHORT} walking {OWEN} to school on an autumn sidewalk, his dinosaur backpack bouncing, leaves on the ground, both looking back at the camera."),
+            p("dani-lake-dock", f"{DANI_SHORT}, in her starry black hoodie, sitting at the end of a wooden dock on a small lake at sunset, knees pulled up, looking back over her shoulder."),
+            p("dani-cereal-face", f"{DANI_SHORT}, at a kitchen table early in the morning with bedhead and yesterday's eyeliner smudged, a bowl of cereal, pulling a face at the camera."),
+        ]),
+        ("v2-family-1", [
+            p("maple-house", "No people. A modest two-story house on a maple-lined street in a small Ohio town, late afternoon, the porch light on, a front door and a mailbox."),
+            p("mom-scrubs", f"{LINDA}, at a kitchen table after a night shift in blue hospital scrubs, a coffee mug in both hands, a dark window behind her. Danielle is not in this photo."),
+            p("dad-grill", f"{GARY}, at a backyard grill in summer holding a spatula and a paper plate, a chain-link fence behind him. Danielle is not in this photo."),
+            p("skateland-outside", "No people. The outside of a small-town roller rink at dusk, a big old sign shaped like a roller skate with no readable words, a gravel parking lot, a few cars."),
+        ]),
+    ],
 }
 
+SIDE_CHATS = [
+    {"name": "Brynn", "cast": [BRYNN], "grids": [("v2-brynn-1", [
+        p("brynn-coontails", f"{BRYNN}. {selfie()}"),
+        p("brynn-glamour", f"{BRYNN}, in a bathroom with harsh bulb lights, fixing her teased hair with one hand. {mirror()}"),
+        p("brynn-group", f"{BRYNN} in the middle of three friends in a roller-rink parking lot at night, flash photo. Her friends are a short boy in a striped hoodie, a girl with a blond bob, and a tall boy with a black fringe."),
+        p("brynn-belt", f"{BRYNN}, standing in a mall atrium in an Escape the Fate t-shirt and a wide white studded belt, hand on her hip."),
+    ])]},
+    {"name": "Kelsey", "cast": [KELSEY], "grids": [("v2-kelsey-1", [
+        p("kelsey-visor", f"{KELSEY}, in a Matchbook Romance t-shirt and a paper ice-cream visor, behind the counter of a small walk-up ice cream stand on a summer evening."),
+        p("kelsey-cone", f"{KELSEY}, holding two chocolate-dipped cones out toward the camera, the stand's order window behind her."),
+        p("kelsey-closing", f"{KELSEY}, wiping down the counter of the ice cream stand at dusk, the menu board behind her blurry."),
+        p("kelsey-high-angle", f"{KELSEY}, her visor pushed back on her head. {selfie()}"),
+    ])]},
+    {"name": "Jared and The Lamplight Effect", "cast": [JARED, NATE, SCOOT],
+     "intro": ["This chat is one three-piece band. Keep Jared, Nate and Scoot looking the same in every grid in this chat. Do not add anyone who is not named."],
+     "grids": [
+        ("v2-jared-1", [
+            p("jared-drums", f"{JARED}, in an Underoath t-shirt, behind a drum kit on a roller-rink stage, sticks raised, an all-ages crowd soft behind him."),
+            p("jared-curb", f"{JARED}, sitting on a curb at night with a paper cup, a venue door with show flyers behind him."),
+            p("jared-van", f"{JARED}, loading a bass drum into the back of a van covered in band stickers outside a roller rink."),
+            p("jared-car", "No people. A silver early-2000s sedan parked in a driveway at night under one streetlight, a star drawn in white window marker on the rear glass."),
+        ]),
+        ("v2-lamplight-1", [
+            p("lamplight-basement", f"The whole band playing in a wood-paneled basement with christmas lights and Underoath and Saosin posters: {NATE} singing, {SCOOT} on bass and {JARED} on drums."),
+            p("lamplight-drums", "Jared behind his drum kit in the wood-paneled basement, sticks up, christmas lights."),
+            p("lamplight-guitar", "Nate singing into a microphone with his guitar in the wood-paneled basement."),
+            p("lamplight-bass", "Scoot playing bass next to an amp with a Saosin sticker in the wood-paneled basement."),
+        ]),
+        ("v2-lamplight-2", [
+            p("lamplight-vfw", "Nate, Scoot and Jared on a small VFW hall stage in Underoath and Saosin shirts, a plain solid-color curtain behind them."),
+            p("lamplight-vfw-nate", "Nate singing at that VFW show in an Emery t-shirt, eyes shut."),
+            p("lamplight-press", "A posed band photo of Nate, Scoot and Jared in a school hallway, arms crossed, trying to look serious."),
+            p("lamplight-press-jared", "Jared from the same posed set, sitting on a stool with drumsticks crossed, in an Underoath t-shirt."),
+        ]),
+    ]},
+    {"name": "Cody", "cast": [CODY], "grids": [("v2-cody-1", [
+        p("cody-camcorder", f"{CODY}, pointing his camcorder straight at the viewer with a slight grin, a basement behind him."),
+        p("cody-filming", f"{CODY}, seen from the side filming a band from the floor of a roller rink, the camcorder's flip screen glowing."),
+        p("cody-hall", f"{CODY}, in a school hallway with a camera bag over his shoulder, fluorescent lights, a row of plain lockers."),
+        p("cody-tape", f"{CODY}, at a desk under a lamp writing on a miniDV tape label with a black marker."),
+    ])]},
+    {"name": "Wade", "cast": [WADE], "grids": [("v2-wade-1", [
+        p("wade-door", f"{WADE}, in a Cassette Funeral t-shirt, standing in the doorway of a roller rink with a cash box under one arm, a polite grin."),
+        p("wade-merch", f"{WADE}, behind a merch table stacked with band t-shirts and CDs, roller rink lights behind him."),
+        p("wade-lanyard", f"{WADE}, close up, holding up his lanyard to the camera, a doorway behind him."),
+        p("wade-rink", f"{WADE}, standing at the edge of an empty roller rink during soundcheck with his arms folded."),
+    ])]},
+    {"name": "Sadie Hawkins Riot", "cast": [TASHA, SADIE_BAND],
+     "intro": ["This chat is one band. Keep Tasha, Marcus and Devon looking the same in every grid in this chat. Do not add anyone who is not named."],
+     "grids": [
+        ("v2-sadie-1", [
+            p("sadie-rink", "Tasha singing with Marcus and Devon on guitars, on a roller-rink floor, an all-ages crowd soft behind them."),
+            p("sadie-mic", "Tasha alone at a microphone on the rink floor under colored overhead lights."),
+            p("sadie-guitar", "Tasha holding a guitar at soundcheck, roller-rink boards behind her."),
+            p("sadie-smile", "Tasha laughing between songs, rink lights behind her."),
+        ]),
+        ("v2-sadie-2", [
+            p("sadie-basement", "Tasha, Marcus and Devon playing in a wood-paneled basement, Tasha in a Silverstein t-shirt."),
+            p("sadie-vfw", "The same three on a small VFW hall stage, a Matchbook Romance sticker on Marcus's guitar, a plain curtain behind them."),
+            p("sadie-press", "A posed band photo of Tasha, Marcus and Devon against a brick wall, Tasha in a studded belt."),
+            p("tasha-high-angle", f"Tasha alone, heavy liner and a studded belt. {selfie()}"),
+        ]),
+    ]},
+    {"name": "Cassette Funeral", "cast": [CASSETTE],
+     "intro": ["This chat is one band of four. Keep the same four faces in every grid in this chat. Do not add anyone who is not named."],
+     "grids": [
+        ("v2-cassette-1", [
+            p("cassette-red", "The whole band playing in a small basement under a red bulb, the singer mid-shout, walls covered in show flyers."),
+            p("cassette-singer", "The singer, mouth open mid-scream under the red bulb, a Drop Dead, Gorgeous poster behind him."),
+            p("cassette-drums", "The heavyset drummer under the red bulb, cymbals catching the light."),
+            p("cassette-crowd", "The band seen from the back of the small red-lit basement, a few kids standing in front of them."),
+        ]),
+        ("v2-cassette-2", [
+            p("cassette-vfw", "The same four on a small VFW hall stage under red light, in Alesana and Bring Me the Horizon t-shirts."),
+            p("cassette-vfw-singer", "The singer mid-scream at that VFW show in an Escape the Fate t-shirt."),
+            p("cassette-press", "A posed band photo of all four against a red-painted wall, in Alesana and Drop Dead, Gorgeous shirts."),
+            p("cassette-press-wide", "All four standing in a row in front of a plain gray backdrop, a stack of CDs at their feet."),
+        ]),
+    ]},
+    {"name": "Famous pages: Rawrqueen and Sceneking", "cast": [RAWRQUEEN, SCENEKING],
+     "intro": ["These are two invented people, not real people. Keep each one's face the same across both grids, and keep the two of them looking nothing alike."],
+     "grids": [
+        ("v2-famous-1", [
+            p("rawrqueen-angle", f"Rawrqueen, in a Hawthorne Heights hoodie, eyes wide at the lens. {selfie()}"),
+            p("rawrqueen-mirror", f"Rawrqueen, in a From First to Last t-shirt and a studded belt, a Senses Fail poster behind her. {mirror()}"),
+            p("rawrqueen-pose", "Rawrqueen, posed three-quarter in a To Write Love on Her Arms shirt, soft lamp light."),
+            p("rawrqueen-full", "Rawrqueen, full length in her bedroom in checkered Converse, a tower of CDs beside her."),
+        ]),
+        ("v2-famous-2", [
+            p("sceneking-angle", f"Sceneking, in a Fall Out Boy t-shirt. {selfie('his')}"),
+            p("sceneking-mirror", f"Sceneking, in a Panic! at the Disco t-shirt, a poster of The Academy Is... behind him. {mirror('his')}"),
+            p("sceneking-pose", "Sceneking, posed in a Gym Class Heroes hoodie and a studded belt, one hand in his hair."),
+            p("sceneking-full", "Sceneking, full length outside a club at night holding a Sidekick phone, show flyers on the door behind him."),
+        ]),
+    ]},
+    {"name": "Famous pages: Glittergutz", "cast": [GLITTERGUTZ],
+     "intro": ["This is an invented person, not a real person. Do not add anyone who is not named."],
+     "grids": [("v2-famous-3", [
+        p("glittergutz-angle", f"Glittergutz, in an Alesana t-shirt. {selfie()}"),
+        p("glittergutz-mirror", f"Glittergutz, in a Drop Dead, Gorgeous hoodie. {mirror()}"),
+        p("glittergutz-pose", "Glittergutz, posed in an Escape the Fate t-shirt, soft lamp light."),
+        p("glittergutz-full", "Glittergutz, full length in her bedroom with a Bring Me the Horizon poster and plain black canvas sneakers."),
+    ])]},
+    {"name": "Tom the founder", "cast": [TOM], "grids": [("v2-tom-1", [
+        p("tom-shoulder", "Tom, looking back over his shoulder at the camera and smiling, a whiteboard behind him."),
+        p("tom-whiteboard", "Tom, standing in front of a whiteboard with boxes and arrows on it, lifting one hand in a small wave."),
+        p("tom-smile", "Tom, smiling at the camera, his face filling most of the frame, an office soft behind him."),
+        p("tom-desk", "Tom, sitting at a plain office desk and smiling, a computer monitor turned away from the camera."),
+    ])]},
+    {"name": "Owen grown up, 2026",
+     "cast": ["Owen at 29, a quiet man with messy light-brown hair, a soft beard and a cardigan, a middle-school science teacher"],
+     "grids": [("v2-owen-2026", [
+        p("littlest-rex", "No people. A shelf in a middle-school science room with plastic dinosaurs and a picture book whose cover has small hand-drawn black ink stars on it.", PHONE),
+        p("owen-teacher", "Owen standing at a lab table covered in paper dinosaurs his students made, fluorescent classroom light, a small smile.", PHONE),
+        p("porch-light", "No people. A small Ohio house at night, one porch light glowing, a quiet street.", PHONE),
+        p("owen-driveway", "Owen sitting on the back bumper of his car in a driveway at dusk, a metal dinosaur lunchbox beside him.", PHONE),
+    ])]},
+    {"name": "Jo, 2026", "cast": [],
+     "intro": ["Nobody's face is shown anywhere in this grid."],
+     "grids": [("v2-jo-1", [
+        p("jo-porch", "A front porch in gray northern light. A three-legged dog sits on the step next to a woman's boots, and a man stands half in the doorway. No faces are in the frame.", PHONE),
+        p("jo-forearm", "A woman's forearm resting on a drawing table next to ink pens, her sleeve pushed up. No face.", PHONE),
+        p("jo-pluto-dog", "A three-legged brown dog asleep under a drawing table, a window with gray northern light.", PHONE),
+        p("jo-drawing", "Hands inking a picture-book page of a small friendly dinosaur, the page's lettering soft and unreadable, the drawing sharp.", PHONE),
+    ])]},
+    {"name": "Rooms and props", "cast": [],
+     "intro": ["No people in this chat. These are photos of things."],
+     "grids": [
+        ("v2-room-1", [
+            p("dani-desktop-wallpaper", "A teenager's bedroom wall: christmas lights, a corkboard of photo-booth strips, Sadie Hawkins Riot and The Lamplight Effect flyers, black canvas sneakers on the floor. Shot straight on."),
+            p("bojangles", "A beige CRT monitor in a bedroom showing a child's paint-program drawing of a hamster with a little halo. The screen is the subject."),
+            p("family-computer", "A beige early-2000s desktop tower and CRT on a desk, dust on the plastic, christmas lights, the screen glowing with color."),
+            p("lunchbox-closet", "An open childhood closet, a metal dinosaur lunchbox on the floor among old sneakers, a dark flip phone beside it.", PHONE),
+        ]),
+        ("v2-props-1", [
+            p("prop-sidekick", "A T-Mobile Sidekick phone, flipped open, on a desk covered in band stickers."),
+            p("prop-razr", "A silver Motorola Razr flip phone, closed, next to a white studded belt."),
+            p("prop-skull-polish", "A skull-shaped bottle of black nail polish beside a pair of checkered Converse."),
+            p("prop-belt", "A white studded belt on low-rise jeans and the hem of a To Write Love on Her Arms shirt, christmas lights behind. No face."),
+        ]),
+        ("v2-props-2", [
+            p("prop-nano", "A silver second-generation iPod nano and tangled white earbuds on a desk."),
+            p("prop-converse", "A pair of black canvas Converse on bedroom carpet, small hand-drawn black ink stars on the white toe caps, next to checkered slip-ons."),
+            p("prop-bows", "Hair bows, a black-and-blonde striped coontail extension and a skull nail polish bottle on a checkerboard floor."),
+            p("prop-mint-tin", "A small dented metal mint tin on a nightstand, a strip of masking tape on the lid with no writing on it."),
+        ]),
+    ]},
+    {"name": "Graphics (no photos)", "cast": [],
+     "intro": ["These four-panel grids are artwork, not photos. Absolutely no words, letters or numbers anywhere."],
+     "grids": [
+        ("v2-gfx-1", [
+            p("logo-lamplight", "A lighthouse beam over a dark porch, paint and collage, a simple mark for a band logo.", GFX),
+            p("logo-cassette", "A broken cassette tape in red and black, a simple mark for a band logo.", GFX),
+            p("logo-sadie", "A bright sun over a roller skate, a simple mark for a pop-punk band logo.", GFX),
+            p("logo-wrenlake", "A roller skate and a single star, a simple mark for a small-town show promoter.", GFX),
+        ]),
+        ("v2-gfx-2", [
+            p("cover-porchlight", "An album cover painting of one porch light at night.", GFX),
+            p("cover-summer", "An album cover of a sunburned summer field.", GFX),
+            p("cover-condensation", "An album cover of a window fogged with condensation.", GFX),
+            p("cover-xoxo", "An album cover collage of a match and a paper heart.", GFX),
+        ]),
+        ("v2-gfx-3", [
+            p("flyer-oct13-bg", "A xerox collage of stars and a roller rink, the background for a show flyer.", GFX),
+            p("poster-lamplight-bg", "A basement-show illustration of christmas lights and a drum kit, poster art.", GFX),
+            p("poster-cassette-bg", "A red poster illustration of a screaming silhouette and a cassette tape.", GFX),
+            p("ticket-warped-bg", "A summer festival lawn-ticket texture with a perforated edge and no printing.", GFX),
+        ]),
+    ]},
+]
 
-def panel_kind(sentence: str) -> str | None:
-    s = sentence.lower()
-    mirror = "mirror" in s and any(k in s for k in ("selfie", "digicam", "camera", "reflection"))
-    if mirror:
-        return "mirror"
-    if any(k in s for k in ("selfie", "high-angle", "high angle", "looks up through", "looking up", "digicam far above", "digicam is high", "camera far above", "held far above")):
-        return "pov"
-    return None
+
+# ---------------------------------------------------------------------------
+# Crowd: random OurSpace pages to explore. One grid per person:
+# their profile picture, then three photos they uploaded.
+# pic is "selfie", "mirror", or a sentence describing a photo someone else took.
+# ---------------------------------------------------------------------------
+def person(handle, who, pron, pic, shots):
+    return {"handle": handle, "who": who, "pron": pron, "pic": pic, "shots": shots}
 
 
-def pov_for(sentence: str, kind: str) -> str:
-    male = any(w in sentence for w in (" boy", " man", "his ", "He ", "Tom,"))
-    text = MIRROR_POV if kind == "mirror" else SELFIE_POV
-    if male:
-        text = (
-            text.replace("her own", "his own")
-            .replace("her camera", "his camera")
-            .replace("her face", "his face")
-            .replace("her bangs", "his hair")
-            .replace("her arm", "his arm")
-            .replace("Her face", "His face")
-        )
-    if "Danielle" not in sentence:
-        text = text.replace("through her bangs", "through her hair")
-    return text
+S = "selfie"
+M = "mirror"
+CROWD = [
+    [
+        person("surveykid06", "Ashley, a 15-year-old girl with straight auburn hair, a side part, glasses and a hoodie from her school", "her", S,
+               ["sitting on her bed with a spiral notebook full of survey answers", "at a sleepover holding up a bag of Doritos", "at a school bus stop in the rain with a clear umbrella"]),
+        person("joshskates419", "Josh, a 15-year-old skater boy with a mop of dirty-blond hair, a DC Shoes hoodie and scuffed skate shoes", "his", "a friend's photo of him sitting on his skateboard on a curb",
+               ["mid-ollie over a parking-lot curb, a little blurry", "showing off a scraped elbow and grinning", "at a skate park with three friends on a ramp"]),
+        person("sheilamomof3", "Sheila, a cheerful 41-year-old mom with short highlighted hair, reading glasses on a beaded chain and a fleece vest", "her", "a photo of her on her front porch holding a coffee mug",
+               ["at a kitchen counter frosting cupcakes with sprinkles", "by a minivan with three kids piling in", "at a church fish fry in a paper apron"]),
+        person("hankpost", "Hank, a 60-year-old veteran with a gray crew cut, a gray mustache and a navy VFW cap", "his", "a photo of him standing beside a flagpole outside a VFW hall",
+               ["calling bingo numbers at a VFW hall", "at a backyard grill with a can of soda", "on a pontoon boat holding up a small fish"]),
+    ],
+    [
+        person("gothleft", "Raven, a 16-year-old goth girl with dyed black hair cut in a blunt bob, dark lipstick, a black lace top and a spiked collar", "her", M,
+               ["at a mall food court in a black velvet coat", "sitting under a big oak in an old cemetery in daylight, reading a book", "holding a pile of CDs to her chest"]),
+        person("gothright", "Vesper, a 16-year-old goth boy with long straight black hair, eyeliner, a black trench coat and silver rings", "his", S,
+               ["leaning against a brick wall in his trench coat", "playing an electric guitar in a garage", "holding up a stack of CDs at a record store"]),
+        person("bradosu07", "Brad, a 20-year-old college guy with a buzz cut, a red Ohio State sweatshirt and a puka-shell necklace", "his", "a friend's photo of him at a football tailgate holding a hot dog",
+               ["in his messy dorm room with a lofted bed", "at a cookout flipping burgers", "with his face painted scarlet and gray in a stadium"]),
+        person("priyascioly", "Priya, a 16-year-old girl with long black hair in a ponytail, thin wire glasses and a Science Olympiad t-shirt", "her", S,
+               ["holding a homemade balsa-wood bridge at a competition", "with her team holding a small trophy", "at her desk surrounded by flashcards"]),
+    ],
+    [
+        person("pixelwitchlayouts", "Lena, a 17-year-old girl with a lavender-dyed pixie cut, star clips in her hair and a graphic tee", "her", S,
+               ["at a desk with two CRT monitors full of colorful page layouts", "at a Columbus coffee shop with a laptop covered in stickers", "on a city bus with headphones on"]),
+        person("lanpartykevin", "Kevin, a 17-year-old with curly brown hair, a big gaming headset around his neck and a Halo t-shirt", "his", "a friend's photo of him at a folding table full of Xbox controllers",
+               ["at a basement LAN party with four TVs and pizza boxes", "holding up a Mountain Dew and a controller", "asleep on a beanbag at 4 in the morning"]),
+        person("barbskateland", "Barb, a 58-year-old woman who runs the roller rink, with a short silver perm, a rink windbreaker and a whistle", "her", "a photo of her behind the rink's skate-rental counter",
+               ["lacing up a pair of rental skates for a little kid", "sweeping the rink floor at closing", "standing under the rink's disco ball with her arms crossed, smiling"]),
+        person("deshawnhoops", "DeShawn, a 17-year-old with dark brown skin, a short fade, a basketball jersey and a sweatband", "his", "a friend's photo of him spinning a basketball on one finger",
+               ["going up for a layup on an outdoor court", "on the bench with his teammates in matching warmups", "holding a varsity jacket with a basketball patch"]),
+    ],
+    [
+        person("tesslayouts", "Tess, a 17-year-old girl with platinum hair, black roots, a choker and an unimpressed look", "her", S,
+               ["at a computer making a page layout full of stars", "rolling her eyes at a mall", "holding up a hand-lettered sign with no readable words, smirking"]),
+        person("tylerffa06", "Tyler, a 17-year-old farm kid with a sunburned face, a blue FFA corduroy jacket and a feed-store cap", "his", "a friend's photo of him leaning on a pickup truck",
+               ["showing a calf at a county fair", "on a tractor in a cornfield", "sitting in a pickup bed with friends at a daytime bonfire"]),
+        person("ninalatte", "Nina, a 19-year-old barista with a nose ring, brown hair in two buns and a green apron", "her", S,
+               ["behind an espresso machine making latte art", "on a break sitting on a milk crate behind the cafe", "at an open mic holding a ukulele"]),
+        person("lukasausberlin", "Lukas, a 17-year-old exchange student from Germany with neat blond hair, a soccer jersey and a backpack", "his", "a photo his host family took of him on their porch",
+               ["at a high school football game holding a giant foam finger, confused", "eating his first corn dog at a county fair", "with his host family at Thanksgiving dinner"]),
+    ],
+    [
+        person("warhawkdrumline06", "Andre, a 16-year-old snare drummer with short black hair, braces and a red marching-band jacket", "his", "a group photo of the high school drumline in red uniforms holding their drums, Andre in the middle",
+               ["the drumline at a football halftime, snares raised", "taping his drumsticks on the band-room floor", "the drumline doing a goofy pose on the bleachers"]),
+        person("katiebeth16", "Katie, a 16-year-old with long strawberry-blond hair and a youth group t-shirt", "her", S,
+               ["at a youth retreat around a daytime campfire with friends", "at a car wash fundraiser holding a sponge", "in a church choir robe holding a songbook"]),
+        person("robguitarshop", "Rob, a 24-year-old guitar shop employee with a shaggy brown beard, a flannel shirt and a lanyard of keys", "his", "a coworker's photo of him behind the counter with guitars hanging on the wall",
+               ["restringing a guitar at a workbench", "showing a bass guitar to a kid customer", "in front of a wall of amps holding a guitar"]),
+        person("courtneymissteen", "Courtney, a 17-year-old pageant girl with big curled blond hair, a sash with no readable words and a sparkly gown", "her", "a photo of her on a pageant stage waving",
+               ["practicing her walk in a living room in heels and pajama pants", "at a hair salon getting curled", "holding a bouquet in a small-town parade"]),
+    ],
+    [
+        person("wrenlakeyouth", "Pastor Dave, a 34-year-old youth pastor with a friendly round face, a goatee, a fleece pullover and an acoustic guitar", "his", "a photo of him playing guitar for a youth group",
+               ["standing by a church van with a group of kids", "at a church-lot car wash with a hose", "lighting a candle at a vigil in a church lot at dusk"]),
+        person("amberxxrawr", "Amber, a 14-year-old girl with braces, a side ponytail and a Hello Kitty hoodie", "her", S,
+               ["at a skating rink holding hands with her best friend, both on skates", "with a mouth full of birthday cake", "in a mall photo booth with her cousin"]),
+        person("zackrecordbin", "Zack, an 18-year-old punk with a green mohawk, a leather jacket with patches and a safety-pin earring", "his", "a friend's photo of him flipping through records",
+               ["behind the counter of a small record store", "at a basement show with his fist up", "on a stoop eating gas-station nachos"]),
+        person("gabyxoxo16", "Gabriela, a 16-year-old with long dark wavy hair, gold hoop earrings and a lip-gloss smile", "her", S,
+               ["at her cousin's quinceanera in a long party dress next to the cake", "dancing at the quinceanera with her cousins", "at the mall holding a shopping bag"]),
+    ],
+    [
+        person("debkowalski", "Deb, a 43-year-old neighbor with short graying blond hair, a windbreaker and garden gloves", "her", "a photo of her kneeling in her flower bed",
+               ["on her porch with an orange cat in her lap", "at a street yard sale with a card table of stuff", "holding a plate of brownies at a neighbor's door"]),
+        person("ethanxbleeds", "Ethan, a 16-year-old emo boy with straight black hair over one eye, a tight striped hoodie and a lip ring", "his", S,
+               ["sitting alone on swings at a playground at dusk", "playing an acoustic guitar on his bed", "at a show with his hands on the edge of the stage"]),
+        person("sophieglitterz", "Sophie, a 15-year-old with a sparkly headband, a big smile, a velour track jacket and a Sidekick phone", "her", S,
+               ["at a mall with a giant soft pretzel", "at a backyard pool party in a t-shirt and shorts, sunglasses on her head", "in her bedroom with walls full of magazine cutouts"]),
+        person("jakeonleave", "Jake, a 21-year-old soldier with a high-and-tight haircut, home on leave in desert camouflage", "his", "a photo of him hugging his mom at an airport arrivals area",
+               ["at a backyard welcome-home party with a cake", "in a pickup with his little brother", "at a diner booth with his high school friends"]),
+    ],
+    [
+        person("amytwin1", "Amy, a 15-year-old identical twin with long light-brown hair, a blue hoodie and a friendship bracelet", "her", S,
+               ["with her identical twin Beth, both making the same face", "at a lake with her twin Beth on inner tubes", "at a bowling alley holding a purple ball"]),
+        person("bethtwin2", "Beth, Amy's identical twin with the same face as Amy, but with a short choppy haircut and a red hoodie", "her", S,
+               ["with her twin Amy, pretending to be annoyed", "at a softball game in a catcher's helmet pushed up", "holding a puppy on a farm"]),
+        person("djchrisrink", "Chris, a 19-year-old rink DJ with spiky gelled hair, a headset mic and a silver chain", "his", "a friend's photo of him at a DJ booth full of CDs",
+               ["under the rink's colored lights holding up a CD", "skating backwards with a microphone", "at the snack bar with a slushie"]),
+        person("willowpeace", "Willow, a 17-year-old hippie girl with long wavy dirty-blond hair, a flower crown and a tie-dye shirt", "her", S,
+               ["at a drum circle in a park", "making friendship bracelets on a blanket", "at a farmers market holding sunflowers"]),
+    ],
+    [
+        person("brittcheer16", "Brittany, a 16-year-old cheerleader with a high brown ponytail, a big bow and a red cheer uniform", "her", M,
+               ["in a pyramid with her squad at a pep rally", "at a football game holding pom-poms", "at a sleepover with green face masks on"]),
+        person("domxedgex", "Dom, an 18-year-old straight-edge kid with a shaved head, black X's drawn on the backs of his hands and a black hoodie", "his", "a friend's photo of him in the crowd at a VFW hardcore show",
+               ["stage-diving at a crowded basement show", "holding a vegan cookbook in a kitchen", "with his friends outside a VFW hall"]),
+        person("maddiebroadway", "Maddie, a 17-year-old theater kid with curly red hair, a scarf and a Wicked t-shirt", "her", S,
+               ["on a high school stage in a costume", "backstage putting on stage makeup", "holding a dog-eared script at a cast party"]),
+        person("hannahkawaii", "Hannah, a 15-year-old anime fan with dyed blue pigtails, cat-ear headphones and a homemade costume", "her", S,
+               ["at an anime convention in her homemade costume", "at a bookstore holding a stack of manga", "drawing anime eyes in a sketchbook"]),
+    ],
+    [
+        person("mikebandgeek", "Mike, a 15-year-old with braces, a bowl cut and a marching-band hoodie", "his", "a friend's photo of him with his horn in the band room",
+               ["in a marching band uniform with a tall plume", "asleep on a band bus against the window", "at band camp in the sun with water bottles"]),
+        person("jennahottopic", "Jenna, a 19-year-old with jet-black bangs cut straight across, a septum ring and a black vintage dress", "her", M,
+               ["behind a mall store counter with band shirts on the wall", "on her break in a mall hallway eating a pretzel", "at a show holding a can of root beer"]),
+        person("gregskankin", "Greg, a 16-year-old ska kid with a porkpie hat, a checkered tie and suspenders", "his", "a friend's photo of him dancing at a show",
+               ["holding a trombone in a garage band", "in a crowd of ska kids in checkered shirts", "with a stack of homemade burned CDs"]),
+        person("ryanlax17", "Ryan, a 17-year-old lacrosse player with swoopy brown hair, a popped-collar polo and a puka-shell necklace", "his", "a friend's photo of him holding a lacrosse stick on a field",
+               ["running in a lacrosse game in a helmet", "at a party holding a red cup of soda", "in his car with the windows down and sunglasses on"]),
+        person("tannerxsceneboy", "Tanner, a 17-year-old scene boy with chunky black-and-red striped hair, a skinny tie and neon green sneakers", "his", S,
+               ["at a show with his arms around two friends", "in a mall atrium posing with a Razr", "in his bedroom with a ceiling of glow-in-the-dark stars"]),
+    ],
+]
 
 
-def strip_camera_pose(sentence: str) -> str:
-    cuts = [
-        "She holds a small silver digicam high for a bedroom selfie, ",
-        "The digicam is high above her, she looks up through her bangs, ",
-        "holding a digicam far above her face and looking up through her bangs",
-        "Extreme high angle, digicam far above, she looks up through her bangs.",
-        "Extreme high angle.",
-        "High angle, looking up.",
-        "Same extreme high angle, ",
-        "a high-angle selfie with a Sidekick in frame",
-        "is in a high-angle glamour shot, teased hair, heavy liner, a bedroom mirror behind her",
-    ]
-    for bit in cuts:
-        sentence = sentence.replace(bit, "")
-    return re.sub(r"\s{2,}", " ", sentence).strip(" ,.")
-
-
-def fix_stars(sentence: str, filename: str) -> str:
-    sentence = re.sub(r"sharpie stars tattooed[^.]*", "", sentence, flags=re.I)
-    sentence = re.sub(r",?\s*sharpie stars(?: drawn)? on (?:her )?black canvas sneakers", "", sentence, flags=re.I)
-    sentence = re.sub(r",?\s*sharpie stars on (?:her )?black Converse", "", sentence, flags=re.I)
-    sentence = sentence.replace("Danielle's starred sneakers", "black canvas sneakers")
-    sentence = sentence.replace("starred sneakers", "canvas sneakers")
-    sentence = re.sub(
-        r"whose cover is a field of sharpie stars",
-        "with small hand-drawn black ink stars on the cover. The stars are on the cover, never on skin",
-        sentence,
-        flags=re.I,
-    )
-    sentence = re.sub(r"\bsharpie stars\b", "", sentence, flags=re.I)
-    sentence = sentence.replace("sharpie-marked cable", "labeled headphone cable")
-    sentence = sentence.replace("sharpie caps", "marker caps")
-    sentence = sentence.replace("with a sharpie", "with a black marker")
-    sentence = sentence.replace("star Converse", "plain black canvas sneakers")
-    sentence = sentence.replace(
-        "A crooked sheet of paper covered in marker stars",
-        "A crooked sheet of paper covered in small hand-drawn black ink stars",
-    )
-    sentence = sentence.replace(", ,", ",")
-    if filename == "prop-converse.jpg":
-        return (
-            "Black canvas Converse on bedroom carpet, next to a pair of checkered slip-ons. "
-            "There are " + SHOE_STARS + ". The stars are on the shoes, never on skin."
-        )
-    if filename in SHOE_FILES and SHOE_STARS not in sentence:
-        sentence = sentence.rstrip(".") + ". There are " + SHOE_STARS + ". The stars are on the shoes, never on skin."
-    return re.sub(r"\s{2,}", " ", sentence).strip()
-
-
-def remove_dani(sentence: str) -> str:
-    sentence = sentence.replace(DANI, "")
-    sentence = sentence.replace("Danielle's ", "")
-    sentence = sentence.replace("Danielle", "")
-    return re.sub(r"\s{2,}", " ", sentence).strip(" ,.")
-
-
-def tidy(sentence: str) -> str:
-    sentence = re.sub(r"\b(She|He) ([A-Z][a-z]+)", lambda m: f"{m.group(1)} {m.group(2).lower()}", sentence)
-    sentence = sentence.replace(", ,", ",").replace("  ", " ")
-    return sentence.strip()
-
-
-def rewrite_panel(gid: str, sentence: str, filename: str = "", grid_has_selfie: bool = False) -> str:
-    raw = sentence
-    if gid == "grid-tom-1":
-        low = raw.lower()
-        if "shoulder" in low or "looks back" in low:
-            scene = f"{TOM}, looking back over his shoulder at the camera and smiling. A whiteboard is behind him."
-        elif "wave" in low or "stands in front" in low:
-            scene = f"{TOM}, standing in front of a whiteboard, one hand lifted in a small wave, still smiling."
-        elif "closer" in low or "soft behind" in low:
-            scene = f"{TOM}, smiling at the camera. A whiteboard is soft behind him. His face fills the frame."
-        else:
-            scene = f"{TOM}, sitting at a plain office desk and smiling, a computer monitor turned away."
-        return scene + " " + STYLE_TOM
-    sentence = strip_closers(sentence)
-    sentence = apply_identities(sentence)
-    sentence = sentence.replace("shirt snakebites", "shirt, snakebites")
-    sentence = sentence.replace("eyeliner christmas", "eyeliner. Christmas")
-    sentence = join_fragments(sentence)
-    extra = ""
-    if DANI in sentence or raw.startswith("Danielle"):
-        extra = clothing_clause(raw, DANI, sentence)
-    elif OWEN in sentence:
-        extra = clothing_clause(raw, OWEN, sentence)
-    elif JARED in sentence:
-        extra = clothing_clause(raw, JARED, sentence)
-    elif CODY in sentence:
-        extra = clothing_clause(raw, CODY, sentence)
-    elif WADE in sentence:
-        extra = clothing_clause(raw, WADE, sentence)
-    elif KELSEY in sentence:
-        extra = clothing_clause(raw, KELSEY, sentence)
-    sentence = (sentence.rstrip(".") + "." + extra).replace("..", ".")
-    for key, replacement in PANEL_FIXES.items():
-        if key in sentence:
-            sentence = replacement
-            break
-    sentence = cap_merch(sentence)
-    sentence = fix_stars(sentence, filename)
-    if gid not in DANI_GRIDS:
-        sentence = remove_dani(sentence)
-    kind = panel_kind(raw) or panel_kind(sentence)
-    if gid in GFX:
-        if "textless" not in sentence.lower():
-            sentence = sentence.rstrip(".") + ". Textless graphic only, no letters or numbers."
-        return tidy(sentence)
-    if gid in GLAM_GRIDS:
-        sentence = sentence.replace("The same queen", QUEEN).replace("The same boy", KING).replace("The same person", GUTZ)
-        closer = STYLE_GLAM
-    elif gid in YEAR_2026:
-        closer = STYLE_2026
+def crowd_grid(per):
+    pron, who = per["pron"], per["who"]
+    name = who.split(",")[0]
+    if per["pic"] == S:
+        pic_text = f"{who}. This is {pron} profile picture. {selfie(pron)}"
+    elif per["pic"] == M:
+        pic_text = f"{who}. This is {pron} profile picture. {mirror(pron)}"
     else:
-        closer = STYLE_2006
-    if kind == "pov":
-        sentence = strip_camera_pose(sentence)
-        sentence = sentence.rstrip(".") + ". " + pov_for(sentence, "pov")
-    elif kind == "mirror":
-        sentence = sentence.rstrip(".") + ". " + pov_for(sentence, "mirror")
-    elif grid_has_selfie:
-        sentence = sentence.rstrip(".") + ". " + FRAME_PULL
-    if kind in ("pov", "mirror") and "face" not in sentence.lower():
-        sentence = sentence.rstrip(".") + ". The face is visible."
-    if closer not in sentence:
-        sentence = sentence.rstrip(".") + ". " + closer
-    return tidy(sentence)
+        pic_text = f"{who}. This is {pron} profile picture: {per['pic']}."
+    panels = [p(f"{per['handle']}-pic", pic_text)]
+    for i, shot in enumerate(per["shots"], 1):
+        panels.append(p(f"{per['handle']}-{i}", f"{name}, the same person as in the top-left photo, {shot}."))
+    return f"v2-{per['handle']}", panels, who
 
 
-def parse_grids(text: str) -> dict[str, str]:
-    matches = list(re.finditer(r"^GRID: ", text, re.M))
-    grids = {}
-    for i, m in enumerate(matches):
-        end = matches[i + 1].start() if i + 1 < len(matches) else len(text)
-        chunk = text[m.start() : end]
-        lines = []
-        panels = 0
-        for line in chunk.splitlines():
-            if line.startswith("#") or line.startswith("Make ALL") or line.startswith("Above each") or line.startswith("Selfies are") or line.startswith("The order is") or line.startswith("grid-"):
-                if lines and not line.startswith("GRID") and "Save as" not in line and "->" not in line and not line.startswith("---") and not line.startswith("In the") and not line.startswith("Create a"):
-                    break
-            lines.append(line.rstrip())
-            if line.startswith("In the "):
-                panels += 1
-                if panels == 4:
-                    break
-        body = "\n".join(lines).strip()
-        gid = body.split("|", 1)[0].replace("GRID:", "").strip()
-        grids[gid] = body
-    return grids
+CROWD_CHATS = []
+for n, group in enumerate(CROWD, 1):
+    grids, cast = [], []
+    for per in group:
+        gid, panels, who = crowd_grid(per)
+        grids.append((gid, panels))
+        cast.append(who)
+    CROWD_CHATS.append({
+        "name": f"Crowd {n}",
+        "cast": cast,
+        "intro": [
+            "Each grid in this chat is one different person: their profile picture in the top-left, then three photos they uploaded. Keep that person's face the same in all four photos of their grid.",
+            "Every grid is a new person. Never reuse a face from an earlier grid in this chat, unless a grid says they are twins. Do not add anyone who is not named.",
+        ],
+        "grids": grids,
+    })
+
+CHATS = [DANI_CHAT] + SIDE_CHATS + CROWD_CHATS
+POSITIONS = ["top-left", "top-right", "bottom-left", "bottom-right"]
 
 
-def rewrite_grid(gid: str, block: str) -> str:
-    header, _, rest = block.partition("--------------------------------------------------------------------------------")
-    # Keep only the slot header, drop any old create line.
-    header_lines = [ln for ln in header.strip().splitlines() if ln.startswith("GRID:") or ln.strip().startswith("- ")]
-    panels = re.findall(r"^In the ([\w-]+) panel: (.+)$", rest, re.M)
-    if len(panels) != 4:
-        # panels may be in `rest` only after create line
-        panels = re.findall(r"In the ([\w-]+) panel: (.+)", block)
-    if len(panels) != 4:
-        raise SystemExit(f"{gid} has {len(panels)} panels")
-    kinds = [panel_kind(s) for _, s in panels]
-    selfie_grid = any(k in ("pov", "mirror") for k in kinds)
-    create = "Create a square 1:1 image divided edge-to-edge into a clean 2x2 grid of four touching separate panels with clean plain edges."
-    if gid in GFX:
-        create += " These four panels are textless graphics. No letters, numbers, or words."
-    elif selfie_grid:
-        create += " Selfie panels are the view from the camera in that person's own hand. They are not a photograph of someone holding a camera. Mirror selfies are the only panels where the camera is visible, and only in the reflection. Every panel with a person shows that person's face."
+def panel_prompt(panel):
+    return f"{panel['text']} {panel['style']}".strip()
+
+
+def message(chat, gid, panels, first):
+    out = [f"Make one square 1:1 image split edge to edge into a 2x2 grid of four separate touching photos. Write **{gid}** in bold in the chat right above the image."]
+    if first:
+        out.extend(chat.get("intro", []))
+        if not chat.get("intro") and chat["cast"]:
+            out.append("Keep each person's face the same in every grid in this chat. Do not add anyone who is not named.")
+        if chat["cast"]:
+            out.append("The people in this chat:")
+            out.extend(f"- {c}" for c in chat["cast"])
+        out.append("Rules for every photo in this chat:")
+        out.extend(f"- {r}" for r in RULES)
     else:
-        create += " Frame every panel from a pulled-back medium distance so each complete subject fits comfortably inside its panel with generous breathing room and clear margin along all four panel edges."
-    files = re.findall(r"\[last-login\] ([a-z0-9-]+\.jpg)", block)
-    if len(files) != 4:
-        files = ["", "", "", ""]
-    lines = header_lines + ["--------------------------------------------------------------------------------", create]
-    for (pos, sentence), filename in zip(panels, files):
-        lines.append(f"In the {pos} panel: {rewrite_panel(gid, sentence, filename, selfie_grid)}")
-    return "\n".join(lines)
+        out.append("Same rules and the same people as earlier in this chat. Everyone looks exactly like they did in the earlier grids.")
+    for pos, panel in zip(POSITIONS, panels):
+        out.append(f"{pos.capitalize()}: {panel_prompt(panel)}")
+    return "\n".join(out)
 
 
-def batch_note(batch: dict, index: int, total: int) -> str:
-    chunk = batch["grids"]
+def main():
+    used = set()
+    for folder in ("game", "src"):
+        for dirpath, _, files in os.walk(os.path.join(ROOT, folder)):
+            for f in files:
+                if f.endswith((".ts", ".tsx")) and f != "art.generated.ts":
+                    with open(os.path.join(dirpath, f), encoding="utf8") as fh:
+                        used.update(re.findall(r"ll/([a-z0-9-]+)", fh.read()))
+    on_disk = {f[:-4] for f in os.listdir(os.path.join(ROOT, "art", "gemini-in")) if f.endswith(".jpg")}
+
+    total = sum(len(c["grids"]) for c in CHATS)
     lines = [
-        "#" * 80,
-        f"# BATCH {index} of {total}",
-        "# Start a NEW Gemini chat for this batch.",
+        "# Last Login: Gemini grid prompts (v2)",
+        "# Generated by scripts/generate_grids.py. Edit that script and rerun it.",
         "#",
-        f"# Make ALL {len(chunk)} grids in this batch in one reply, in the order listed below.",
-        "# Do not wait to be asked for the next grid.",
-        "# Write each grid's id in bold in the chat right above that image (for example **grid-mari-1**).",
-        "# Do not burn a caption or the grid id into the image.",
-        "# Shirt and poster names are fine only where a panel names them. Two named items in a panel at most.",
-        "# " + SHIRT_RULE,
+        f"# {len(CHATS)} chats, {total} grids, {total * 4} pictures.",
+        "#",
+        "# How to use:",
+        "# - Each CHAT below is one new Gemini chat. Attach nothing, in any chat.",
+        "# - Paste message 1, wait for the image, then paste message 2 in the SAME chat, and so on.",
+        "# - If a face drifts, ask Gemini to redo that grid in the same chat, or paste its message again.",
+        f"# - Save each image as <grid id>.png in {GRID_FOLDER} (a fresh folder, so old grids never get sliced).",
+        "# - Then, from the last-login folder:",
+        f"#     python3 ../joist/scripts/gemini_grid_helper.py --index scripts/grid_index.json --slice {GRID_FOLDER}",
+        "#     npm run art",
+        "# The wallpaper (art/gemini-in/wallpaper-hills.jpg) is separate and already done.",
+        "",
     ]
-    if batch["attach"]:
-        if len(batch["attach"]) == 1:
-            lines.append("# Attach " + batch["attach"][0] + ".")
-        else:
-            lines.append("# Attach " + " and ".join(batch["attach"]) + ".")
-    else:
-        lines.append("# Attach nothing.")
-    if batch.get("extra"):
-        lines.append("# " + batch["extra"])
-    if not batch["dani"]:
-        lines.append("# None of these photos include the girl from any earlier chat; every person is a different stranger described in the panel.")
-    lines.append("#")
-    lines.append("# Order:")
-    for n, gid in enumerate(chunk, 1):
-        lines.append(f"#   {n}. {gid}")
-    lines.append("#" * 80)
-    return "\n".join(lines)
+    index, keys, rows = [], set(), []
+    for ci, chat in enumerate(CHATS, 1):
+        n = len(chat["grids"])
+        lines += ["#" * 80, f"# CHAT {ci} of {len(CHATS)}: {chat['name']}  ({n} grid{'s' if n > 1 else ''})",
+                  "# New Gemini chat. Attach nothing.", "#" * 80, ""]
+        for gi, (gid, panels) in enumerate(chat["grids"]):
+            assert len(panels) == 4, gid
+            lines.append(f"----- {gid}: message {gi + 1} of {n} in this chat. Save as {gid}.png -----")
+            lines.append(message(chat, gid, panels, gi == 0))
+            lines.append("")
+            slots = {}
+            for pos, panel in zip(POSITIONS, panels):
+                key = panel["key"]
+                assert re.fullmatch(r"[a-z0-9-]+", key), key
+                assert key not in keys, f"duplicate key {key}"
+                keys.add(key)
+                slots[pos] = {
+                    "repo": "last-login",
+                    "output_path": f"{MAC_OUT}/{key}.jpg",
+                    "filename": f"{key}.jpg",
+                    "aspect": "1:1",
+                    "width": SIZE,
+                    "height": SIZE,
+                    "tag": "GEMINI_PRO_ONLY",
+                    "prompt": panel_prompt(panel),
+                }
+                rows.append((chat["name"], gid, key))
+            index.append({"grid_id": gid, "aspect": "1:1", "slots": slots})
 
-
-def main() -> None:
-    grids = parse_grids(PROMPTS.read_text())
-    missing = [g for g in ORDER if g not in grids]
+    missing = sorted(k for k in used if k not in keys and k != "wallpaper-hills")
     if missing:
-        raise SystemExit(f"missing grids {missing}")
-    rewritten = {gid: rewrite_grid(gid, grids[gid]) for gid in ORDER}
-    header = """# Last Login: Gemini 2x2 Grid Prompts
-# Save each generated 2x2 image as <grid_id>.png (or .jpg),
-# then from the last-login folder run:
-# python3 ../joist/scripts/gemini_grid_helper.py --index scripts/grid_index.json --slice ~/Downloads/gemini-grids-last-login
-#
-# Generated by scripts/generate_grids.py. Edit that script and rerun it.
-# Start a NEW Gemini chat for each batch. Attach only the photo that batch names.
-# The grid id goes in bold in the chat above each image, for example **grid-mari-1**.
-# grid-dani-1, grid-dani-2, and grid-dani-3 are already generated.
-# Wallpaper is separate, 16:9: art/gemini-in/wallpaper-hills.jpg
-"""
-    parts = [header.rstrip()]
-    for i, batch in enumerate(BATCHES, 1):
-        chunk = batch["grids"]
-        note = batch_note(batch, i, len(BATCHES))
-        attach = "Attach " + " and ".join(batch["attach"]) + "." if batch["attach"] else "Attach nothing."
-        stranger = "" if batch["dani"] else " None of these photos include the girl from any earlier chat; every person is a different stranger described in the panel."
-        paste = [
-            "Start a NEW Gemini chat for this batch.",
-            "Make ALL of the following grids in this one reply, in the order listed. Do not stop after the first image.",
-            "Above each image, write that grid's id in bold, exactly like **grid-mari-1**.",
-            "Do not burn a caption or the grid id into the image.",
-            SHIRT_RULE,
-            attach + stranger,
-            "The order is: " + ", ".join(chunk) + ".",
-            "",
-        ]
-        body = [note, "", "\n".join(paste)]
-        for gid in chunk:
-            body.append("=" * 80)
-            body.append(rewritten[gid])
-            body.append("")
-        parts.append("\n".join(body).rstrip())
-    PROMPTS.write_text("\n\n".join(parts).rstrip() + "\n")
+        raise SystemExit(f"used in the game but not prompted: {', '.join(missing)}")
 
-    index = json.loads(INDEX.read_text())
-    by_id = {g["grid_id"]: g for g in index}
-    text = PROMPTS.read_text()
-    for block in re.split(r"={10,}\n", text):
-        if not block.strip().startswith("GRID:"):
-            continue
-        gid = block.split("|", 1)[0].replace("GRID:", "").strip()
-        files = re.findall(r"\[last-login\] ([a-z0-9-]+)\.jpg", block)
-        bodies = re.findall(r"In the (top-left|top-right|bottom-left|bottom-right) panel: (.+)", block)
-        if len(files) != 4 or len(bodies) != 4:
-            raise SystemExit(f"index parse {gid} files {len(files)} bodies {len(bodies)}")
-        slots = {}
-        for (pos, prompt), filename in zip(bodies, files):
-            slots[pos] = {
-                "repo": "last-login",
-                "output_path": f"/Users/trose/Developer/last-login/art/gemini-in/{filename}.jpg",
-                "filename": f"{filename}.jpg",
-                "aspect": "1:1",
-                "width": 1024,
-                "height": 1024,
-                "tag": "GEMINI_PRO_ONLY",
-                "prompt": prompt.strip(),
-            }
-        by_id[gid] = {"grid_id": gid, "aspect": "1:1", "slots": slots}
-    INDEX.write_text(json.dumps([by_id[g] for g in ORDER], indent=2) + "\n")
-    print(f"wrote {len(ORDER)} grids, {len(BATCHES)} batches")
+    with open(os.path.join(ROOT, "scripts", "grid_prompts.txt"), "w", encoding="utf8") as f:
+        f.write("\n".join(lines))
+    with open(os.path.join(ROOT, "scripts", "grid_index.json"), "w", encoding="utf8") as f:
+        json.dump(index, f, indent=2)
+        f.write("\n")
+
+    in_game = sum(1 for _, _, k in rows if k in used)
+    md = [
+        "# Last Login art manifest",
+        "",
+        f"**{len(index)}** grids, **{len(rows)}** pictures, in **{len(CHATS)}** Gemini chats. "
+        f"**{in_game}** are shown in the game today. The rest are for the crowd pages and albums that get wired in next.",
+        "",
+        "Prompts: `scripts/grid_prompts.txt`, generated by `scripts/generate_grids.py`. Attach nothing in any chat.",
+        "",
+        "```bash",
+        f"python3 ../joist/scripts/gemini_grid_helper.py --index scripts/grid_index.json --slice {GRID_FOLDER}",
+        "npm run art",
+        "```",
+        "",
+        "`ll/wallpaper-hills` is a separate 16:9 still and is done.",
+        "",
+        "| picture | chat | grid | in game now | old file |",
+        "|---|---|---|---|---|",
+    ]
+    for chat_name, gid, key in rows:
+        md.append(f"| ll/{key} | {chat_name} | {gid} | {'yes' if key in used else ''} | {'yes' if key in on_disk else ''} |")
+    md += ["", "`old file` means a picture from the first art pass is in `art/gemini-in`. The new grid replaces it when sliced."]
+    with open(os.path.join(ROOT, "art", "ASSET_MANIFEST.md"), "w", encoding="utf8") as f:
+        f.write("\n".join(md) + "\n")
+
+    print(f"{len(CHATS)} chats, {len(index)} grids, {len(rows)} pictures, {in_game} used in the game now")
 
 
 if __name__ == "__main__":
